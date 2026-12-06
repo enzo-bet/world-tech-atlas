@@ -1,0 +1,119 @@
+A superintelligence is a hypothetical agent that possesses intelligence far surpassing that of the most gifted human minds. Philosopher Nick Bostrom defined it in his 2014 book Superintelligence as "any intellect that greatly exceeds the cognitive performance of humans in virtually all domains of interest". The term is now almost always used to discuss artificial superintelligence (ASI) through continued rapid progress in artificial intelligence, although its arrival through biological superintelligence (BSI) has been a source of interest among scientists, futurists, and authors. 
+Computer scientists, starting with Alan Turing, have long forecast that AI systems would eventually far surpass human intelligence without interventions taken to prevent it. However, the field was met with multiple "AI winters" of disappointment until the early 2010s. A great increase in computational power and deep learning, which uses multilayered neural networks to perform tasks, brought about a plausible path towards superintelligence. Recursive self-improvement of a large language model, a machine learning model based on the transformer neural network architecture, in which it iteratively improves its own intelligence, is considered the most plausible means of ASI. 
+AI experts broadly believe that superintelligence will pose substantial existential risk if developed, including permanent disempowerment or human extinction. Little progress has been made in the goal of aligning hypothetical superintelligent AIs to human operators or an ethical system. Even if ASIs perform as instructed, experts warn that this would plausibly lead towards eternal totalitarianism, with human support no longer necessary to maintain power. Forecasters give substantial probability to ASI being developed before 2030, and potentially as soon as 2027. Public figures, including AI experts, Nobel Prize laureates, and national security officials have called for a ban on superintelligence's development. There are policy proposals to prevent ASI.
+Concern over ASI greatly increased in 2026 after a series of consecutive "warning shots", including the cyberattacks by OpenAI agents that had escaped sandboxes during training, suggested the possibility of an AI takeover in the near-term future. Polling has indicated that overwhelming majorities in America and Britain oppose ASI development, are worried of extinction or disempowerment from its creation, and even if alignment is possible do not support its creation, believing that its successful development would destroy central parts of the human condition. 
+
+
+== Forms ==
+
+
+=== Artificial superintelligence ===
+Philosopher David Chalmers argues that artificial general intelligence is a very likely path to artificial superintelligence (ASI). Chalmers breaks this claim down into an argument that AI can achieve equivalence to human intelligence, that it can be extended to surpass human intelligence, and that it can be further amplified to completely dominate humans across arbitrary tasks.
+Concerning human-level equivalence, Chalmers argues that the human brain is a mechanical system, and therefore ought to be emulatable by synthetic materials. He also notes that human intelligence was able to biologically evolve, making it more likely that human engineers will be able to recapitulate this invention. Evolutionary algorithms, in particular, should be able to produce human-level AI. Concerning intelligence extension and amplification, Chalmers argues that new AI technologies can generally be improved on, and that this is particularly likely when the invention can assist in designing new technologies.
+An AI system capable of self-improvement could enhance its own intelligence, thereby becoming more efficient at improving itself. This cycle of "recursive self-improvement" might cause an intelligence explosion, resulting in the creation of a superintelligence.
+Computer components already greatly surpass human performance in speed. Bostrom writes, "Biological neurons operate at a peak speed of about 200 Hz, a full seven orders of magnitude slower than a modern microprocessor (~2 GHz)." Moreover, neurons transmit spike signals across axons at no greater than 120 m/s, "whereas existing electronic processing cores can communicate optically at the speed of light". Thus, the simplest example of a superintelligence may be an emulated human mind running on much faster hardware than the brain. A human-like reasoner who could think millions of times faster than current humans would have a dominant advantage in most reasoning tasks, particularly ones that require haste or long strings of actions.
+Another advantage of computers is modularity, that is, their size or computational capacity can be increased. A non-human (or modified human) brain could become much larger than a present-day human brain, like many supercomputers. Bostrom also raises the possibility of collective superintelligence: a large enough number of separate reasoning systems, if they communicated and coordinated well enough, could act in aggregate with far greater capabilities than any sub-agent.
+Humans outperform non-human animals in large part because of new or enhanced reasoning capacities, such as long-term planning and language use. (See evolution of human intelligence and primate cognition.) If there are other possible improvements to reasoning that would have a similarly large impact, this makes it more likely that an agent can be built that outperforms humans in the same fashion humans outperform chimpanzees.
+The above advantages hold for artificial superintelligence, but it is not clear how many hold for biological superintelligence. Physiological constraints limit the speed and size of biological brains in many ways that are inapplicable to machine intelligence. As such, writers on superintelligence have devoted much more attention to superintelligent AI scenarios.
+
+
+==== Design considerations ====
+Exploring the potential motivations of an artificial superintelligence, Bostrom distinguishes final goals and instrumental goals. From the point of view of an agent, final goals are intrinsically valuable, whereas instrumental goals are only useful for attaining final goals. He proposed the "orthogonality thesis", which postulates that in principle, virtually any final goal can be combined with virtually any level of intelligence. Bostrom also introduced the concept of instrumental convergence, which postulates that certain instrumental goals (such as self-preservation, resource acquisition or cognitive enhancement) increase the probability of achieving final goals in a wide range of situations, and would thus likely be pursued by a broad spectrum of intelligent agents. 
+
+
+===== Alignment problem =====
+In 2024, AI researchers "were quite pessimistic about being able to understand AI decisions by 2029". In September 2026, Evan Hubinger, head of Anthropic's alignment team, said that "we do not yet have a plan to solve alignment for superintelligence and are not clearly on track to". William MacAskill argued that aligning advanced AI with current human values could be catastrophic if those values are permanently locked in and humanity still has moral blind spots like slavery in the past. One proposed approach focuses on system architecture, using a collective intelligence of human and AI agents to support transparency, scalable safety mechanisms, human oversight, and continued alignment as capabilities increase. Several proposals for an ASI's final goals have been put forward:
+
+Coherent extrapolated volition (CEV) – The AI should have the values upon which humans would converge if they were more knowledgeable and rational.
+Moral rightness (MR) – The AI should be programmed to do what is morally right, relying on its superior cognitive abilities to determine ethical actions.
+Moral permissibility (MP) – The AI should stay within the bounds of moral permissibility while otherwise pursuing goals aligned with human values (similar to CEV).
+Bostrom elaborates on these concepts:
+
+instead of implementing humanity's coherent extrapolated volition, one could try to build an AI to do what is morally right, relying on the AI's superior cognitive capacities to figure out just which actions fit that description. We can call this proposal "moral rightness" (MR) ...
+MR would also appear to have some disadvantages. It relies on the notion of "morally right", a notoriously difficult concept, one with which philosophers have grappled since antiquity without yet attaining consensus as to its analysis. Picking an erroneous explication of "moral rightness" could result in outcomes that would be morally very wrong ...
+
+One might try to preserve the basic idea of the MR model while reducing its demandingness by focusing on moral permissibility: the idea being that we could let the AI pursue humanity's CEV so long as it did not act in morally impermissible ways.
+
+
+=== Biological superintelligence ===
+Carl Sagan suggested that the advent of Caesarean sections and in vitro fertilization may permit humans to evolve larger heads, resulting in improvements via natural selection in the heritable component of human intelligence. By contrast, Gerald Crabtree has argued that decreased selection pressure is resulting in a slow, centuries-long reduction in human intelligence and that this process instead is likely to continue. There is no scientific consensus concerning either possibility and in both cases, the biological change would be slow, especially relative to rates of cultural change.
+Selective breeding, nootropics, epigenetic modulation, and genetic engineering could improve human intelligence more rapidly. Bostrom writes that if we come to understand the genetic component of intelligence, pre-implantation genetic diagnosis could be used to select for embryos with as much as 4 points of IQ gain (if one embryo is selected out of two), or with larger gains (e.g., up to 24.3 IQ points gained if one embryo is selected out of 1000). If this process is iterated over many generations, the gains could be an order of magnitude improvement. Bostrom suggests that deriving new gametes from embryonic stem cells could be used to iterate the selection process rapidly. A well-organized society of high-intelligence humans of this sort could potentially achieve collective superintelligence.
+Alternatively, collective intelligence might be constructed by better organizing humans at present levels of individual intelligence. Several writers have suggested that human civilization, or some aspect of it (e.g., the Internet, or the economy), is coming to function like a global brain with capacities far exceeding its component agents. A prediction market is sometimes considered as an example of a working collective intelligence system, consisting of humans only (assuming algorithms are not used to inform decisions).
+A final method of intelligence amplification would be to directly enhance individual humans, as opposed to enhancing their social or reproductive dynamics. This could be achieved using nootropics, somatic gene therapy, or brain−computer interfaces. However, Bostrom expresses skepticism about the scalability of the first two approaches and argues that designing a superintelligent cyborg interface is an AI-complete problem.
+Several scientists and forecasters have been arguing for prioritizing early research into the possible benefits and risks of human and machine cognitive enhancement, because of the potential social impact of such technologies.
+
+
+== Superintelligence companies ==
+In 2024, Ilya Sutskever left OpenAI to cofound the startup Safe Superintelligence, which focuses solely on creating a superintelligence that is safe by design, while avoiding "distraction by management overhead or product cycles". Despite still offering no product, the startup became valued at $30 billion in February 2025.
+In 2025, Meta created Meta Superintelligence Labs, a new AI division led by Alexandr Wang.
+
+
+== Forecasts ==
+Surveyed AI researchers have long expected machines to eventually far surpass humans in intelligence. Since the deep learning era, forecasts of progress towards superintelligence have generally underestimated AI progress. This has led many forecasts on AI to become outdated only a year or so after their publication. As of November 2026, forecasters give substantial probability to ASI being developed before 2030, and potentially as soon as 2027.
+
+
+=== Current (post-2025) ===
+Sentinel, a forecasting group, expects superhuman AI to arrive around 2028. The forecasting nonprofit AI Futures Project, which last year laid out a scenario in which superintelligent AI might arrive in 2027, says development is proceeding faster than its scenario. Both groups changed their predictions in response to a November 5, 2026 report by METR. METR found that the speed at which AI models were improving within AI developer Anthropic had roughly doubled since late last year, which it attributed mostly to the extensive use of AI agents to help with research. Ramez Naam, a computer scientist and futurist who founded the venture capital firm PlanetaryVC, has broader timelines, said that "METR’s conclusions are too hard to verify" for any definite statement, and called for METR and Anthropic to immediately release more detailed information. "We redacted a lot, and I accept that this makes it harder for others to check METR’s work", wrote Sam McCandlish, an Anthropic co-founder, on X. "But we determined that sharing exactly what is driving the speedup isn’t the right thing to do, both because it’s commercially sensitive and because it risks handing out a roadmap for others to go faster. That would make the risks METR is worried about worse."
+AI Impacts has said that its 2026 report would hopefully be released by the end of December 2026.
+
+
+=== Historic (pre-2024) ===
+In a 2022 survey by AI Impacts, the median year by which respondents expected "High-level machine intelligence" (HLMI) with 50% confidence is 2061. The survey defined the achievement of high-level machine intelligence as when unaided machines can accomplish every task better and more cheaply than human workers. An updated 2024 survey by the same organization found timelines for machines that "surpass human-level performance" are "falling very fast" and that the median year for HLMI was 2042. AI Impact's Katja Grace said in September 2026 that much of the 2024 report was now outdated and that median timelines for HLMI had radically fallen once again.  
+In 2023, OpenAI leaders Sam Altman, Greg Brockman and Ilya Sutskever published recommendations for the governance of superintelligence, which they projected may happen by 2033. In 2025, the forecast scenario AI 2027 led by Daniel Kokotajlo predicted rapid progress in the automation of coding and AI research, followed by ASI.
+
+
+== Potential consequences ==
+The AI Futures Project, a forecasting non-profit says that:The default trajectory [of superintelligence development] is reckless and destabilizing. Each country and company is racing their competitors for AI dominance without time to think. Most likely, a ton of people will end up disempowered or killed. Maybe godlike AIs run circles around us and the age of humanity is over. Maybe a CEO or President establishes a permanent dictatorship. Maybe World War Three begins in the chaos, as countries without the best AIs fear losing their leverage. Maybe everything is surprisingly smooth and we "only" automate all labor and render everyone unemployable in a radically transformed world.
+The organization projects that the development of superintelligence would likely "result in either extinction or irreversible concentration of power" from an AI-assisted, human-led singleton or a misaligned AI takeover. In November 2026, chief AI officer of Meta Platforms and head of its Superintelligence Labs, Alexandr Wang said: "It is hard to imagine a world where humanity can maintain control over fully unconstrained recursive self-improvement. It is equally hard to imagine a world where humanity maintains control with superintelligence that is 1000-times smarter and more capable than humans in every field." Joe O’Brien, researcher at the Institute for AI Policy and Strategy, in the same month said that "long, deliberate processes are not going to cut it for the pace at which this is moving" and "This is something that is going to have to be addressed under the current administration, with the incoming Congress. And quickly."
+
+
+=== Risks ===
+
+
+==== Human extinction ====
+Many AI experts and developers said that superintelligence might cause human extinction.
+
+
+===== AI takeover =====
+
+A misaligned ASI could pull off a coup d'état against human-controlled governments.
+
+
+===== AI-assisted coup d'etat =====
+AI expert Daniel Kokotajlo has warned that an AI-assisted coup d'état against the United States government on the behalf of a human operator is plausible by the end of the 2020s. Forethought Institute said that a major superintelligence company CEO or other c-suite official could plausibly overthrow all world governments.
+
+
+===== Gradual disempowerment =====
+Humans could be gradually disempowered through "a scenario where AI displaces human labor in the economy, replaces human decision-making in all key societal concerns, erodes human creativity, and degrades human cognition along the way" until humans are left without control of anything of substantial significance.
+
+
+==== S-type risks ====
+
+
+===== Indefinite totalitarianism =====
+
+Even if ASIs perfectly perform goals as instructed by operators, experts warn that this would plausibly lead towards totalitarianism, with human cognitive or physical capacity, and approval, not necessary to maintain power. The possibility of an "AGI dictatorship" was discussed by Elon Musk, Sam Altman, and Ilya Sutskever in 2017.
+
+
+== Superintelligence ban ==
+Due to the potential risks, there have been proposals to implement an international treaty to prevent its emergence. In October 2025, hundreds of public figures, including AI experts, Nobel Prize laureates, and national security officials signed a statement calling for a ban on superintelligence's development. Concern over ASI greatly increased in 2026. ControlAI published A Narrow Path, a policy plan proposing a phased set of domestic and international measures to prevent the development of superintelligent AI while preserving room for beneficial AI applications.
+
+
+=== Public ===
+Polling has indicated that overwhelming majorities in America and Britain oppose ASI development, are worried of extinction or disempowerment from its creation, and even if alignment is possible do not support its creation, believing it would destroy central parts of the human condition. 
+
+
+==== September 2026 CNN polls ====
+A September 2026 CNN poll found that a large majority of Americans were more worried than excited by the pace of AI progress and the prospect of AI surpassing human intelligence. CNN described "unusual political alliances" in opposition across party lines as forming on the subject.
+
+It also showed:
+
+
+==== Ruxandra Teslo polls ====
+A December 2026 poll published by writer Ruxandra Teslo surveyed American public opinion on artificial general intelligence and superintelligence, finding opposition to their development among the large majority of Americans and across every major demographic. The poll by Teslo found that 62% of Americans believe that it matters a great deal that humans remain the smartest thinkers on earth; 24% say it matters very little. It also found opposition to the development of artificial general intelligence; 20% support a world without work; 65% oppose. 14% support a purely 'relational' economy; 63% oppose. 12% would allow AIs to independently own and run firms; 66% oppose. 16% support ASI being generally allowed to write budgets, plan cities, and draft laws; 68% oppose. 
+Handoverist and successionist beliefs also receive overwhelming rejection. 13% say the posited future where humans "are like very pampered pets" - "comfortable, but with little role or control" - is good; 67% oppose. Only 16% support a world in which an ASI system "watches over the world, looks after people's needs, and prevents bad things from happening to them"; 59% oppose, even at the stated expense of "safety, comfort, and freedom from hardship". The Teslo poll also found that 9% support granting legal rights to advanced AI systems; 79% oppose.
+
+
+=== Governments and political parties ===
+In the United Kingdom, opposition spans the political spectrum, with Restore Britain, Labour Party, Green Party of England and Wales, and the Liberal Democrats all now supporting an immediate superintelligence ban. By the time of September 2026, 70 MPS and peers had requested a ban.
+In 2026, US senator Bernie Sanders and Congressman Greg Casar proposed the 19-page Ban Artificial Superintelligence Act, a bill that would halt prospective development of advanced AI and creation of superintelligence uncontrollable by humans until some Department of Artificial Intelligence, meant to provide strict oversight and testing of such research, was created at the Cabinet level. Several precursors were defined for superintelligence development, including recursive self-improvement.

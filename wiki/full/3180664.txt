@@ -1,0 +1,5 @@
+An articulated robot is a robot with rotary joints that has 6 or more degrees of freedom. This is one of the most commonly used robots in the industry today (many examples can be found from legged robots or industrial robots). Articulated robots can range from simple 6 degree-of-freedom structures to systems with 10 or more interacting joints and materials. They are powered by a variety of means, including electric motors. It is estimated that this market will reach $87.93 billion by 2032.
+Some types of robots, such as robotic arms, can be articulated or non-articulated.
+
+
+== Articulated robots ==

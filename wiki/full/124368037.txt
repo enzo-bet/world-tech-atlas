@@ -1,0 +1,21 @@
+Windows Server 2025 is the fourteenth and current major version of the Windows NT operating system produced by Microsoft to be released under the Windows Server brand name. It was released on November 1, 2024, and is based on Windows 11, version 24H2.
+Windows Server 2025 is the first version of Windows Server to be based on Windows 11, which was released over three years earlier.
+Microsoft announced that the sudo command feature would be available for Windows Server 2025. However, with the release of Windows 11 build 26052, it later confirmed that the feature would be available exclusively on Windows 11. Nevertheless, some users found sudo command traces on the preview. Microsoft stated that it was added by accident and would be disabled in future releases. Upgrade paths to Windows Server 2025 are available for Windows Server 2012 R2, Windows Server 2016, Windows Server 2019, and Windows Server 2022.
+
+
+== History ==
+Windows Server 2025 was revealed to be the name of the next major release of Windows Server with the release of the first Windows Server preview build (version 26040) to users in the Windows Insider program on January 26, 2024. It reached general availability on November 1, 2024.
+
+
+== Features ==
+Windows Server 2025 has the following features:
+
+Server Flighting, the ability to upgrade to a new release via Windows Update
+Pay-as-you-go subscription
+SMB over QUIC
+Hotpatching
+Windows Package Manager
+Windows Terminal as default command-line shell
+
+
+== Hardware requirements ==

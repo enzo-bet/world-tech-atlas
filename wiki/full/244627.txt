@@ -1,0 +1,47 @@
+Brainfuck is an esoteric programming language created in 1993 by Swiss student Urban Müller. Designed to be extremely minimalistic, the language consists of only eight simple commands, a data pointer, and an instruction pointer.
+Brainfuck is an example of a so-called Turing tarpit: it can be used to write any program, but it is not practical to do so because it provides so little abstraction that the programs get very long or complicated. While Brainfuck is fully Turing-complete, it is not intended for practical use but to challenge and amuse programmers. Brainfuck requires one to break down programs into small and simple instructions.
+The language takes its name from the slang term brainfuck, which refers to things so complicated or unusual that they exceed the limits of one's understanding, as it was not meant or made for designing actual software but to challenge the boundaries of computer programming.
+Because the language's name contains profanity, many substitute names are used, such as brainf*ck, brainfsck, branflakes, brainoof, brainfrick, BrainF, brainfreeze, and BF.
+Brainfuck also has many derivatives and equivalents, including !!Fuck, Binary Brainfuck, 100BF, BaguaFuck, and several others
+
+
+== History ==
+Müller designed Brainfuck with the goal of implementing the smallest possible compiler, inspired by the 1024-byte compiler for the FALSE programming language. Müller's original compiler was implemented in Motorola 68000 assembly on the Amiga and compiled to a binary with a size of 296 bytes. He uploaded the first Brainfuck compiler to Aminet in 1993. The program came with a "Readme" file, which briefly described the language, and challenged the reader "Who can program anything useful with it? :)". Müller also included an interpreter and some examples. A second version of the compiler used only 240 bytes.
+
+
+== Language design ==
+The language consists of eight commands. A Brainfuck program is a sequence of these commands. The commands are executed sequentially, with some exceptions: an instruction pointer begins at the first command, and each command it points to is executed, after which it normally moves forward to the next command. The program terminates when the instruction pointer moves past the last command.
+In the canonical abstract machine model for Brainfuck, a program operates on a one-dimensional tape of memory cells indexed from zero and unbounded to the right. Each cell contains an 8-bit unsigned integer (0–255) and is initialized to zero. Arithmetic on cells wraps modulo 256, so incrementing 255 produces 0 and decrementing 0 produces 255. A data pointer (initialized to point to the leftmost byte of the array) indicates the current cell on the tape and can move left or right. Moving left from the first cell (index 0) is undefined. The language provides eight commands that modify the tape, move the pointer, perform input/output (using the ASCII character encoding) or control loops.
+The eight language commands each consist of a single character:
+
+
+The much older language P′′ already featured three of these commands, >, [, and ], denoting them R, (, and ) instead, while the fourth P′′ command, denoted λ, combined + and < into one. As the Turing Machine that it modeled, P′′ lacked I/O commands.
+Loops [ … ] can be nested arbitrarily and all brackets must be properly matched, making the set of valid programs a context-free language. Many practical implementations allocate a finite array of cells (commonly at least 30 000 bytes) and use 8‑bit cells with wraparound, although neither the exact cell count nor wraparound behavior is required by all interpreters.
+In implementations with 8-bit unsigned cells and arithmetic wrapping at 256, one of the + or - instructions is redundant. Incrementing a cell by one is equivalent to decrementing it 255 times in succession, and decrementing by one is equivalent to incrementing it 255 times in succession. Accordingly, either the + instruction may be expressed as −255, or the - instruction as +255.
+Brainfuck programs are usually difficult to comprehend. This is partly because any mildly complex task requires a long sequence of commands and partly because the program's text gives no direct indications of the program's state. These, as well as Brainfuck's inefficiency and its limited input/output capabilities, are some of the reasons it is not used for serious programming. Nonetheless, like any Turing-complete language, Brainfuck is theoretically capable of computing any computable function or simulating any other computational model if given access to an unlimited amount of memory and time. A variety of Brainfuck programs have been written. Although Brainfuck programs, especially complicated ones, are difficult to write, it is quite trivial to write an interpreter for Brainfuck in a more typical language such as C due to its simplicity. Brainfuck interpreters written in the Brainfuck language itself also exist.
+
+
+== Examples ==
+
+
+=== Hello World! ===
+The following program prints "Hello World!" and a newline to the screen. Brainfuck uses ASCII for letters.
+
+For readability, this code has been spread across many lines, and blanks and comments have been added. Brainfuck ignores all characters except the eight commands +-<>[],. so no special syntax for comments is needed (as long as the comments do not contain the command characters). The code could just as well have been written as:
+
+Another example of 'Hello World' code is presented here. This version highlights the complexity of the language. For example, after printing 'e', it is necessary to increment cell #3 to switch to the letter 'l'. Displaying the second 'l' requires no further modifications, as cell 3 already contains 'l'.
+
+
+=== Adding two values ===
+As a first, simple example, the following code snippet will add the current cell's value to the next cell: Each time the loop is executed, the current cell is decremented, the data pointer moves to the right, that next cell is incremented, and the data pointer moves left again. This sequence is repeated until the starting cell is 0.
+
+This can be incorporated into a simple addition program as follows:
+c0final=((2mod256)+(5mod256))mod256=7mod256=7
+
+
+=== ROT13 ===
+This program enciphers its input with the ROT13 cipher. To do this, it must map characters A-M (ASCII 65–77) to N-Z (78–90), and vice versa. Also it must map a-m (97–109) to n-z (110–122) and vice versa. It must map all other characters to themselves; it reads characters one at a time and outputs their enciphered equivalents until it reads an EOF (here assumed to be represented as either -1 or "no change"), at which point the program terminates.
+
+
+== Simulation of abiogenesis ==
+In 2024, a Google research project used a slightly modified 10-command version of Brainfuck with separate read and write pointers and addition of pointer transfer commands as the basis of an artificial digital environment. In this environment, they found that replicators arose naturally and competed with each other for domination of the environment.

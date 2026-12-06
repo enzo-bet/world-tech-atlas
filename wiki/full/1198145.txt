@@ -1,0 +1,69 @@
+The IAI Harpy is an anti-radar loitering munition produced by Israel Aerospace Industries (IAI). 
+
+
+== History ==
+In the late 1980s, Kentron sold the designs for its ARD-10 loitering drone to IAI. 
+IAI then used those designs to develop the Harpy which was first tested in 1989.
+
+
+== Design ==
+The Harpy is designed to attack radar systems and is optimised for the suppression of enemy air defences (SEAD) role. It carries a high explosive warhead. 
+
+
+== Deployment ==
+The Harpy has been sold to several countries, including South Korea, India and China.
+In 2004, the Harpy became the focus of an effort by the United States to restrict arms transfers and the sales of advanced military technology to China. Sold to China in 1994 for around US$55 million, the loitering munitions were returned to Israel in 2004 under contract to be upgraded.  The United States, fearing that the Harpy would pose a threat to Taiwanese and American forces in the case of a war with China, demanded that Israel seize the loitering munitions and nullify the contract. According to Israel, the Harpy is an indigenously designed loitering munition, and does not contain any US-produced sub-systems.  In 2005, the loitering munitions were returned to China without being upgraded. This incident chilled relations between the United States and Israel, with Israel being suspended from its status as Security Cooperative Participant in the Joint Strike Fighter program. However, on 6 November 2005, Israel stated that it has been re-admitted into the program.
+
+
+== Specifications ==
+
+
+=== Harpy ===
+General characteristics
+
+Length: 2.7 m (8 ft 10 in)
+Wingspan: 2.1 m (6 ft 11 in)
+Gross weight: 135 kg (298 lb)
+Powerplant: 1 × UEL AR731 Wankel rotary engine, 28 kW (38 hp)
+Performance
+
+Maximum speed: 185 km/h (115 mph, 100 kn)
+Range: 200 km (120 mi, 110 nmi)
+Armament
+
+1 × 32 kg (70 lb) high-explosive warhead
+
+
+== Variants ==
+
+
+=== Mini Harpy ===
+Data from IAIGeneral characteristics
+Length: 2.5 m (8 ft 2 in)
+Wingspan: 2.9 m (9 ft 6 in)
+Gross weight: 41 kg (90 lb)
+Loitering speed: 55–85 kn (102–157 km/h; 63–98 mph)
+Operational altitude: 304–1,524 m (997–5,000 ft)
+Performance
+
+Maximum speed: 370 km/h (230 mph, 200 kn)
+Range: 100 km (62 mi, 54 nmi)
+Endurance: 2 hours
+Armament
+
+Warhead: up to 7.7 kg (17 lb)
+Circular error probable (CEP): <1 m (3 ft 3 in)
+Triple-homing capabilities - utilizing anti-radiation, electro-optical day and electro-optical night seekers
+
+
+=== Harpy NG ===
+
+
+== Operators ==
+
+ Azerbaijan
+ China
+ India
+ Israel
+ South Korea
+ Morocco

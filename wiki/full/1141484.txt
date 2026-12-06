@@ -1,0 +1,38 @@
+Web, traditionally styled WEB, is a computer programming system created by Donald Knuth as the first implementation of what he called "literate programming": his idea that one could create software as works of literature, by embedding source code in descriptive text, rather than the reverse. Unlike standard programming practice which relegates documentation to comments, the WEB approach is to write an article to document the making of the source code, and to include all the source code in that article, so as to be compilable therefrom.
+
+
+== Philosophy ==
+The common practice in most programming languages is that the primary text is source code, optionally supplemented by descriptive text in the form of comments. Knuth proposed that making the descriptive text primary was putting things in an order more convenient for human readers, rather than the order demanded by compilers.
+Much like TeX articles, the Web source text is divided into sections according to documentation flow.  For example, in CWEB, code sections are seamlessly intermixed in the line of argumentation.
+
+
+== Implementations ==
+The original WEB system depends on Pascal and comprises two programs:
+
+TANGLE, which produces compilable Pascal code from the source texts, and
+WEAVE, which through the use of TeX produces nicely-formatted, printable documentation from the same source texts.
+Others:
+
+CWEB (below) is a version of Web for the C programming language, while
+noweb is a separate literate programming tool, which is inspired by Web (as reflected in the name) and which is language agnostic.
+The most significant programs written in Web are TeX and Metafont.  Modern TeX distributions however use another program called Web2C to convert Web source to C.
+
+
+== CWEB ==
+
+CWEB is a computer programming system created by Donald Knuth and Silvio Levy as a follow-up to Knuth's WEB literate programming system, using the C programming language (and to a lesser extent the C++ and Java programming languages) instead of Pascal.
+Like WEB, it consists of two primary programs:
+
+CTANGLE, which produces compilable C code from the source texts, and
+CWEAVE, which produces nicely-formatted printable documentation using TeX.
+
+
+=== Features ===
+Can enter manual TeX code as well as automatic.
+Makes formatting of C code suitable for pretty-printing.
+Can define sections, and can contain documentation and codes, which can then be included into other sections.
+Writes the header code and main C code in one file, and can reuse the same sections, and then it can be tangled into multiple files for compiling.
+Uses #line directive so that any warnings or errors refer to the .w source.
+Include files.
+Change files, which can be automatically merged into the code when compiling/printing.
+Produces index of identifiers and section names in the printout.

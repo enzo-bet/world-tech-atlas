@@ -1,0 +1,12 @@
+The Orbiter Mini UAV System is an Israeli compact and lightweight unmanned aerial vehicle designed for use in military and security applications. It has been used in the Middle East since it was first developed. The system is used for 'Over The Hill' reconnaissance missions, low intensity conflicts and urban warfare operations as well as any close range ISTAR mission. It is manufactured by the Israeli company Aeronautics Defense Systems.
+Aeronautics announced in May 2015 the Orbiter 1K "Kingfisher" version with a fuselage adapted to carry a 2 kg (4.4 lb) explosive payload, turning it into a loitering munition.  It can be controlled by an operator, or is capable of being given a waypoint and independently scanning the area to detect and destroy a stationary or moving target.  If a target is not detected, the Orbiter 1K can return to base and land for reuse. The Orbiter 1K can fly for 2–3 hours carrying an electro-optical/infrared sensor with a unique warhead that, due to its low acoustic signature, "is not detected until two seconds before it starts its kill dive".  Aeronautics announced the armed loitering UAV achieved operational status in August 2016.
+
+
+== Accidents and incidents ==
+According to news reports, an Orbiter Mini UAV, operated by the Mexican Federal Government, likely the Federal Police, malfunctioned on December 17, 2010. During a surveillance operation, it crossed the border into US airspace and crashed in El Paso, Texas. No property was damaged, as the UAV apparently deployed a parachute during its descent. It was reported to and retrieved by U.S. Customs and Border Protection.
+
+
+== Operational history ==
+The Orbiter 1k was employed by the Azerbaijani Armed Forces during the 2020 Nagorno-Karabakh conflict.  In 2017, Israeli company Aeronautics Limited was hit with fraud charges and violation of Israel's export control laws. Israeli members of the company were found to have "demonstrated" their suicide drone with an actual strike on Armenians in the region. Critics maintained that Israeli supplying regimes cheap drones like these were fueling the conflict in Armenia and Azerbaijan.
+Iranian media claimed that Iranian military intercepted an Orbiter surveillance drone in its Hormozgan province during the 2026 Iran war. Israel said that it was unaware of any such incident.
+On 15 Novmbber 2026, the regular Iranian air defence force reported shooting down an Orbiter 4 drone over Nahavand.

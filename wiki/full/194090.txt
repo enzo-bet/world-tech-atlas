@@ -1,0 +1,44 @@
+MATE ( MAH-tay) is a desktop environment composed of free and open-source software that runs on Linux, and other Unix-like operating systems such as BSD, and Illumos.
+
+
+== Name ==
+MATE is named after the South American plant yerba mate and tea made from the herb, mate. The name is stylized in all capital letters to follow the nomenclature of other Free Software desktop environments like KDE Plasma and LXDE. The recursive backronym "MATE Advanced Traditional Environment" was subsequently adopted by most of the MATE community, again in the spirit of Free Software like GNU ("GNU's Not Unix!"). The use of a new name, instead of GNOME, avoids naming conflicts with GNOME components.
+
+
+== History ==
+Perberos, an Argentine user of Arch Linux, started the MATE project to fork and continue GNOME 2 in response to the negative reception of GNOME 3, which had replaced its traditional taskbar (GNOME Panel) with GNOME Shell. MATE aims to maintain and continue the latest GNOME 2 code base, frameworks, and core applications.
+MATE was initially announced for Debian on November 8, 2013, at its official website.
+MATE became an official Arch Linux community package in January 2014.
+
+
+== Component applications ==
+
+MATE has forked a number of applications which originated as GNOME Core Applications, and developers have written several other applications from scratch. The forked applications have new names, most of them from Spanish.
+
+
+== Development ==
+
+MATE fully supports the GTK 3 application framework. The project is supported by Ubuntu MATE lead developer Martin Wimpress and by the Linux Mint development team: 
+
+We consider MATE yet another desktop, just like KDE, Gnome 3, Xfce etc... and based on the popularity of Gnome 2 in previous releases of Linux Mint, we are dedicated to support it and to help it improve. The most popular Linux desktop was, and arguably is, Gnome 2.
+New features have been added to Caja such as undo/redo and diff viewing for file replacements. MATE 1.6 removes some deprecated libraries, moving from mate-conf (a fork of GConf) to GSettings, and from mate-corba (a fork of GNOME's Bonobo) to D-Bus.
+One of the aims of the MATE developers is to provide a traditional user experience while using the newest technologies. In MATE 1.20, which was released in February 2018, support for HiDPI was added and the GTK version got increased to 3.22. The MATE 1.22 release migrated many programs from Python 2 to Python 3 and from dbus-glib to GDBus. In an upcoming version, support for Wayland will be added. MATE 1.28.2 had greater support for Wayland, but did not provide a completely seamless fully native Wayland session yet.
+
+
+== Release history ==
+
+Note that between each release, development versions are tagged with odd-numbered version numbers. These are not announced as official releases.
+
+
+== Adoption ==
+The MATE website lists 27 Linux distributions and 5 Unix-like operating systems that support the MATE desktop environment.
+It is available on the official repositories of only 22 of those Linux distributions.
+
+
+== Reception ==
+
+MATE was praised for having a classic feel, with an "incredibly sharp" default theme and icon pack. In addition, it was praised for being lightweight within the Ubuntu MATE operating system, a version of the Ubuntu desktop that uses MATE as its primary desktop environment.
+MATE has been praised for its speed and optimization being used dominantly on older machines. It has also been praised for its massive theming capabilities allowing users to also install themes.
+The inclusion of GNOME Shell in GNOME 3 was a controversial decision. The users that preferred GNOME 2 have found MATE to be much more reliable for old-school users.
+Beginner users have praised the simplicity of MATE coming from its similarities to the Microsoft Windows operating system, the MATE Welcome app and other factors.
+In an article from January 18, 2026 author Dibakar Ghosh makes the case that "MATE is the best Linux desktop environment for retro computing enthusiasts" Performance over animation, designed to use a keyboard and mouse (not touchscreen). a desktop you store files and shortcuts on, and menus that aren't hidden behind 3 dot or hamburger menus. Suited to the person that wants something that is designed to get things done, rather than focused on being visually impressive.

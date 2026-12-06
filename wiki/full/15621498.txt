@@ -1,0 +1,64 @@
+Android Cupcake is the third version of the Android operating system developed by Google, being the successor to Android 1.1. It was released on April 27, 2009, and succeeded by Android Donut on September 15, 2009.
+Android Cupcake introduces a new virtual keyboard, marking a departure from the physical keyboard on the HTC Dream, and adds support for stereo Bluetooth. Cupcake improved features in its built-in apps: videos can be uploaded directly to YouTube, photos to Picasa, the Gmail app supports batch actions, and the web browser was updated to include a new JavaScript engine and copy-and-paste. Android Cupcake was the first major release of Android to use a confectionery-themed naming scheme, a scheme that continued until the release of Android 10 in 2019.
+By July 2010, Android Cupcake accounted for less than a quarter of active Android devices. User adoption of Android Cupcake began to decrease in the following months, with 4.7% of devices using Android Cupcake by January 2011. On June 30, 2017, Google ceased support for Android Market on Cupcake.
+
+
+== History ==
+
+In December 2008, the Android source was updated, making the "cupcake" branch public. The branch included support for stereo Bluetooth and fixed various issues with Android's email client. Around this time, reports emerged that the HTC Dream would receive an update for Android Cupcake. The cupcake branch was continuously updated in the months following its release, with an on-screen keyboard and notepad app being added in January 2009. The HTC Magic was unveiled in February as the first device to launch with Cupcake, notably lacking a physical keyboard.
+Android Cupcake was officially released on April 27, 2009. In the days following Cupcake's release, select HTC Dreams began receiving an over-the-air update for Android Cupcake.
+
+
+== System features ==
+
+
+=== Bluetooth ===
+Stereo Bluetooth was added, and Bluetooth support for in-car kits was fixed. Auto-pairing was added in Android Cupcake. The Advanced Audio Distribution and Audio/Video Remote Control Bluetooth profiles were also added.
+
+
+=== Keyboard ===
+A virtual keyboard was added, similar to the one on the iPhone. The virtual keyboard feature is necessary for devices lacking a physical keyboard, such as the HTC Magic. The virtual keyboard supports autocorrect, predictive text, custom dictionaries, and third-party keyboard layouts.
+
+
+=== User interface ===
+Slight adjustments to Android Cupcake's user interface were made, including the inclusion of transparency.
+
+
+=== Widgets ===
+Widgets can now be added to the home screen. Built-in widgets include a calendar and a music player, though developers can create their own.
+
+
+=== Other features ===
+Other features added in Android Cupcake include the saving of MMS attachments, support for pausing and resuming of downloads, support for MPEG-4 and 3GP videos, and SD card filesystem checking. The underlying kernel of the Android operating system, the Linux kernel, was updated to 2.6.27.
+
+
+== App features ==
+
+
+=== Android Market ===
+Browsing categories and filters were added to Android Market, Android Cupcake's app store.
+
+
+=== Camera ===
+Users can upload videos from the camera directly to YouTube. Photos can also be directly uploaded to Picasa. Startup times for the camera app were improved.
+
+
+=== Contacts ===
+User pictures can now be added to contacts. Google Talk integration was added to the contacts app. Similarly, the call log shows specific date and time stamps for events.
+
+
+=== Gmail ===
+The Gmail app was updated to allow batch operations, such as deleting or archiving multiple emails at once.
+
+
+=== Web browser ===
+Android Cupcake's web browser uses the Squirrelfish JavaScript engine. It supports searching within a page and copy and pasting. Other features added include tabbed bookmarks and history features.
+
+
+== Developer APIs ==
+Android Cupcake provides APIs for developers to use. Between Android 1.1 and Cupcake, there were over 1,000 changes to the Android API between Android 1.1 and Cupcake. Developers can:
+
+Create home screen widgets
+Use APIs for recording and playing back audio and video.
+Create replacement keyboards.
+Android Cupcake also added support for the OpenGL graphics API.

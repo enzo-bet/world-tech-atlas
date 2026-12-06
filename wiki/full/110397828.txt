@@ -1,0 +1,85 @@
+The iPhone 14 and iPhone 14 Plus are smartphones that were developed and marketed by Apple. They are the sixteenth-generation iPhones, succeeding the iPhone 13 and iPhone 13 Mini, and were announced during an Apple Event at Apple Park in Cupertino, California, on September 7, 2022, alongside the higher-priced iPhone 14 Pro and iPhone 14 Pro Max. The iPhone 14 and iPhone 14 Plus feature a 6.1-inch (15 cm) and 6.7-inch (17 cm) display, improvements to the rear-facing camera, and satellite connectivity for contacting emergency services. 
+The iPhone 14 was made available on September 16, 2022, and the iPhone 14 Plus was made available on October 7, 2022. The phones were priced at $799 and $899 respectively and both launched with iOS 16. Pre-orders for the iPhone 14 and iPhone 14 Plus began on September 9, 2022. Along with the iPhone 14 Pro and 14 Pro Max, the iPhone 14 and 14 Plus are the last iPhones to simultaneously feature both the Lightning port and the Ring/Silent switch, as their successors, the iPhone 15 and 15 Plus (announced on September 12, 2023), retain the Ring/Silent switch but use the universal USB-C connector, per European Commission regulation.
+The iPhone 14 does not have a "mini" version unlike its predecessor. Instead, Apple returned to a larger model with the iPhone 14 Plus. Apple had not introduced a "Plus" model iPhone since the iPhone 8 Plus in 2017. All iPhone 14 units sold in the United States ended support for physical SIM cards, making them the first iPhone models since the CDMA variant of the iPhone 4 not to come with a discrete SIM card reader, requiring activation by way of eSIM.
+The iPhone 14 and 14 Plus are the last standard iPhones to feature the notch (albeit smaller), as the iPhone 15 series and later feature the Dynamic Island (except the entry-level iPhone 16e and iPhone 17e, which continued to feature the notch for cost-saving measures). The iPhone 14 and 14 Plus are also the last iPhones to feature a 12 MP wide-angle camera sensor and a tempered glass back, as the iPhone 15 and 15 Plus feature a 48MP wide-angle sensor and a matte glass back, but still utilize a 12 MP sensor for the ultrawide lens.
+The iPhone 14 and 14 Plus were discontinued and removed from Apple's website on February 19, 2025, following the release of the iPhone 16e.
+
+
+== Overview ==
+The iPhone 14 and iPhone 14 Plus was announced alongside the higher-priced, iPhone 14 Pro and 14 Pro Max at Apple's "Far Out" event on September 7, 2022. The 6.7-inch variant of the iPhone 14 was originally rumored to be named as "iPhone 14 Max", as seen in Apple documentation. Apple started taking pre-orders on September 9, with general availability from September 16 for the iPhone 14 and October 7 for the iPhone 14 Plus. In a break with the iPhone Mini product line that had existed for the previous two generations, Apple did not unveil an iPhone 14 Mini. Its role in the product lineup was replaced by the new iPhone 14 Plus due to poor sales of the previous two generations.
+The iPhone 14 and iPhone 14 Plus was the first not to have physical SIM card slots, making them the first iPhone models since the CDMA variant of the iPhone 4 not to come with a discrete SIM card reader, requiring activation by way of eSIM.
+
+
+== Design ==
+
+The iPhone 14 and iPhone 14 Plus have an identical design to the iPhone 13, although the US models do not have a physical SIM tray.
+The iPhone 14 and iPhone 14 Plus are available in six colors: Blue, Purple, Midnight, Starlight, Yellow, and Product Red. Purple is a new color replacing Pink used on the iPhone 13 and iPhone 13 Mini. The yellow color option was added on March 7, 2023.
+The iPhone 14 and iPhone 14 Plus along with the iPhone SE (3rd generation) are the final iPhone models to feature the Product Red color option.
+
+
+== Hardware ==
+The iPhone 14 and 14 Plus are available in three internal storage configurations: 128, 256, and 512 GB. Both models have 6 GB of RAM, an increase over the previous iPhone 13 and 13 mini models' 4 GB of RAM. The iPhone 14 and 14 Plus have the same IP68 rating for dust and water resistance as their predecessors.
+
+
+=== Chipset ===
+The iPhone 14 and 14 Plus use a 5-nanometer Apple-designed SOC, the A15 Bionic, while the iPhone 14 Pro and 14 Pro Max have a newer A16 Bionic.
+The iPhone 14's A15 chip has a 6-core CPU, 5-core GPU, and a 16-core Neural Engine. It is identical to the A15 in the previous year's iPhone 13 Pro and 13 Pro Max, which has more memory (6 GB RAM) and an additional GPU core compared to the A15 in the non-Pro iPhone 13 models (4 GB RAM).
+The iPhone 14 was the first flagship model since the 2008 iPhone 3G to have a chip that was unchanged from the previous year. The Verge's Mitchell Clark attributed the unchanged chip to an attempt to maintain costs during the ongoing chip shortage and inflation surge. Clark also said the A15 "still outperforms the latest chips from Qualcomm and Google in most benchmarks", though the older chip may lead to the iPhone 14 and 14 Plus receiving fewer updates and losing support earlier than their Pro counterparts, similar to what happened with the iPhone 5c from 2013.
+
+
+=== Display ===
+The iPhone 14 features a 6.1-inch (155 mm) display with Super Retina XDR OLED technology at a resolution of 2532 × 1170 pixels and a pixel density of about 460 PPI with a refresh rate of 60 Hz. The iPhone 14 Plus features a 6.7-inch (170 mm) display with the same technology at a resolution of 2778 × 1284 pixels and a pixel density of around 458 PPI. Both models have typical brightness of up to 800 nits, and a max brightness of up to 1200 nits.
+
+
+=== Cameras ===
+The iPhone 14 and 14 Plus feature the same dual-camera system: one front-facing camera (12MP f/1.9), and two back-facing cameras: a wide (12MP f/1.5) and ultra-wide (12MP f/2.4) camera, with the wide and front-facing cameras having a faster aperture than the iPhone 13. The front-facing camera also has autofocus for the first time.
+The cameras use Apple's latest computational photography engine, called Smart HDR 4. Users can also choose from a range of photographic styles during capture, including rich contrast, vibrant, warm, and cool. Apple clarifies this is different from a filter because it works intelligently with the image processing algorithm during capture to apply local adjustments to an image, and the effects will be baked into the photos, unlike filters which can be removed after applying.
+The camera app contains Cinematic Mode, which allows users to rack focus between subjects and create (simulate) shallow depth of field using software algorithms. It is supported on wide and front-facing cameras in 4K at 30 fps and 60 fps.
+An "Action mode" feature was added to extend the electrical video stabilization. When activated, a smaller crop of the image sensor is read out for video recording. While reducing the field of view, a wider area around it can be used as buffer against shakes. The area read out from the image sensor is moved between frames to counteract hand movements.
+
+
+=== Battery ===
+The iPhone 14 is equipped with slightly longer battery life compared to the iPhone 13. According to Apple, the iPhone 14 (3,279 mAh) can provide up to 20 hours of video playback, 16 hours of streaming video playback, and 80 hours of audio playback. Its predecessor, the iPhone 13 (3,240 mAh), is rated for up to 19 hours of video playback, 15 hours of streaming video playback, and 75 hours of audio playback. The larger iPhone 14 Plus (4,325 mAh) variant provides up to 26 hours of video playback.
+The iPhone 14 and 14 Plus as well as the iPhone 14 Pro, Pro Max, and the iPhone 13 and older do not support viewing the Cycle Count, Manufacture Date, and First Use Date in the Battery Health (& Charging) section in Settings, as this is only supported on the iPhone 15 series and later. The Charge Limit feature is also not supported. Optimized Battery Charging is the only feature similar to the charge limit, but it does not limit the charges unlike the native limit, usually charging to 100% normally when it needs to.
+
+
+== Software ==
+
+The iPhone 14 and 14 Plus originally shipped with iOS 16. The next-generation Qi2 wireless charging standard was added to the iPhone 14 and 14 Plus with the update to iOS 17.2. The latest version of iOS, iOS 27, supports the iPhone 14 and 14 Plus.
+
+
+== Specifications ==
+
+
+== Satellite connectivity ==
+Apple's new Emergency SOS via satellite service for iPhone 14 and iPhone 14 Pro models uses the spectrum in L and S bands designated for mobile satellite services by ITU Radio Regulations. When an iPhone user makes an Emergency SOS via satellite request, the message is received by an orbiting satellite operated by Globalstar. The satellite then sends the message down to ground stations located across the globe.
+As of November 2022, Globalstar operates a constellation of 25 satellites in low Earth orbit, with plans to enhance this in the future via its partnership with Apple.
+The service became available to US and Canada on November 15, 2022, and to the UK, Germany, Ireland, and France on December 13, 2022. From May 15, 2023, the service became available in Australia and New Zealand. However, it is not the first mobile phone to combine both cellular and satellite connectivity.
+
+
+== Criticism ==
+
+
+=== Similar to previous generation ===
+The iPhone 14 and 14 Plus were known to be the most disappointing models of the series due to reusing the A15 Bionic chip from the iPhone 13 Pro, while the iPhone 14 Pro got the A16 Bionic chip, which was the latest at the time, so performance differences were almost no different from the iPhone 13. As a result, it is highly likely that the iPhone 14 and 14 Plus will lose support at the same time as the iPhone 13 Pro and 13 Pro Max as well as the iPhone 13 and 13 mini, as both models use the same architecture (iPhone 13 Pro), similar to what happened with the iPhone 5c. 
+The iPhone 14 and 14 Plus also retained the notch while the iPhone 14 Pro and Pro Max got the Dynamic Island. As a result, certain sources claimed that the iPhone 14 should have been named the iPhone 13s, but Apple had already stopped using the "S" moniker entirely after the iPhone XS. Additionally, the lack of a 120 Hz display, though also standard on the iPhone 15 and 16 non-Pro models, was another disappointment from users.
+Furthermore, the camera on the iPhone 14 and 14 Plus also retained the older 12 MP wide-angle camera sensor from the iPhone 13, which made it outdated compared to the 48 MP camera sensor on the iPhone 14 Pro and Pro Max, as well as Android competitors like the Samsung Galaxy S22 and Google Pixel 7 released in the same year, which featured 50 MP wide-angle sensors (though they still captured 12 MP images by default). Apple fixed this mistake by adding a 48 MP wide-angle camera sensor inherited from the iPhone 14 Pro on the iPhone 15 and 15 Plus.
+Unlike the standard iPhone 14, that became the best-selling iPhone model of 2023 later in its lifecycle along with its Pro siblings, the iPhone 14 Plus was the worst-selling model in the lineup, as it was only priced $200 cheaper than the flagship iPhone 14 Pro Max and had the same specs as the regular iPhone 14, leading to people ignoring the Plus model entirely and going with the Pro Max model (and base models later on) instead.
+This led to people skipping the iPhone 14 and 14 Plus entirely early in its lifecycle, opting for the discounted iPhone 13 or the iPhone 14 Pro instead. However, the standard iPhone 14 became the best-selling iPhone model of 2023 later in its lifecycle. As a result of this, Apple cut production lines for the iPhone 14 and 14 Plus with immediate effect, and allocated them for the iPhone 14 Pro and Pro Max instead. It also made the iPhone 14 and 14 Plus one of the most disappointing releases in Apple’s history, similar to what happened with the iPhone 5c, iPhone 8, iPhone 12 Mini, and iPhone 13 Mini.
+
+
+=== Crash Detection false positives ===
+
+Crash Detection is a feature built into the iPhone 14 that is designed to detect severe car crashes and automatically initiates an emergency phone call 20 seconds after it is detected unless the user cancels it. Since its release, there have been many reports stating that the feature was automatically turned on during rollercoaster rides, due to the fact that the rides suddenly stop after going at high speeds, as happens in a car crash.
+Emergency dispatchers have received many false alarm calls from iPhone 14 and Apple Watch users who have been skiing safely. In Colorado, a wave of false 9-1-1 calls led Aspen Mountain to advise device owners to upgrade their operating systems or disable the feature. In Japan's Hida Mountains, emergency dispatchers reported 134 false emergency calls, more than 14% of the total emergency call volume, between December 16, 2022, and January 23, 2023, attributed to Crash Detection triggering while an iPhone 14 owner was skiing.
+
+
+=== Repairability ===
+While the iPhone 14 was originally lauded for its innovative new hardware design and recommended by iFixit, concerns over software limitations on parts not authorized by Apple caused iFixit to decrease their evaluation to a 4/10 or "not recommended" in September 2023.
+
+
+== Discontinuation ==
+To comply with mandates, the iPhone 14 and 14 Plus along with the iPhone SE (3rd generation) were discontinued in the European Union in December 2024, completing the iPhone's transition from Lightning to USB-C. The iPhone 14, 14 Plus, and iPhone SE (3rd generation) were discontinued and removed from Apple's official website worldwide on February 19, 2025, following the release of the iPhone 16e. They are the sixth non-budget iPhones to be discontinued following the release of a budget model in an earlier month, rather than following the release of a new series in a later month such as September.
+
+
+== Release dates ==

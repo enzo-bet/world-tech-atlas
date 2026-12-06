@@ -1,0 +1,79 @@
+Vodacom Group Limited is a South African mobile communications company, providing voice, messaging, data and converged services to about 250 million customers across Africa, of whom 108 million use its financial services (September 2026). It is 65.1% owned by the British group Vodafone, whose largest shareholder since July 2026 has been Vega, the investment vehicle of the family of French businessman Xavier Niel.
+From its roots in South Africa, Vodacom has grown its operations to include networks in Egypt, Kenya, Ethiopia, Tanzania, the Democratic Republic of the Congo, Mozambique, and Lesotho, and provides business services to customers in over 32 African countries, including Nigeria, Zambia, Angola, Kenya, Ghana, Côte d'Ivoire, and Cameroon.
+
+
+== History ==
+It was owned in a 50/50 partnership by the South African telecommunications giant Telkom and British multinational operator Vodafone. On 6 November 2008, Vodafone announced that it had agreed to increase its stake to 64.5%, and Telkom said that it would spin off its remaining holding by listing it on the Johannesburg Stock Exchange (JSE). On 1 April 2011, Vodacom officially unveiled its new change in branding from blue to red, using the same style as its parent company, Vodafone.
+In December 2022, Vodacom acquired a 55% stake in Vodafone Egypt from Vodafone, paying partly in cash and partly with 242 million new Vodacom shares; as a result, Vodafone's shareholding in Vodacom rose from 60.5% to 65.1%.
+Vodacom provides coverage to Mount Kilimanjaro, which was the highest point in the world to be covered by GSM, until Axiata (through its subsidiary Ncell) provided coverage at the top of Mount Everest, the highest point in the world. Vodacom was aided by its optimistic advertisements at the early stages of the democratic South Africa, including the yebo gogo campaign which is still in effect today in Africa. Vodacom is the leading cellular network in South Africa with a market share of over 40% and more than 45 million users. The company has an estimated market share of 58% and more than 103 million customers across Africa.
+In 2021, Vodacom proposed a merger with fibre group Maziv. In October 2024, the South African Competition Tribunal blocked the proposed merger. In November 2024, Vodacom said it would not look into other M&A deals.
+In August 2025, Vodacom announced that it had made South Africa's first native call over 5G. The call used Vodacom's Single Packet Core, and was made using Vodacom's test network - a step towards the company officially rolling out native 5G call services in SA.
+In the same month, Vodacom's proposed acquisition of a 30% to 34.95% shareholding in fiber network operator Maziv, the parent company of Vumatel and Dark Fibre Africa (DFA), was approved by the South African Competition Appeals Court.
+The Court set aside the order of the Tribunal that prohibited the merger. However, on top of existing terms that were proposed, to limit anti-competitiveness in the South African fiber market, additional concessions were agreed upon to limit Vodacom's influence over Maziv, and expand the former's capital expenditure commitments. After final approval from the regulator ICASA, the acquisition took effect on 1 December 2025, four years after it was first announced.
+In December 2025, Vodacom announced its intention to increase its shareholding in Kenyan telecoms company Safaricom by 20%, taking its total ownership to a controlling shareholding of about 55%. The deal also includes an upfront payment of R5.3 billion to secure the right to future Safaricom dividends that would otherwise go to the Kenyan government. At the time of the announcement, Safaricom held a 60% mobile market share in Kenya, and was valued at around R148 billion.
+After the High Court of Kenya suspended the sale in May 2026, the Court of Appeal lifted the order on 26 June 2026, and Vodacom completed the acquisition on 30 June 2026, taking its stake in Safaricom to about 55%. On 15 September 2026, a three-judge bench of the High Court declared the sale of the government's 15% stake unconstitutional for lack of meaningful public participation and ordered the shares returned to the state. Both Vodacom and the Kenyan government appealed, and in October 2026 the Court of Appeal agreed to fast-track the case; Vodacom retains control of Safaricom pending the outcome.
+
+
+== Technology ==
+Vodacom South Africa  provides 3G, 4G, and UMTS networks in South Africa, and also offers HSPA+ (21.1 Mbit/s), HSUPA (42 Mbit/s, 2100 MHz), Wi-Fi, WiMAX, and LTE services. Vodacom was the first cellular provider to introduce LTE in South Africa. On 21 October 2015, Vodacom launched its fibre product to the home user. On 7 April 2017, Vodacom's 4G+ network in Brooklyn Mall, Pretoria achieved 240 Mbit/s in a speed test. Vodacom launched Africa's first commercial 5G network in Lesotho in 2018, and in early 2020 it launched 5G in South Africa, initially available in Johannesburg, Pretoria and Cape Town.
+In February 2022, Vodacom Group partnered with Amdocs, an Israeli-founded multinational telecommunications software company, to enhance its customer experience and billing systems with a cloud-native platform. As part of its modernization strategy, Vodacom implemented cloud-native charging solutions to unify its IT architecture across regional operations. The partnership also established an African Center of Excellence aimed at improving operational efficiencies and accelerating the deployment of 5G services across Vodacom's subsidiaries, including its networks in Tanzania, Mozambique, and the Democratic Republic of the Congo (DRC).
+
+
+== Competition ==
+Across Africa, Vodacom competes with several pan-African telecommunications groups. In South Africa its main rival is MTN Group, which reports more than 300 million subscribers in sixteen markets. In East and Central Africa it competes with Airtel Africa, a subsidiary of India's Bharti Airtel, and with Orange, notably in the Democratic Republic of the Congo and Egypt. In Tanzania, the Malagasy group Axian became a direct competitor after buying Tigo from Millicom in 2022. Elsewhere on the continent, Maroc Telecom, 53% owned by the Emirati group e& (formerly Etisalat) since 2014, is among the other large pan-African operators.
+
+
+== Member companies ==
+As at 31 March 2026, the main operating companies of the Vodacom Group were the following. Customer numbers are for the year ended 31 March 2026; Safaricom has been consolidated since 30 June 2026.
+
+1 The sale of the Kenyan government's 15% stake was declared void by the High Court of Kenya in September 2026; the ruling is under appeal.
+2 90-day active customers.
+3 Effective shareholding, held through Safaricom and directly.
+
+
+== Ownership ==
+The shares of Vodacom Group are listed and traded on the JSE, under the ticker symbol: VOD. Vodafone holds 65.1% of the company through its subsidiaries, and the Public Investment Corporation about 12.2%. The shareholding in the group's stock was as depicted in the table below in May 2022.
+
+Institutional investors include, in order of held stock, the Public Investment Corporation (also known as PIC, wholly owned by the South African Government), Lazard (US), Blackrock (US), The Vanguard Group (US), Government of Singapore Investment Corporation (also known as GIC, Singapore), Old Mutual (ZA), Abax (ZA), Sanlam (ZA), and State Street Global Advisors (US).
+Since July 2026, Vodafone's largest shareholder has been Vega, a company wholly owned by the family group of Xavier Niel, which bought the 16.2% stake previously held by e& (formerly Etisalat) for about £4.4 billion.
+
+
+== Sports sponsorships ==
+Vodacom has been one of the main sponsors of South African sport since its launch.
+
+
+=== Rugby union ===
+Vodacom's involvement with South African rugby dates back to the 1995 Rugby World Cup, a year after its launch. In 1996 it became title sponsor of the South African leg of the Super 12, later Super Rugby, and it also sponsored the Springboks from 1994. In June 2017, Vodacom gave up its exclusive telecommunications rights with the national team so that SA Rugby could sign MTN as the Springboks' main sponsor.
+When South African franchises joined the United Rugby Championship in 2021, Vodacom became the competition's title sponsor in South Africa, under the name Vodacom United Rugby Championship. In August 2025, Vodacom and SA Rugby signed a new agreement making it the first exclusive official telecommunications partner of all the national teams, including the men's and women's fifteen-a-side and sevens Springbok teams, and of the competitions run by SA Rugby.
+Vodacom has sponsored the Pretoria-based Bulls, known as the Vodacom Bulls, since 2004. It also held the naming rights to their home ground, Loftus Versfeld, until 2010, before restoring the stadium's historic name.
+
+
+=== Football ===
+In football, Vodacom sponsors the two Soweto rivals, Kaizer Chiefs and Orlando Pirates, both of which play in the Premier Soccer League. Since 2025 it has also organised the Tsamaya Pre-Season Tour, which takes a group of supporters on the two clubs' pre-season tours in Europe.
+
+
+== Controversies ==
+
+
+=== JSE listing ===
+On May 17, 2009, a court dismissed a joint Congress of South African Trade Unions (COSATU) and ICASA application to stop Vodacom's JSE listing. Chegoane Mabelane, a South African article writer and prominent supporter of both African National Congress (ANC) and its alliances; in one of his articles stated that the interdict to stop the listing was fair.
+In January 2010, the Sunday Times alleged that Alan Knott-Craig (Senior), former Vodacom CEO, helped his son, Alan Knott-Craig with business ventures using Vodacom's resources. He also allegedly awarded a multimillion-rand contract to a marketing and advertising company run by his family members.
+
+
+=== "Please Call Me" ===
+In 2008, former employee Nkosana Makate took Vodacom to court, claiming that the profitable "Please Call Me" message service was originally his invention and demanding compensation. Eight years later, Makate eventually won his case in the Constitutional Court. Makate then entered negotiations with Vodacom for a 15% cut of the R70 billion ($4.74 billion) he claims "Please Call Me" has earned for Vodacom since its inception.
+A 2014 judgement in the South Gauteng High Court supported Makate's claim to having originated "Please Call Me." The court heard that, in November 2000, Makate had shared his idea (initially termed the "buzz" idea) with Philip Geissler, then board member and director of product development and management at Vodacom. Geissler had agreed to give Makate a cut should the "Please Call Me" innovation prove a success (however, there was no such agreement, written, oral, or implied – and no evidence to support it). Makate's witnesses presented emails sent by Geissler (Geissler was never called to testify by either party, raising suspicion that both parties would not have benefited from what Geissler would say under oath) and an article in Vodacom's "Talk Time" internal newsletter (such newsletter was written, edited, and printed by a third party in Cape Town) which acknowledged and praised Makate for his idea and his contribution to the product.
+The court also rejected former CEO Alan Knott-Craig's claim that he had come up with the idea. Knott-Craig had published the claim in his autobiography, and later repeated in court, that he had the idea while watching two security guards trying to communicate on phones without airtime. Yet the High Court found against Makate's claim for compensation, holding Vodacom's argument that Geissler had not had the authority to promise Makate such compensation and that the debt would have expired (in legal terms, been prescribed) within three years.
+Makate took the case on appeal, and then took it to the Constitutional Court. In April 2016, Justice Chris Jafta found in Makate's favour and against Vodacom, overturning both judgements by the High Court, finding that Geissler had the authority to promise compensation, and that Makate's case was not based on an unpaid debt. In Jafta's words: “In not compensating the applicant [Makate] [….] Vodacom associated itself with the dishonourable conduct of its former CEO, Mr Knott-Craig and his colleague, Mr Geissler, and this leaves a sour taste in the mouth. It is not the kind of conduct to be expected from an ethical corporate entity.”
+In an open letter to Makate on Facebook, civic society non-profit Right2Know congratulated Makate. Right2Know used the letter to draw attention to the hypocrisy of multinational corporations which claim to support young black South African innovators such as Makate, but whose anti-competitive practices often strangle meaningful innovation. The letter also drew attention to the fact that South Africa's telecommunications duopoly (Vodacom–MTN) had led to the kind of unaffordable tariffs which made the "Please Call Me" service so successful with impoverished consumers in the first place.
+On 4 November 2025, days before the Supreme Court of Appeal was due to rehear the matter, Vodacom settled with Makate out of court. The amount has not been disclosed.
+
+
+=== Neotel attempted takeover ===
+In October 2013, Vodacom announced it would be acquiring Neotel in a potential US$590 million deal. Even though regulatory approval by the Independent Communications Authority of South Africa (ICASA) was obtained in 2015, the deal ultimately collapsed in March 2016 after competitors successfully challenged the transfer of Neotel's licenses and spectrum to Vodacom in court.
+
+
+== Smartphone launches ==
+Vodacom launched iPhone 7 in South Africa on 14 October 2016. It launched the iPhone Xs and Xs Max on 28 September 2018 starting at R21,999 ($1,650) on a 24 month contract.
+The Samsung Galaxy S8 was officially launched on 5 May 2017.
+In 2017, TechCrunch reported that Vodacom partnered with GameMine in a $20 million deal to install subscription-based mobile games on Vodacom's smartphones.

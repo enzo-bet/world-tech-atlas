@@ -1,0 +1,100 @@
+In classical cryptography, the Hill cipher is a polygraphic substitution cipher based on linear algebra. Invented by Lester S. Hill in 1929, it was the first polygraphic cipher in which it was practical (though barely) to operate on more than three symbols at once.
+The following discussion assumes an elementary knowledge of matrices.
+
+
+== Encryption ==
+Each letter is represented by a number modulo 26. Though this is not an essential feature of the cipher, this simple scheme is often used:
+
+To encrypt a message, each block of n letters (considered as an n-component vector) is multiplied by an invertible n × n matrix, against modulus 26. To decrypt the message, each block is multiplied by the inverse of the matrix used for encryption.
+The matrix used for encryption is the cipher key, and it should be chosen randomly from the set of invertible n × n matrices (modulo 26). The cipher can, of course, be adapted to an alphabet with any number of letters; all arithmetic just needs to be done modulo the number of letters instead of modulo 26.
+Consider the message 'ACT', and the key below (or GYB/NQK/URP in letters):
+
+(6241131610201715)
+Since 'A' is 0, 'C' is 2 and 'T' is 19, the message is the vector:
+
+(0219)
+Thus the enciphered vector is given by:
+
+(6241131610201715)(0219)=(67222319)≡(15147)(mod26)
+which corresponds to a ciphertext of 'POH'. Now, suppose that our message is instead 'CAT', or:
+
+(2019)
+This time, the enciphered vector is given by:
+
+(6241131610201715)(2019)=(31216325)≡(5813)(mod26)
+which corresponds to a ciphertext of 'FIN'. Every letter has changed. The Hill cipher has achieved Shannon's diffusion, and an n-dimensional Hill cipher can diffuse fully across n symbols at once.
+
+
+== Decryption ==
+In order to decrypt, we turn the ciphertext back into a vector, then simply multiply by the inverse matrix of the key matrix (IFK/VIV/VMI in letters). We find that, modulo 26, the inverse of the matrix used in the previous example is:
+
+(6241131610201715)−1(mod26)≡(85102182121128)
+Taking the previous example ciphertext of 'POH', we get:
+
+(85102182121128)(15147)=(260574539)≡(0219)(mod26)
+which gets us back to 'ACT', as expected.
+One complication exists in picking the encrypting matrix:
+
+Not all matrices have an inverse. The matrix will have an inverse if and only if its determinant is invertible modulo n, where n is the modular base.
+Thus, if we work modulo 26 as above, the determinant must be nonzero, and must not be divisible by 2 or 13. If the determinant is 0, or has common factors with the modular base, then the matrix cannot be used in the Hill cipher, and another matrix must be chosen (otherwise it will not be possible to decrypt). Fortunately, matrices which satisfy the conditions to be used in the Hill cipher are fairly common.
+For our example key matrix:
+
+|6241131610201715|=6(16⋅15−10⋅17)−24(13⋅15−10⋅20)+1(13⋅17−16⋅20)=441≡25(mod26)
+So, modulo 26, the determinant is 25. Since 25=52 and 26=2×13, 25 has no common factors with 26, and this matrix can be used for the Hill cipher.
+The risk of the determinant having common factors with the modulus can be eliminated by making the modulus prime. Consequently, a useful variant of the Hill cipher adds 3 extra symbols (such as a space, a period and a question mark) to increase the modulus to 29 as 27 is 3 cubed and 28 is 2 times 14 or 4 times 7 .
+
+
+== Example ==
+Let
+
+K=(3325)
+be the key and suppose the plaintext message is 'HELP'. Then this plaintext is represented by two pairs
+
+HELP→(HE),(LP)→(74),(1115)
+Then we compute
+
+(3325)(74)≡(78)(mod26), and
+(3325)(1115)≡(019)(mod26)
+and continue encryption as follows:
+
+(78),(019)→(HI),(AT)
+The matrix K is invertible, hence K−1 exists such that KK−1=K−1K=I2.
+The inverse of K can be computed by using the formula
+(abcd)−1=(ad−bc)−1(d−b−ca)
+This formula still holds after a modular reduction if a modular multiplicative inverse is used to compute (ad−bc)−1. Hence in this case, we compute
+
+K−1≡9−1(523243)≡3(523243)≡(1517209)(mod26)
+HIAT→(HI),(AT)→(78),(019)
+Then we compute
+
+(1517209)(78)=(241212)≡(74)(mod26), and
+(1517209)(019)=(323171)≡(1115)(mod26)
+Therefore,
+
+(74),(1115)→(HE),(LP)→HELP.
+
+
+== Security ==
+The basic Hill cipher is vulnerable to a known-plaintext attack because it is completely linear. An opponent who intercepts n2 plaintext/ciphertext character pairs can set up a linear system which can (usually) be easily solved; if it happens that this system is indeterminate, it is only necessary to add a few more plaintext/ciphertext pairs. Calculating this solution by standard linear algebra algorithms then takes very little time.
+While matrix multiplication alone does not result in a secure cipher it is still a useful step when combined with other non-linear operations, because matrix multiplication can provide diffusion. For example, an appropriately chosen matrix can guarantee that small differences before the matrix multiplication will result in large differences after the matrix multiplication. Indeed, some modern ciphers use a matrix multiplication step to provide diffusion.  For example, the MixColumns step in AES is a matrix multiplication. The function g in Twofish is a combination of non-linear S-boxes with a carefully chosen matrix multiplication (MDS).
+
+
+=== Key space size ===
+The key space is the set of all possible keys. The key space size is the number of possible keys. The effective key size, in number of bits, is the binary logarithm of the key space size.
+There are 26n2 matrices of dimension n × n. Thus log2(26n2) or about 4.7n2 is an upper bound on the key size of the Hill cipher using n × n matrices. This is only an upper bound because not every matrix is invertible and thus usable as a key. The number of invertible matrices can be computed via the Chinese Remainder Theorem. I.e., a matrix is invertible modulo 26 if and only if it is invertible both modulo 2 and modulo 13.
+The number of invertible n × n matrices modulo 2 is equal to the order of the general linear group GL(n,Z2). It is 
+
+2n2(1−1/2)(1−1/22)⋯(1−1/2n).
+Equally, the number of invertible matrices modulo 13 (i.e. the order of GL(n,Z13)) is
+
+13n2(1−1/13)(1−1/132)⋯(1−1/13n).
+The number of invertible matrices modulo 26 is the product of those two numbers. Hence it is
+
+26n2(1−1/2)(1−1/22)⋯(1−1/2n)(1−1/13)(1−1/132)⋯(1−1/13n).
+Additionally it seems to be prudent to avoid too many zeroes in the key matrix, since they reduce diffusion. The net effect is that the effective keyspace of a basic Hill cipher is about 4.64n2−1.7. For a 5 × 5 Hill cipher, that is about 114 bits. Of course, key search is not the most efficient known attack.
+
+
+== Mechanical implementation ==
+When operating on 2 symbols at once, a Hill cipher offers no particular advantage over Playfair or the bifid cipher, and in fact is weaker than either, and slightly more laborious to operate by pencil-and-paper. As the dimension increases, the cipher rapidly becomes infeasible for a human to operate by hand.
+A Hill cipher of dimension 6 was implemented mechanically. Hill and a partner were awarded a patent (U.S. patent 1,845,947) for this device, which performed a 6 × 6 matrix multiplication modulo 26 using a system of gears and chains.
+Unfortunately the gearing arrangements (and thus the key) were fixed for any given machine, so triple encryption was recommended for security: a secret nonlinear step, followed by the wide diffusive step from the machine, followed by a third secret nonlinear step. (The much later Even–Mansour cipher also uses an unkeyed diffusive middle step). Such a combination was actually very powerful for 1929, and indicates that Hill apparently understood the concepts of a meet-in-the-middle attack as well as confusion and diffusion. Unfortunately, his machine did not sell.

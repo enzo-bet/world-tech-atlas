@@ -1,0 +1,119 @@
+3D computer graphics, sometimes called 3D computer-generated imagery (3D-CGI), refers to computer graphics that use a three-dimensional (3D) representation of geometric data (often Cartesian) stored in the computer for the purposes of performing calculations and rendering digital images, usually 2D images but sometimes 3D images. The resulting images may be stored for viewing later (possibly as an animation) or displayed in real time.
+3D computer graphics, contrary to what the name suggests, are most often displayed on two-dimensional displays. Unlike 3D film and similar techniques, the result is two-dimensional, without visual depth. Increasingly, 3D graphics are also displayed on 3D displays, such as in virtual reality systems.
+3D graphics stand in contrast to 2D computer graphics which typically use completely different methods and formats for creation and rendering.
+3D computer graphics rely on many of the same algorithms as 2D computer vector graphics in the wire-frame model and 2D computer raster graphics in the final rendered display. In computer graphics software, 2D applications may use 3D techniques to achieve effects such as lighting, and similarly, 3D may use some 2D rendering techniques.
+The objects in 3D computer graphics are often referred to as 3D models. Unlike the rendered image, a model's data is contained within a graphical data file. A 3D model is a mathematical representation of any three-dimensional object; a model is not technically a graphic until it is displayed. A model can be displayed visually as a two-dimensional image through a process called 3D rendering, or it can be used in non-graphical computer simulations and calculations. With 3D printing, models are rendered into an actual 3D physical representation of themselves, with some limitations as to how accurately the physical model can match the virtual model.
+
+
+== History ==
+
+William Fetter was credited with coining the term computer graphics in 1961 to describe his work at Boeing. Sketchpad, written by Ivan Sutherland and demonstrated in 1963 at the Massachusetts Institute of Technology's Lincoln Laboratory, was an interactive program for two-dimensional drawing. Displaying a perspective view beside top, front, and side views, Timothy E. Johnson's Sketchpad III extended that system in the same year to interactive wire-frame models in three dimensions. Hidden edges remained visible.
+Shading research through the mid-1970s made polygonal models look continuous rather than faceted. Point-by-point shading of solid objects, together with the problem of deciding which regions lie in shadow, was set out by Arthur Appel in 1968. Henri Gouraud's 1971 method calculated illumination at polygon vertices and interpolated it across each face, which reduced the visible seams between polygons. Tighter highlights on a polygonal approximation of a curved surface came from Bui Tuong Phong's 1975 model, which interpolated surface normals and evaluated a specular term at each sample.
+One of the first displays of computer animation was Futureworld (1976), which included an animation of a human face and a hand that had originally appeared in the 1972 experimental short A Computer Animated Hand, created by University of Utah students Edwin Catmull and Fred Parke.
+3-D computer graphics software began appearing for home computers in the late 1970s. The earliest known example is 3D Art Graphics, a set of 3-D computer graphics effects, written by Kazumasa Mitazawa and released in June 1978 for the Apple II.
+Turner Whitted's 1980 illumination model continued rays past the first surface, so reflection, refraction, and shadows from point lights were computed together. The method he extended was rays cast from the viewer, which he credited to Appel, rather than rays followed outward from the lamps. Distributed ray tracing, published in 1984 by Robert L. Cook, Thomas Porter, and Loren Carpenter, replaced those exact secondary rays with stochastic samples. Motion blur, depth of field, penumbras, translucency, and glossy reflection were effects those samples could produce. James T. Kajiya's rendering equation, presented at SIGGRAPH 1986, writes light transport as one integral equation, of which Whitted's model and distributed ray tracing are approximations. Beyond a fixed tree of reflection and refraction rays, path tracing, the Monte Carlo solution he described, simulates a wider range of optical effects.
+For feature animation, Robert L. Cook, Loren Carpenter, and Edwin Catmull described the Reyes architecture in 1987: each surface is diced into micropolygons, shaded in that surface's own coordinates, and tested for visibility by stochastic sampling into a z-buffer. On Silicon Graphics and Sun workstations, artists at Pixar built the models for Toy Story (1995), and RenderMan produced the frames. John Lasseter directed the film, the first theatrical motion picture whose imagery was entirely computer-generated. One chip integrating transform, lighting, and rendering, which NVIDIA called the world's first graphics processing unit, was the GeForce 256, unveiled on 31 August 1999.
+The first head-mounted display for virtual reality was patented in 1960, and the Oculus Rift project began with a Kickstarter campaign in 2012.
+
+
+== Overview ==
+3D computer graphics production workflow falls into three basic phases:
+
+3D modeling – the process of forming a computer model of an object's shape
+Layout and CGI animation – the placement and movement of objects (models, lights, etc.) within a scene
+3D rendering – the computer calculations that, based on light placement, surface types, and other qualities, generate (rasterize the scene into) an image
+
+
+=== Modeling ===
+
+The modeling describes the process of forming the shape of an object. The two most common sources of 3D models are those that an artist or engineer originates on a computer with a 3D modeling tool, or models scanned into a computer from real-world objects (polygonal modeling, patch modeling, and NURBS modeling are some popular tools used in 3D modeling). Models can also be produced procedurally or via physical simulation.
+Basically, a 3D model is formed from points called vertices that define the shape and form polygons. A polygon is an area formed from at least three vertices (a triangle). A polygon of n points is an n-gon. The overall integrity of the model and its suitability to use in animation depend on the structure of the polygons.
+
+
+=== Layout and animation ===
+
+Before rendering into an image, objects must be laid out in a 3D scene. This defines spatial relationships between objects, including location and size. Animation refers to the temporal description of an object (i.e., how it moves and deforms over time). Popular methods include keyframing, inverse kinematics, and motion capture. These techniques are often used in combination. As with animation, physical simulation also specifies motion.
+
+
+=== Rendering ===
+
+Rendering converts a model into an image either by simulating light transport to get photo-realistic images, or by applying an art style as in non-photorealistic rendering. The two basic operations in realistic rendering are transport (how much light gets from one place to another) and scattering (how surfaces interact with light). This step is usually performed using 3-D computer graphics software or a 3-D graphics API.
+Altering the scene into a suitable form for rendering also involves 3D projection, which displays a three-dimensional image in two dimensions. Although 3-D modeling and CAD software may perform 3-D rendering as well (e.g., Autodesk 3ds Max or Blender), exclusive 3-D rendering software also exists (e.g., OTOY's Octane Rendering Engine, Maxon's Redshift).
+
+
+=== Rasterization ===
+Real-time 3D graphics usually form the image by rasterization. Projected into the frame, each polygon covers pixels, and a depth test retains the nearest surface. Gouraud shading computes a color at the vertices and interpolates it, while Phong shading interpolates normals and evaluates the highlight at each sample. After each surface is diced into micropolygons, Reyes calculates visibility in screen space with a z-buffer.
+
+
+=== Ray tracing and path tracing ===
+Ray tracing forms the image by following rays from the camera through the scene. Once a primary ray has left the camera through a pixel, Whitted's shader may spawn a reflection ray, a refraction ray, and a shadow ray toward each light. Recursion ends at a depth limit or when a ray misses the scene. Averaged over many random paths of light, path tracing estimates the rendering equation. Because each pixel is only a mean of random samples, stopping that average early leaves the image noisy. To produce photorealistic imagery, many production studios had by 2017 moved from Reyes-style micropolygon rendering to physically based path tracing, Bako and colleagues wrote. Bako and colleagues trained a convolutional network on frames from Finding Dory and tested it on Cars 3. From a few dozen samples per pixel, that network predicts a filter that removes much of the Monte Carlo noise. From ray-traced images, Intel Open Image Denoise removes Monte Carlo noise, and renderers including Arnold, Blender, and V-Ray integrate it. To Attila T. Áfra for Open Image Denoise, and to Timo Aila for applying U-nets to denoising, the Academy of Motion Picture Arts and Sciences gave a Technical Achievement Award in 2025.
+
+
+=== Real-time ray tracing ===
+NVIDIA announced RTX on 19 March 2018, at first for Volta GPUs, together with Microsoft's DirectX Raytracing API. Dedicated RT Cores for ray-traced shadows, reflections, refractions, and global illumination came with the GeForce RTX series, announced on 20 August 2018. Before full-frame path tracing, NVIDIA's description of game practice was that shadows, reflections, or indirect light were ray traced as separate effects, and only for a limited number of lights. Off by default because the mode is very demanding on the GPU, Ray Tracing: Overdrive, added in Cyberpunk 2077 patch 1.62 on 11 April 2023, path traces the frame. CD PROJEKT RED recommended that preview for GeForce RTX 40-series cards from the 4070 Ti upward, and for a GeForce RTX 3090 at 1080p and 30 frames per second.
+
+
+=== Materials and textures ===
+Materials and textures are properties that the render engine uses to render the model. One can give the model materials to tell the render engine how to treat light when it hits the surface. Textures are used to give the material color using a color or albedo map, or give the surface features using a bump map or normal map. It can also be used to deform the model itself using a displacement map.
+By treating a surface as microfacets, the Cook–Torrance model (1982) accounts for the relative brightness of materials shown together, the directional spread of reflected light, and a color shift as the angle of incidence changes. Brent Burley's principled BRDF, described in a SIGGRAPH 2012 course, was built at Walt Disney Animation Studios around a short list of design rules. Intuitive rather than strictly physical, few in number, normally valued from zero to one but allowed past that range, and plausible in combination: those were the rules. The studio used the resulting shader on virtually every material in Wreck-It Ralph.
+
+
+== AI-assisted rendering and generative 3D ==
+Denoising restores a picture the renderer was already simulating, reconstruction fits a scene to photographs, and text-to-3D synthesizes a new asset from a prompt. Outside those three jobs sits a generator that returns only a flat image and keeps no geometric model for a second viewpoint to share, even when the picture looks three-dimensional.
+In denoising, a network writes a cleaned frame from the noisy render and, when the renderer exports them, from auxiliary buffers such as albedo and surface normals. What it estimates is the image a much larger sample count would have converged to.
+Reconstruction starts from photographs with known camera poses. Through a neural network, a neural radiance field (NeRF) maps a 3D point and a viewing direction to a density and a view-dependent color. Ben Mildenhall, Pratul P. Srinivasan, Matthew Tancik, Jonathan T. Barron, Ravi Ramamoorthi, and Ren Ng introduced that representation at the European Conference on Computer Vision in 2020. Along camera rays, classical volume rendering samples the function and forms an image. Kerbl and colleagues describe neural radiance fields as costly to train and to render, set against the Gaussian representation that followed.
+3D Gaussian splatting, published in 2023 by Bernhard Kerbl, Georgios Kopanas, Thomas Leimkühler, and George Drettakis, replaces the network with anisotropic 3D Gaussians that are optimized and then drawn by splatting. At 1080p, and at or above 30 frames per second on the scenes they tested, the authors report real-time novel views. Those Gaussians are the stored scene, a radiance field drawn by splatting. In glTF, the ratified KHR_gaussian_splatting extension can carry those splats.
+DreamFusion, the text-to-3D method of Ben Poole, Ajay Jain, Jonathan T. Barron, and Ben Mildenhall, optimizes a randomly initialized NeRF until renderings from random cameras score well under a frozen text-to-image diffusion model. Because that prior was trained on ordinary images, the optimization needs no corpus of 3D models. Each prompt is its own optimization. Multiple front faces on one object, called the Janus artifact, appear when each sampled view collapses toward a canonical front. Peihao Wang and colleagues trace that failure to mode collapse of the score-distillation objective that DreamFusion popularized.
+
+
+== Software ==
+3D computer graphics software produces computer-generated imagery (CGI) through 3D modeling and 3D rendering or produces 3D models for analytical, scientific, entertainment, and industrial purposes.
+
+
+=== Modeling ===
+
+3D modeling software is a class of 3D computer graphics software used to produce 3D models. Individual programs of this class are called modeling applications or modelers.
+3D modeling starts by describing 3 display models: drawing points, drawing lines and drawing triangles and other polygonal patches.
+3D modelers allow users to create and alter models via their 3D mesh. Users can add, subtract, stretch and otherwise change the mesh to their desire. Models can be viewed from a variety of angles, usually simultaneously. Models can be rotated and the view can be zoomed in and out.
+3D modelers can export their models to files, which can then be imported into other applications as long as the metadata are compatible. Many modelers allow importers and exporters to be plugged-in, so they can read and write data in the native formats of other applications.
+Most 3D modelers contain a number of related features, such as ray tracers and other rendering alternatives and texture mapping facilities. Some also contain features that support or allow animation of models. Some may be able to generate full-motion video of a series of rendered scenes (i.e. animation).
+
+
+=== Computer-aided design (CAD) ===
+
+Computer-aided design software may employ the same fundamental 3-D modeling techniques that 3-D modeling software uses but their goal differs. They are used in computer-aided engineering, computer-aided manufacturing, Finite element analysis, product lifecycle management, 3D printing and computer-aided architectural design.
+
+
+=== Complementary tools ===
+After producing a video, studios then edit or composite the video using programs such as Adobe Premiere Pro or Final Cut Pro at the mid-level, or Autodesk Combustion, Digital Fusion, Shake at the high-end. Match moving software is commonly used to match live video with computer-generated video, keeping the two in sync as the camera moves.
+Use of real-time computer graphics engines to create a cinematic production is called machinima.
+
+
+== File formats ==
+
+Each 3D file type generally tends to have its own unique data structure. Most formats are read natively by the applications that created them, though many can also be opened through third-party importers and converters. Many widely used formats, such as Blender (.blend), Wavefront (.obj) and Autodesk FBX (.fbx), are proprietary or have no formal standard. The tables below list formats with a published standard or one in development.
+
+
+=== Standardized formats ===
+3D file formats can be grouped by purpose: scene interchange, web and real-time delivery, CAD and engineering exchange, architecture, geospatial and point cloud data, and 3D printing.
+
+
+=== Proposed formats ===
+As of October 2026, these formats are being developed but have not yet been published as standards.
+
+
+=== Legacy formats ===
+These formats are still encountered but have been superseded or are no longer actively developed.
+
+
+== Other types of 3D appearance ==
+
+
+=== Photorealistic 2D graphics ===
+
+Not all computer graphics that appear 3D are based on a wireframe model. 2D computer graphics with 3D photorealistic effects are often achieved without wire-frame modeling and are sometimes indistinguishable in the final form. Some graphic art software includes filters that can be applied to 2D vector graphics or 2D raster graphics on transparent layers. Visual artists may also copy or visualize 3D effects and manually render photo-realistic effects without the use of filters.
+
+
+=== 2.5D ===
+
+Some video games use 2.5D graphics, involving restricted projections of three-dimensional environments, such as isometric graphics or virtual cameras with fixed angles, either as a way to improve performance of the game engine or for stylistic and gameplay concerns. By contrast, games using 3D computer graphics without such restrictions are said to use true 3D.

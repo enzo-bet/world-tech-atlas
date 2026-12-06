@@ -1,0 +1,57 @@
+The Samsung Galaxy S23 is a series of high-end Android-based smartphones manufactured, developed, produced, and marketed by Samsung Electronics as part of its flagship Galaxy S series. The phones were announced and unveiled on February 1, 2023, at the Galaxy Unpacked in-person event, while the Galaxy S23 FE (alongside the Galaxy Tab S9 FE/FE+ and the Galaxy Buds FE) was unveiled on October 3, 2023. They collectively serve as the successor to the Samsung Galaxy S22 series and the S21 FE. The S23, S23+ and S23 Ultra were the first to be released on February 17, 2023 while the S23 FE was released subsequently on October 26, 2023.
+The Galaxy S23 series was succeeded by the Galaxy S24 series, which was announced on January 17, 2024.
+
+
+== Lineup ==
+
+
+=== Dimensions ===
+The Galaxy S23 series includes three devices, which share the same lineup and screen sizes with the previous Galaxy S22 series. The entry-level Galaxy S23 features a flat 6.1-inch (155 mm) display. The Galaxy S23+ features similar hardware in a larger 6.6-inch (168 mm) form factor, faster charging rate and larger battery capacity. At the top of the lineup, the Galaxy S23 Ultra features a curved 6.8-inch (173 mm) display with the largest battery capacity in the lineup.
+
+
+=== Performance ===
+Unlike the Samsung Galaxy S22 and previous generations, which in some African and all European and Latin American countries utilized Samsung's own Exynos chip, the Galaxy S23 series uses the Qualcomm's Snapdragon 8 Gen 2 for Galaxy chip in all countries, a first for the series.
+The Qualcomm Snapdragon 8 Gen 2 for Galaxy, which is a special version of the Snapdragon 8 Gen 2 developed specifically for Samsung, includes an Octa-Core CPU and an Adreno 740 GPU with a Qualcomm X70 modem for connectivity. The difference between the regular version of the Snapdragon 8 Gen 2 compared to the Samsung version is that the Samsung version features an overclocked Cortex-X3 core at 3.36 GHz instead of 3.20 GHz, and the Adreno 740 GPU has been overclocked to 719 MHz instead of 680 MHz.
+
+
+== Design ==
+
+All models in the Samsung Galaxy S23 series are available in four standard colors: Cream, Lavender, Green, and Phantom Black, with four additional colors available only at samsung.com: Graphite and Lime, and the Galaxy S23 Ultra exclusives Red and Sky Blue.
+
+
+== Specifications ==
+
+
+=== Hardware ===
+
+
+==== Display ====
+The Galaxy S23 series features a "Dynamic AMOLED 2X" display with HDR10+ support, 1450 nits of peak brightness on the Galaxy S23 FE and 1750 nits of peak brightness on other models, and "dynamic tone mapping" technology. The Galaxy S23, S23+ and S23 Ultra use an ultrasonic in-screen fingerprint sensor, while the Galaxy S23 FE uses an optical in-screen fingerprint sensor.
+
+
+==== Cameras ====
+The Galaxy S23 and S23+ have a 50 MP wide sensor, a 10 MP telephoto sensor and a 12 MP ultrawide sensor. The S23 Ultra has a 200 MP wide sensor, two 10 MP telephoto sensors and a 12 MP ultrawide sensor. The front camera uses a 12 MP sensor on all three models.
+
+
+==== Batteries ====
+The Galaxy S23, S23+, S23 Ultra, and S23 FE contain non-removable 3,900 mAh, 4,700 mAh, 5,000 mAh, and 4,500 mAh Li-ion batteries respectively. The S23 and S23 FE support wired charging over USB-C at up to 25W (using USB Power Delivery) while the S23+ and S23 Ultra have faster 45W charging, branded by Samsung as "Super Fast Charging 2.0". All three have Qi inductive charging up to 15W. The phones also have the ability to charge other Qi-compatible devices from the S23's own battery power, which is branded as "Wireless PowerShare," at up to 4.5W.
+
+
+==== Memory and storage ====
+The Samsung Galaxy S23 and Galaxy S23 FE offer 8 GB of RAM with 128 GB, 256 GB, and, in some regions, 512 GB of internal storage options on the Galaxy S23. The Galaxy S23+ offers 8 GB of RAM with 256 GB and 512 GB of internal storage options. The Galaxy S23 Ultra has 8 GB or 12 GB of RAM and 256 GB, 512 GB, and 1 TB of internal storage options.
+The 128 GB versions of the Galaxy S23 and Galaxy S23 FE use the older UFS 3.1 storage format, while versions with 256 GB and more use the newer, faster and more efficient UFS 4.0.
+
+
+==== Connectivity ====
+Samsung Galaxy S23, S23+, and S23 Ultra support 5G SA/NSA/Sub6, Wi-Fi 6E, and Bluetooth 5.3 connectivity.
+
+
+=== Software ===
+The Samsung Galaxy S23 phones were released with Android 13 with Samsung's One UI 5.1 software. Samsung Knox is included for enhanced device security, and a separate version exists for enterprise use. Alongside the Galaxy Z Fold 5, Galaxy Z Flip 5 and Galaxy Tab S9 series, they are the last Samsung flagships to support 32-bit applications and are set to receive 4 OS upgrades and 5 years of security updates (support ending within 2028). It also marks the last time these devices will receive this level of support, as its successors all had 7 years of support.
+
+
+== Gallery ==
+
+
+== Reception ==
+According to IGN, the Galaxy S23 Ultra "truly delivers on every aspect of a premium Android phone", praising its display, performance, camera, and battery life, while criticizing its high price. The Verge's review praised the S23 Ultra for its "exceptional performance", but criticized the high price and lack of "groundbreaking new features".

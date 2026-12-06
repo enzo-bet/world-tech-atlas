@@ -1,0 +1,70 @@
+The Samsung Galaxy S22 is a series of high-end Android-based smartphones developed, manufactured, and marketed by Samsung Electronics as part of its flagship Galaxy S series. The S22 series were unveiled at Samsung's Galaxy Unpacked event (alongside the Galaxy Tab S8 series) on February 9, 2022, and were released on February 25, 2022.
+The S22 Ultra serves as the official successor to the Galaxy Note 20 and the Note line-up, housing an integrated S-Pen.
+They collectively serve as the successor to the Samsung Galaxy S21 series, except the S21 FE. This series marks the first time to not have a FE model since the release of the Galaxy S20 FE. The Galaxy S22 series were succeeded by the Galaxy S23 series, which was announced on February 1, 2023.
+
+
+== History ==
+Before its official announcement, there were rumors the Samsung was considering cancelling the Galaxy Note series due to chip shortages. However, Samsung confirmed in July 2021 that there won’t be a Samsung Galaxy Note 21, and suggesting that Samsung is planning to expand "beloved Note features" to more Galaxy devices.
+In September 2021, renders were shown involving the built-in S Pen on the Galaxy S22 Ultra. The Galaxy S22's existence was first revealed in a picture showing a working Galaxy S22 Ultra, with its S Pen ahead of its unveiling.
+The S22's images were leaked in December 2021, showing a Galaxy S22 Ultra with its S Pen. The Galaxy Unpacked event was teased in January 2022, confirming the S22's new design and features. A picture was posted showing the Galaxy S22 series poster in an AT&T store in February 2022, two days before the official launch.
+The Galaxy S22, S22+ and S22 Ultra were officially announced during Samsung's Galaxy Unpacked event on February 9, 2022, The S22 Ultra features a S Pen like with the Galaxy Note series.
+
+
+== Lineup ==
+
+
+=== Dimensions ===
+The S22 line consists of three devices: the Galaxy S22 (with a 6.1-inch (155 mm) screen), the Galaxy S22+ (which has similar hardware in a larger form factor, with a 6.6-inch (168 mm) screen, faster charging and a larger battery capacity), and the Galaxy S22 Ultra has a 6.8-inch (173 mm) screen and the largest battery capacity in the line-up, with a more advanced camera setup and a higher resolution display compared to the S22 and S22+. The latter device also embeds the S Pen, a first in the Galaxy S series after the discontinuation of the Galaxy Note.
+
+
+=== Performance ===
+The S22 line comprises three models with various hardware specifications. Except for some African and all European countries that use the Exynos 2200 (with a new GPU with AMD), all models outside these regions use the Qualcomm Snapdragon 8 Gen 1.
+
+
+== Design ==
+The Galaxy S22 series has a design similar to preceding S series phones, with an Infinity-O display containing a circular cutout in the top center for the front selfie camera. All three models now use Gorilla Glass Victus+ for the back panel, unlike the S21 series, which had plastic back (for the smaller S21 model). The rear camera array on the S22 and S22+ has a metallic surround, while the S22 Ultra has a separate lens protrusion for each camera element.
+
+
+== Features ==
+
+
+=== Hardware ===
+
+
+==== Display ====
+The S22 series feature "Dynamic AMOLED 2X" displays with HDR10+ support and "dynamic tone mapping" technology. All models use a second-generation ultrasonic in-screen fingerprint sensor.
+
+
+==== Cameras ====
+The Galaxy S22 and S22+ brings an upgraded 50 MP wide‑angle main camera (from the 12 MP found on its predecessor), but had a downgrade in the telephoto camera (12 MP vs 64 MP found on its predecessor); the front camera (10 MP) and ultrawide rear camera (12 MP) remains unchanged.
+The Galaxy S22 Ultra, meanwhile, features a quad camera setup, featuring a 108 MP wide camera, a pair of 10 MP telephoto sensors, and 40 MP front camera.
+
+
+==== Memory and storage ====
+The S22 and S22+ offer 8 GB of RAM with 128 and 256 GB options for internal storage. The S22 Ultra has 8 GB of RAM with 128 GB as well as a 12 GB option with 256, 512 GB and 1 TB options for internal storage. Unlike the S21 Ultra, the S22 Ultra doesn't feature a model with a 16 GB RAM variant. All three models lack a microSD card slot.
+
+
+==== Batteries ====
+The S22, S22+, and S22 Ultra contain integral 3,700 mAh, 4,500 mAh, and 5000 mAh Li-Po batteries respectively. The S22 supports wired charging over USB-C at up to 25 W (using USB Power Delivery) while the S22+ and S22 Ultra have faster 45W charging. Tests found there's no significant difference between the 25W and 45W charging speeds. All three have Qi inductive charging up to 15W. The phones also have the ability to charge other Qi-compatible devices from the S22's own battery power, which is branded as "Wireless PowerShare," at up to 4.5W.
+
+
+==== Connectivity ====
+All three phones support 5G SA/NSA networks. The Galaxy S22 supports Wi-Fi 6 and Bluetooth 5.2, while the Galaxy S22+ and S22 Ultra support Wi-Fi 6E and Bluetooth 5.2. The S22+ and S22 Ultra models also support Ultra Wideband (UWB) for short-range communications similar to Bluetooth (not to be confused with 5G mmWave, which is marketed as Ultra Wideband by Verizon).
+
+
+==== S Pen ====
+The S22 Ultra is the first S series phone to include a built-in S Pen, a hallmark feature of the Galaxy Note series. The S Pen has latency at 2.8 ms, reduced from 26 ms on the Note 20 and 9 ms on the Note 20 Ultra and S21 Ultra (although the S21 Ultra had S Pen functionality, it was not included with the phone), and marked the introduction of an 'AI-based co-ordination prediction system'. The S Pen also supports Air gestures and the Air Action system.
+
+
+=== Software ===
+The S22 phones were released with Android 12 (and One UI 4.1). Samsung Knox is included for enhanced device security, and a separate version exists for enterprise use. Samsung has promised four Android OS upgrades and 5 years of security updates (support ending within 2027).
+
+
+== Criticism ==
+
+
+=== Performance throttling controversy ===
+Testing performed by benchmarking utility Geekbench and media outlet Android Police reported that Samsung's Game Optimizing Service (GOS) was throttling the performance of the device significantly in a number of popular apps, but allowing it to run unthrottled for benchmarking utilities; one specific test on the S22+, using a copy of Geekbench 5 that was modified to look like Genshin Impact to the GOS, recorded a loss of 45% in single-core performance and 28% in multi-core performance versus an undisguised copy of the utility. In response, Geekbench has permanently delisted the entire S22, S21 and S10 lineup from its service. Samsung has since released an update allowing S22 users to disable GOS on their devices.
+
+
+== Gallery ==

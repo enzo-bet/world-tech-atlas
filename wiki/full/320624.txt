@@ -1,0 +1,40 @@
+Adi Shamir (Hebrew: עדי שמיר; born July 6, 1952) is an Israeli cryptographer and inventor. He is a co-inventor of the Rivest–Shamir–Adleman (RSA) algorithm (along with Ron Rivest and Len Adleman), a co-inventor of the Feige–Fiat–Shamir identification scheme (along with Uriel Feige and Amos Fiat), one of the inventors of differential cryptanalysis, and has made numerous contributions to the fields of cryptography and computer science. In 2002, Ron Rivest, Len Adleman, and Shamir won the ACM Turing Award.
+
+
+== Early life and education ==
+Adi Shamir was born in Tel Aviv. He  received a Bachelor of Science (BSc) degree in mathematics from Tel Aviv University in 1973 and obtained an MSc and PhD in computer science from the Weizmann Institute in 1975 and 1977 respectively. He spent a year as a postdoctoral researcher at the University of Warwick and did research at Massachusetts Institute of Technology (MIT) from 1977 to 1980.
+
+
+== Scientific career ==
+In 1980, he returned to Israel, joining the faculty of Mathematics and Computer Science at the Weizmann Institute. Starting from 2006, he is also an invited professor at École Normale Supérieure in Paris.
+In addition to RSA, Shamir's other numerous inventions and contributions to cryptography include the Shamir secret sharing scheme, the breaking of the Merkle-Hellman knapsack cryptosystem, visual cryptography, and the TWIRL and TWINKLE factoring devices. Together with Eli Biham, he discovered differential cryptanalysis in the late 1980s, a general method for attacking block ciphers. It later emerged that differential cryptanalysis was already known — and kept a secret — by both IBM and the National Security Agency (NSA).
+In 1984, Shamir introduced the concept of identity-based cryptography, in which a user's public key can be derived from a unique identifier such as an email address.
+In 1986, together with Amos Fiat, he devised the Fiat–Shamir heuristic, a widely used method for converting interactive identification protocols into digital signature schemes.
+Together with Rivest and Adleman, Shamir co-founded RSA Security, the company behind the annual RSA Conference held since 1991.
+With Alex Biryukov and David Wagner, he presented in 2000 a real-time cryptanalysis of A5/1, the stream cipher used to encrypt GSM mobile phone communications.
+In 2001, with Ron Rivest and Yael Tauman, he introduced the concept of ring signatures, which allow a member of a group to sign a message without revealing which member produced the signature. The same year, together with Scott Fluhrer and Itsik Mantin, he published a key-recovery attack on the RC4 stream cipher, known as the Fluhrer–Mantin–Shamir attack, which demonstrated a practical weakness in the Wired Equivalent Privacy (WEP) protocol then used to secure Wi-Fi networks.
+Shamir has also developed a range of side-channel attacks on cryptographic implementations, including cache attacks and acoustic cryptanalysis; in 2014, together with Daniel Genkin and Eran Tromer, he demonstrated the extraction of full 4096-bit RSA keys from a laptop using the sound it emits during decryption.
+Since the late 2010s, Shamir has also studied the security of machine learning systems, co-authoring work on the theory of adversarial examples, including the "Dimpled Manifold Model" of how neural network decision boundaries evolve during training, and on cryptanalytic techniques for extracting the parameters of neural network models.
+In March 2019, Shamir was unable to attend the RSA Conference in San Francisco, where he traditionally appeared on the Cryptographers' Panel, after his application for a US visa went unanswered for two months; addressing the conference by video, he suggested that the research community reconsider where it holds its scientific conferences.
+Beyond cryptography, Shamir has made contributions to computer science more broadly, such as finding the first linear time algorithm for 2-satisfiability and proving, building on work of Carsten Lund, Lance Fortnow, Howard Karloff, and Noam Nisan, that the complexity classes PSPACE and IP are equal.
+
+
+== Awards and recognition ==
+1983 – Erdős Prize of the Israel Mathematical Society.
+1986 – IEEE W.R.G. Baker Award.
+1990 – UAP Scientific Prize (le Prix scientifique UAP (Union des Assurances de Paris)).
+1992 – Pontifical Academy of Sciences (Vaticans PIUS XI Gold Medal).
+1996 – Paris Kanellakis Theory and Practice Award.
+1998 – Elected to the Israel Academy of Sciences and Humanities.
+2000 – IEEE Koji Kobayashi Computers and Communications Award.
+2002 – ACM Turing Award, together with Rivest and Adleman, in recognition of his contributions to cryptography.
+2004 – Fellow of the International Association for Cryptologic Research.
+2005 – Elected to the United States National Academy of Sciences.
+2008 – Israel Prize for computer sciences.
+2009 – Honorary DMath (Doctor of Mathematics) degree from the University of Waterloo
+2017 – (33rd) Japan Prize in the field of Electronics, Information and Communication for his contribution to information security through pioneering research on cryptography.
+2018 – Foreign Member of the Royal Society (ForMemRS) for substantial contribution to the improvement of natural knowledge.
+2019 – Elected a Member of the American Philosophical Society.
+2022 – Elected an International Honorary Member of the American Academy of Arts and Sciences.
+2024 – Wolf Prize in Mathematics for his fundamental contributions to Mathematical Cryptography.
+2025 – Levchin Prize for his contributions to Real World Cryptography.

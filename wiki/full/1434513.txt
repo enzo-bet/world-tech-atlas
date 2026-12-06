@@ -1,0 +1,42 @@
+The Eurocodes are the ten European standards (EN; harmonised technical rules) specifying how structural design should be conducted within the European Union (EU). These were developed by the European Committee for Standardization upon the request of the European Commission.
+The purpose of the Eurocodes is to provide:
+
+a means to prove compliance with the requirements for mechanical strength and stability and safety in case of fire established by European Union law.
+a basis for construction and engineering contract specifications.
+a framework for creating harmonized technical specifications for building products (CE mark).
+By March 2010, the Eurocodes are mandatory for the specification of European public works and are intended to become the de facto standard for the private sector.  The Eurocodes therefore replace the existing national building codes  published by national standard bodies (e.g. BS 5950), although many countries had a period of co-existence. Additionally, each country is expected to issue a National Annex to the Eurocodes which will need referencing for a particular country (e.g. The UK National Annex). As of 2016, take-up of Eurocodes was slow on private sector projects and existing national codes were still widely used by engineers.
+The motto of the Eurocodes is "Building the future". The second generation of the Eurocodes (2G Eurocodes) is being prepared.
+
+
+== History ==
+In 1975, the Commission of the European Community (presently the European Commission), decided on an action programme in the field of construction, based on article 95 of the Treaty. The objective of the programme was to eliminate technical obstacles to trade and the harmonisation of technical specifications. Within this action programme, the Commission took the initiative to establish a set of harmonised technical rules for the design of construction works which, in a first would serve as an alternative to the national rules in force in the member states of the European Union (EU) and, ultimately, would replace them. For fifteen years, the Commission, with the help of a steering committee with representatives of the member states, conducted the development of the Eurocodes programme, which led to the first generation of European codes in the 1980s.
+In 1989, the Commission and the member states of the EU and the European Free Trade Association (EFTA) decided, on the basis of an agreement between the Commission and to transfer the preparation and the publication of the Eurocodes to the European Committee for Standardization (CEN) through a series of mandates, in order to provide them with a future status of European Standard (EN). This links de facto the Eurocodes with the provisions of all the Council's Directives and/or Commission's Decisions dealing with European standards (e.g. Regulation (EU) No. 305/2011 on the marketing of construction products and Directive 2014/24/EU on government procurement in the European Union).
+
+
+== List ==
+
+The Eurocodes are published as a separate European Standards, each having a number of parts. By 2002, ten sections have been 
+developed and published:
+
+Eurocode 0: Basis of structural design   (EN 1990)
+
+Eurocode 1: Actions on structures   (EN 1991)
+
+Eurocode 2: Design of concrete structures   (EN 1992)
+
+Eurocode 3: Design of steel structures   (EN 1993)
+
+Eurocode 4: Design of composite steel and concrete structures   (EN 1994)
+
+Eurocode 5: Design of timber structures   (EN 1995)
+
+Eurocode 6: Design of masonry structures   (EN 1996)
+
+Eurocode 7: Geotechnical design   (EN 1997)
+
+Eurocode 8: Design of structures for earthquake resistance   (EN 1998)
+
+Eurocode 9: Design of aluminium structures   (EN 1999)
+
+Each of the codes (except EN 1990) is divided into a number of Parts covering specific aspects of the subject. In total there are 58 EN Eurocode parts distributed in the ten Eurocodes (EN 1990 – 1999).
+All of the EN Eurocodes relating to materials have a Part 1-1 which covers the design of buildings and other civil engineering structures and a Part 1-2 for fire design. The codes for concrete, steel, composite steel and concrete, and timber structures and earthquake resistance have a Part 2 covering design of bridges. These Parts 2 should be used in combination with the appropriate general Parts (Parts 1).

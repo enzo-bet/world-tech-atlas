@@ -1,0 +1,25 @@
+In computing, a zip bomb, also known as a decompression bomb or zip of death (ZOD), is a form of algorithmic complexity attack that uses a malicious archive file designed with the goal to crash or freeze the program or system reading it. The older the system or program, the less likely it is that the zip bomb will be detected. It is often employed to disable antivirus software in order to create an opening for more traditional malware.
+A zip bomb allows a program to function normally, but instead of hijacking the program's operation, it creates an archive that requires an excessive amount of time, disk space, computational power, or memory to unpack. Most modern antivirus programs can detect zip bombs and prevent the user from extracting anything from it.
+
+
+== Types ==
+
+
+=== Recursion ===
+By nesting a zip file inside another zip file, it is possible to overcome the compression ratio limit of deflate (1032:1).
+A famous example of a recursive zip bomb is titled 42.zip, which is a zip file of unknown authorship consisting of 42 kilobytes of compressed data, containing five layers of nested zip files in sets of 16, each bottom-layer archive containing a 4.3-gigabyte (4294967295 bytes; 4 GiB − 1 B) file for a total of 4.5 petabytes (4503599626321920 bytes; 4 PiB − 1 MiB) of uncompressed data. A June 2001 post to the vuln-dev mailing list references the file, indicating that it was created before that date.
+Another example is titled "^.zip", which is a zip file of unknown authorship consisting of approximately 203 kilobytes of compressed data and claiming to contain approximately 16 yottabytes (YB) of uncompressed data. This represents an expansion ratio of roughly 78.8 quintillion to 1, demonstrating how recursive archive nesting can exceed the practical limits of normal compression and create extreme size amplification.
+There are also zip quines, files that decompress to themselves.
+
+
+=== Overlap ===
+Another technique for creating zip bombs is through overlapping of files. Naive overlapping (having multiple Central Directory entries point to the same Local File Header) is rejected by many implementations as the filenames in the CD and the LFH disagree with each other. The more compatible way requires using as many Local File Headers as there are Central Directory entries. The Local File Headers refer to overlapping portions of the file: more specifically, each LFH refers to all bytes between it and the Central Directory as part of its "compressed data", allowing the total size of these "compressed data" entries to grow quadratically.
+The overlap technique allows for a 42 KB archive to expand to 5.4 GB, a compression ratio of 129,000:1. Due to the quadratic scaling, larger zip bombs using this technique are even more efficient: a 9.8 GB archive expands to 281 PB (a ratio of 28,000,000:1). There is also a Zip64 variant with a ratio of 98,000,000:1.
+The method requires "quoting" of intermediate LFHs so that they can be treated as part of the compressed data without error. Deflate allows for a simple quoting method not applicable to bzip2 zip files. For all compression methods, it is possible to instead mark the extra data as part of the extra field of the LFH, though due to field-size limitations there is a maximum size for quadratic growth.
+
+
+== Countermeasures ==
+Recursion bombs: In many anti-virus scanners, only a few layers of recursion are performed on archives to help prevent attacks that would cause a buffer overflow, an out-of-memory condition, or exceed an acceptable amount of program execution time. Zip bombs often rely on repetition of identical files to achieve their extreme compression ratios. Dynamic programming methods can be employed to limit traversal of such files, so that only one file is followed recursively at each level, effectively converting their exponential growth to linear.
+Overlap bombs: Overlapping files are easy to detect in a modified ZIP parser. However, because ZIP parsers can disagree wildly between each other, using a separate modified parser will not suffice: the parser in use must be modified.
+The above do not cover other possible types of malicious zip files. As with other complex file formats prone to parser bugs (e.g. image files), robust protection requries sandboxing the parser to limit its use of time, memory, and disk space.
+Although not a fully reliable mitigation, filesystems with transparent compression and/or transparent deduplication tend to suffer less from zip bombs as these operations reduce the space requirement of the decompressed data. For example, zfs with LZ4 compression and no deduplication decompresses the 42 KB overlap bomb to 165 MB.

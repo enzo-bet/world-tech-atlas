@@ -1,0 +1,271 @@
+XPath (XML Path Language) is an expression language designed to support the query or transformation of XML documents. It was defined by the World Wide Web Consortium (W3C) in 1999, and can be used to compute values (e.g., strings, numbers, or Boolean values) from the content of an XML document. Support for XPath exists in applications that support XML, such as web browsers, and many programming languages.
+The XPath language is based on a tree representation of the XML document, and provides the ability to navigate around the tree, selecting nodes by a variety of criteria. In popular use (though not in the official specification), an XPath expression is often referred to simply as "an XPath".
+Originally motivated by a desire to provide a common syntax and behavior model between XPointer and XSLT, subsets of the XPath query language are used in other W3C specifications such as XML Schema, XForms and the Internationalization Tag Set (ITS).
+XPath has been adopted by a number of XML processing libraries and tools, many of which also offer CSS Selectors, another W3C standard, as a simpler alternative to XPath.
+
+
+== Versions ==
+There are several versions of XPath in use. XPath 1.0 was published in 1999, XPath 2.0 in 2007 (with a second edition in 2010), XPath 3.0 in 2014, and XPath 3.1 in 2017. However, XPath 1.0 is still the version that is most widely available.
+
+XPath 1.0 became a Recommendation on 16 November 1999 and is widely implemented and used, either on its own (called via an API from languages such as Java, C#, Python or JavaScript), or embedded in languages such as XSLT, XProc, XML Schema or XForms.
+XPath 2.0 became a Recommendation on 23 January 2007, with a second edition published on 14 December 2010. A number of implementations exist but are not as widely used as XPath 1.0. The XPath 2.0 language specification is much larger than XPath 1.0 and changes some of the fundamental concepts of the language such as the type system.
+The most notable change is that XPath 2.0 is built around the XQuery and XPath Data Model (XDM) that has a much richer type system. Every value is now a sequence (a single atomic value or node is regarded as a sequence of length one). XPath 1.0 node-sets are replaced by node sequences, which may be in any order.
+To support richer type sets, XPath 2.0 offers a greatly expanded set of functions and operators.
+XPath 2.0 is in fact a subset of XQuery 1.0. They share the same data model (XDM). It offers a for expression that is a cut-down version of the "FLWOR" expressions in XQuery. It is possible to describe the language by listing the parts of XQuery that it leaves out: the main examples are the query prolog, element and attribute constructors, the remainder of the "FLWOR" syntax, and the typeswitch expression.
+XPath 3.0 became a Recommendation on 8 April 2014. The most significant new feature is support for functions as first-class values.  XPath 3.0 is a subset of XQuery 3.0, and most current implementations (April 2014) exist as part of an XQuery 3.0 engine.
+XPath 3.1 became a Recommendation on 21 March 2017. This version adds new data types: maps and arrays, largely to underpin support for JSON.
+
+
+== Syntax and semantics (XPath 1.0) ==
+The most important kind of expression in XPath is a location path. A location path consists of a sequence of location steps. Each location step has three components:
+
+an axis
+a node test
+zero or more predicates.
+An XPath expression is evaluated with respect to a context node. An Axis Specifier such as 'child' or 'descendant' specifies the direction to navigate from the context node. The node test and the predicate are used to filter the nodes specified by the axis specifier: For example, the node test 'A' requires that all nodes navigated to must have label 'A'. A predicate can be used to specify that the selected nodes have certain properties, which are specified by XPath expressions themselves.
+The XPath syntax comes in two flavors: the abbreviated syntax, is more compact and allows XPaths to be written and read easily using intuitive and, in many cases, familiar characters and constructs. The full syntax is more verbose, but allows for more options to be specified, and is more descriptive if read carefully.
+
+
+=== Abbreviated syntax ===
+The compact notation allows many defaults and abbreviations for common cases. Given source XML containing at least
+
+the simplest XPath takes a form such as
+
+/A/B/C
+that selects C elements that are children of B elements that are children of the A element that forms the outermost element of the XML document. The XPath syntax is designed to mimic URI (Uniform Resource Identifier) and Unix-style file path syntax.
+More complex expressions can be constructed by specifying an axis other than the default 'child' axis, a node test other than a simple name, or predicates, which can be written in square brackets after any step. For example, the expression
+
+A//B/*[1]
+selects the first child ('*[1]'), whatever its name, of every B element that itself is a child or other, deeper descendant ('//') of an A element that is a child of the current context node (the expression does not begin with a '/'). The predicate [1] binds more tightly than the / operator. To select the first node selected by the expression A//B/*, write (A//B/*)[1]. Note also, index values in XPath predicates (technically, 'proximity positions' of XPath node sets) start from 1, not 0 as common in languages like C and Java.
+
+
+=== Expanded syntax ===
+In the full, unabbreviated syntax, the two examples above would be written
+
+/child::A/child::B/child::C
+child::A/descendant-or-self::node()/child::B/child::node()[position()=1]
+Here, in each step of the XPath, the axis (e.g. child or descendant-or-self) is explicitly specified, followed by :: and then the node test, such as A or node() in the examples above.
+Here the same, but shorter: A//B/*[position()=1]
+
+
+=== Axis specifiers ===
+Axis specifiers indicate navigation direction within the tree representation of the XML document. The axes available are:
+
+As an example of using the attribute axis in abbreviated syntax, //a/@href selects the attribute called href in a elements anywhere in the document tree.
+The expression . (an abbreviation for self::node()) is most commonly used within a predicate to refer to the currently selected node.
+For example, h3[.='See also'] selects an element called h3 in the current context, whose text content is See also.
+
+
+=== Node tests ===
+Node tests may consist of specific node names or more general expressions. In the case of an XML document in which the namespace prefix gs has been defined, //gs:enquiry will find all the enquiry elements in that namespace, and //gs:* will find all elements, regardless of local name, in that namespace.
+Other node test formats are:
+
+comment()
+finds an XML comment node, e.g. <!-- Comment -->
+text()
+finds a node of type text excluding any children, e.g. the hello in <k>hello<m> world</m></k>
+processing-instruction()
+finds XML processing instructions such as <?php echo $a; ?>. In this case, processing-instruction('php') would match.
+node()
+finds any node at all.
+
+
+=== Predicates ===
+Predicates, written as expressions in square brackets, can be used to filter a node-set according to some condition. For example, a returns a node-set (all the a elements which are children of the context node), and a[@href='help.php'] keeps only those elements having an href attribute with the value help.php.
+There is no limit to the number of predicates in a step, and they need not be confined to the last step in an XPath. They can also be nested to any depth. Paths specified in predicates begin at the context of the current step (i.e. that of the immediately preceding node test) and do not alter that context. All predicates must be satisfied for a match to occur.
+When the value of the predicate is numeric, it is syntactic-sugar for comparing against the node's position in the node-set (as given by the function position()).  So p[1] is shorthand for p[position()=1] and selects the first p element child, while p[last()] is shorthand for p[position()=last()] and selects the last p child of the context node.
+In other cases, the value of the predicate is automatically converted to a Boolean. When the predicate evaluates to a node-set, the result is true when the node-set is non-empty. Thus p[@x] selects those p elements that have an attribute named x.
+A more complex example: the expression a[/html/@lang='en'][@href='help.php'][1]/@target selects the value of the target attribute of the first a element among the children of the context node that has its href attribute set to help.php, provided the document's html top-level element also has a lang attribute set to en. The reference to an attribute of the top-level element in the first predicate affects neither the context of other predicates nor that of the location step itself.
+Predicate order is significant if predicates test the position of a node. Each predicate takes a node-set returns a (potentially) smaller node-set. So a[1][@href='help.php'] will find a match only if the first a child of the context node satisfies the condition @href='help.php', while a[@href='help.php'][1] will find the first a child that satisfies this condition.
+
+
+=== Functions and operators ===
+XPath 1.0 defines four data types: node-sets (sets of nodes with no intrinsic order), strings, numbers and Booleans.
+The available operators are:
+
+The /, // and [...] operators, used in path expressions, as described above.
+A union operator, |, which forms the union of two node-sets.
+Boolean operators and and or, and a function not()
+Arithmetic operators +, -, *, div (divide), and mod
+Comparison operators =, !=, <, >, <=, >=
+The function library includes:
+
+Functions to manipulate strings: concat(), substring(), contains(), substring-before(), substring-after(), translate(), normalize-space(), string-length()
+Functions to manipulate numbers: sum(), round(), floor(), ceiling()
+Functions to get properties of nodes: name(), local-name(), namespace-uri()
+Functions to get information about the processing context: position(), last()
+Type conversion functions: string(), number(), boolean()
+Some of the more commonly useful functions are detailed below.
+
+
+==== Node set functions ====
+position()
+returns a number representing the position of this node in the sequence of nodes currently being processed (for example, the nodes selected by an xsl:for-each instruction in XSLT).
+count(node-set)
+returns the number of nodes in the node-set supplied as its argument.
+
+
+==== String functions ====
+string(object?)
+converts any of the four XPath data types into a string according to built-in rules. If the value of the argument is a node-set, the function returns the string-value of the first node in document order, ignoring any further nodes.
+concat(string, string, string*)
+concatenates two or more strings
+starts-with(s1, s2)
+returns true if s1 starts with s2
+contains(s1, s2)
+returns true if s1 contains s2
+substring(string, start, length?)
+example: substring("ABCDEF",2,3) returns BCD.
+substring-before(s1, s2)
+example: substring-before("1999/04/01","/") returns 1999
+substring-after(s1, s2)
+example: substring-after("1999/04/01","/") returns 04/01
+string-length(string?)
+returns number of characters in string
+normalize-space(string?)
+all leading and trailing whitespace is removed and any sequences of whitespace characters are replaced by a single space. This is very useful when the original XML may have been prettyprint formatted, which could make further string processing unreliable.
+
+
+==== Boolean functions ====
+not(boolean)
+negates any Boolean expression.
+true()
+evaluates to true.
+false()
+evaluates to false.
+
+
+==== Number functions ====
+sum(node-set)
+converts the string values of all the nodes found by the XPath argument into numbers, according to the built-in casting rules, then returns the sum of these numbers.
+
+
+=== Usage examples ===
+Expressions can be created inside predicates using the operators: =, !=, <=, <, >= and >. Boolean expressions may be combined with brackets () and the Boolean operators and and or as well as the not() function described above. Numeric calculations can use *, +, -, div and mod. Strings can consist of any Unicode characters.
+//item[@price > 2*@discount] selects items whose price attribute is greater than twice the numeric value of their discount attribute.
+Entire node-sets can be combined ('unioned') using the vertical bar character |. Node sets that meet one or more of several conditions can be found by combining the conditions inside a predicate with 'or'.
+v[x or y] | w[z] will return a single node-set consisting of all the v elements that have x or y child-elements, as well as all the w elements that have z child-elements, that were found in the current context.
+
+
+== Syntax and semantics (XPath 2.0) ==
+
+
+== Syntax and semantics (XPath 3) ==
+
+
+== Examples ==
+Given a sample XML document
+
+The XPath expression
+
+/Wikimedia/projects/project/@name
+
+selects name attributes for all projects, and
+
+/Wikimedia//editions
+
+selects all editions of all projects, and
+
+/Wikimedia/projects/project/editions/edition[@language='English']/text()
+
+selects addresses of all English Wikimedia projects (text of all edition elements where language attribute is equal to English). And the following
+
+/Wikimedia/projects/project[@name='Wikipedia']/editions/edition/text()
+
+selects addresses of all Wikipedias (text of all edition elements that exist under project element with a name attribute of Wikipedia).
+
+
+== Implementations ==
+
+
+=== Command-line tools ===
+XMLStarlet
+xmllint (libxml2)
+RaptorXML Server from Altova supports XPath 1.0, 2.0, and 3.0
+Xidel
+
+
+=== C/C++ ===
+libxml2
+Pathan
+pugixml
+Sedna XML Database
+VTD-XML
+Xalan
+XQilla
+
+
+=== Free Pascal ===
+The unit XPath is included in the default libraries
+
+
+=== Implementations for database engines ===
+OpenLink Virtuoso
+
+
+=== Java ===
+Saxon XSLT supports XPath 1.0, XPath 2.0 and XPath 3.0 (as well as XSLT 2.0, XQuery 3.0, and XPath 3.0)
+BaseX (also supports XPath 2.0 and XQuery)
+VTD-XML
+Sedna XML Database Both XML:DB and proprietary.
+QuiXPath, a streaming open source implementation by Innovimax
+Xalan
+Dom4j
+The Java
+package javax.xml.xpath has been part of Java standard edition since Java 5 via the Java API for XML Processing. Technically this is an XPath API rather than an XPath implementation, and it allows the programmer the ability to select a specific implementation that conforms to the interface.
+
+
+=== JavaScript ===
+Method document.evaluate() in web browsers.
+jQuery XPath plugin based on Open-source XPath 2.0 implementation in JavaScript
+FontoXPath Open source XPath 3.1 implementation in JavaScript. Currently under development.
+
+
+=== .NET Framework ===
+In the System.Xml and System.Xml.XPath namespaces
+Sedna XML Database
+
+
+=== Perl ===
+XML::LibXML (libxml2)
+
+
+=== PHP ===
+Sedna XML Database
+DOMXPath via libxml extension
+
+
+=== Python ===
+The ElementTree XML API in the Python Standard Library includes limited support for XPath expressions
+libxml2
+Amara
+Sedna XML Database
+lxml
+Scrapy
+
+
+=== Ruby ===
+libxml2
+Nokogiri
+
+
+=== Scheme ===
+Sedna XML Database
+
+
+=== SQL ===
+MySQL supports a subset of XPath from version 5.1.5 onwards
+PostgreSQL supports XPath and XSLT from version 8.4 onwards
+
+
+=== Tcl ===
+The tDOM package provides a complete, compliant, and fast XPath implementation in C
+
+
+== Use in schema languages ==
+XPath is increasingly used to express constraints in schema languages for XML.
+
+The (now ISO standard) schema language Schematron pioneered the approach.
+A streaming subset of XPath is used in W3C XML Schema 1.0 for expressing uniqueness and key constraints. In XSD 1.1, the use of XPath is extended to support conditional type assignment based on attribute values, and to allow arbitrary Boolean assertions to be evaluated against the content of elements.
+XForms uses XPath to bind types to values.
+The approach has even found use in non-XML applications, such as the source code analyzer for Java called PMD: the Java is converted to a DOM-like parse tree, then XPath rules are defined over the tree.

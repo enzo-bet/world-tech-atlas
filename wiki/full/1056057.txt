@@ -1,0 +1,43 @@
+Microsoft QuickBASIC (also QB) is an Integrated Development Environment (or IDE) and compiler for the BASIC programming language that was developed by Microsoft. QuickBASIC runs mainly on MS-DOS, though there was also a short-lived version for Classic Mac OS. It is loosely based on GW-BASIC but adds user-defined types, improved programming structures, better graphics and disk support and a compiler in addition to the interpreter.  
+Microsoft marketed QuickBASIC as the introductory level for their BASIC Professional Development System.  Microsoft marketed two other similar IDEs for C and Pascal, viz QuickC and QuickPascal.
+
+
+== History ==
+Microsoft released the first version of QuickBASIC on August 18, 1985 on a single 5.25-inch 360 KB floppy disk. QuickBASIC version 2.0 and later contained an Integrated Development Environment (IDE), allowing users to edit directly in its on-screen text editor.
+Although still supported in QuickBASIC, line numbers became optional. Program jumps also worked with named labels. Later versions also added control structures, such as multiline conditional statements and loop blocks.
+Microsoft's "PC BASIC Compiler" was included for compiling programs into DOS executables.  Beginning with version 4.0, the editor included an interpreter that allowed the programmer to run the program without leaving the editor.  The interpreter was used to debug a program before creating an executable file.  Unfortunately, there were some subtle differences between the interpreter and the compiler, which meant that large programs that ran correctly in the interpreter might fail after compilation, or not compile at all because of differences in the memory management routines.
+The last version of QuickBASIC was version 4.5 (1988), although development of the Microsoft BASIC Professional Development System (PDS) continued until its last release of version 7.1 in October 1990.  At the same time, the QuickBASIC packaging was silently changed so that the disks used the same compression used for BASIC PDS 7.1.  The Basic PDS 7.x version of the IDE was called QuickBASIC Extended (QBX), and it only ran on DOS, unlike the rest of Basic PDS 7.x, which also ran on OS/2.
+QuickBASIC 4.5 was the subject of numerous books, articles, and programming tutorials, and arrived near the high-point of BASIC saturation in the PC marketplace. In 1989, Microsoft Press bundled the QuickBASIC Interpreter 1.0 1989 into a book-and-software learning system called Learn BASIC Now. The bundled product was priced at $39.95 and included a Foreword written by Bill Gates, who reported that BASIC was in active use by over four million PC users.
+The successor to QuickBASIC and Basic PDS was Visual Basic version 1.0 for MS-DOS, shipped in Standard and Professional versions.  Later versions of Visual Basic did not include DOS versions, as Microsoft concentrated on Windows applications.
+A subset of QuickBASIC 4.5, named QBasic, was included with MS-DOS 5 and later versions, replacing the GW-BASIC included with previous versions of MS-DOS.  Compared to QuickBASIC, QBasic is limited to an interpreter only, lacks a few functions, can only handle programs of a limited size, and lacks support for separate program modules.  Since it lacks a compiler, it cannot be used to produce executable files, although its program source code can still be compiled by a QuickBASIC 4.5, PDS 7.x or VBDOS 1.0 compiler, if available.
+QuickBASIC 1.00 for the Apple Macintosh operating system was launched in 1988. It was officially supported on machines running System 6 with at least 1 MB of RAM.  QuickBASIC could also be run on System 7, as long as 32-bit addressing was disabled. QuickBASIC programming was significantly different on the Macintosh, because the system offered a graphical user interface and an event-driven programming model.
+
+
+== Syntax example ==
+Hello, World, shortest version:
+
+Hello, World, extended version:
+
+99 Bottles of Beer:
+
+Graphics example:
+
+Bubble sort:
+
+
+== Current uses ==
+QuickBASIC has a community of hobby programmers who use the compiler to write video games, GUIs and utilities. The community has several Web sites, message boards and online magazines.
+Today, programmers sometimes use DOS emulators, such as DOSBox, to run QuickBASIC on Linux and on modern personal computers that no longer support the compiler. Alternatives to this include FreeBASIC and QB64, but they cannot yet run all QBasic/QuickBASIC programs.
+Since 2008, a set of TCP/IP routines for QuickBASIC 4.x and 7.1 has revitalized some interest in the software. In particular, the vintage computer hobbyist community has been able to write software for old computers that run DOS, allowing these machines to access other computers through a LAN or the internet. This has allowed systems even as old as an 8088 to serve new functions, such as acting as a Web server or using IRC.
+
+
+== Successors ==
+Microsoft's Visual Basic was the successor of QuickBASIC. Other compilers, like PowerBASIC and FreeBASIC, have varying degrees of compatibility. QB64, a multiplatform QuickBASIC to C++ translator, retains close to 100% compatibility and compiles natively for Windows, Linux and macOS.
+
+
+=== QuickBASIC Interpreters ===
+Microsoft Press published Learn BASIC Now in 1989, and included the Microsoft QuickBASIC Interpreter 1.0 1989 (QBI.exe) which was a direct derivative interpreter-only of QuickBASIC 4.5 1988 (QB.exe). Microsoft QBasic interpreter, included with MS-DOS 5.0 and onward, was a derivative of QBI 1.0, hence a derivative of QuickBASIC 4.5.
+
+
+==== QuickBASIC Interpreter Family Pedigree ====
+QBasic 1.0 1991 ← QuickBASIC Interpreter 1.0 1989 ← QuickBASIC 4.5 1988

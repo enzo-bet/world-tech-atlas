@@ -1,0 +1,51 @@
+XUL ( ZOOL), which stands for XML User Interface Language, is a user interface markup language developed by Mozilla. XUL is an XML dialect for writing graphical user interfaces, enabling developers to write user interface elements in a manner similar to web pages.
+XUL applications rely on the Mozilla codebase or a fork of it. The most prominent example is the Firefox web browser. However, Mozilla has significantly reduced the usage of XUL in Firefox after their rewrite of the browser engine in version 57. This resulted in the removal of the legacy add-on system, which relied on XUL and XPCOM, another cross-platform technology Mozilla decided to deprecate shortly before the release of Firefox 57. Firefox originally permitted add-ons to extensively alter its user interface, but this capability was removed in 2017 and replaced with the less-permissive WebExtensions API. Several forks of Firefox retain support for XUL and XPCOM-based add-ons. The Pale Moon browser, Basilisk browser, and numerous smaller projects collectively use and maintain the Unified XUL Platform (UXP) implementation.
+
+
+== History ==
+
+XUL was devised at Netscape in 1997 as part of the development effort that eventually became the Mozilla codebase. XUL is similar to web technologies implemented by the Gecko rendering engine. When XUL was introduced, it added features beyond the then standard HTML 4. It was designed as an extension of HTML to be used with applications rather than documents.
+XUL was used by various Mozilla projects, forks of Mozilla projects, and projects closely related to Mozilla. Some software projects such as Songbird, Komodo IDE, and Zotero started as desktop applications that utilized XULRunner to render and compose their UI. In the early 2000s, there was some interest in using XUL by other parties, including Amazon, but those have switched over to HTML5. Many of the features of modern web technologies such as HTML5, CSS3, ECMAScript 5+, WebGL, and WebAssembly that made rich and modern web applications possible, without the need of utilizing legacy NPAPI/PPAPI/ActiveX browser plug-in technologies like Adobe Flash, Silverlight, Java, or Shockwave, also made much of XUL redundant.
+Mozilla released Firefox 57, also known as Firefox Quantum, in November 2017. As part of this, Firefox finished transitioning to a multiprocess architecture. Although XUL add-ons could work in this architecture, they often created significant performance issues. Because of this, Mozilla removed support for legacy add-ons, including the use of custom XUL code. Mozilla switched their browser extensions system to the cross-browser WebExtensions API, which is largely based on the Chrome extension API. In late 2017, Firefox still included 289 XUL bindings for native browser components. By the end of 2019, Mozilla had removed all XUL files from their mozilla-central repository.
+When Mozilla removed support from Firefox, there were still several applications using XUL. Mozilla began gradually removing XUL support from their email client, Thunderbird. They released Thunderbird 78 without support for XUL-based extensions in 2020.
+The SeaMonkey internet suite chose to re-implement XUL for the Firefox Quantum codebase, and the suite's development has subsequently slowed. The Pale Moon developers forked Mozilla's entire Firefox 52 ESR codebase to create the Unified XUL Platform (UXP) for their Goanna rendering engine. UXP maintains the traditional XUL capabilities. As a result, Pale Moon and other UXP applications are more extensible compared to modern versions of Firefox and Thunderbird.
+
+
+== Usage ==
+XUL can only be used with the Mozilla codebase (or a fork of it) because the Gecko (or Goanna) engine does the XUL rendering.
+Application programmers need to define a XUL interface as three discrete sets of components:
+
+Content: the XUL document(s), whose elements define the layout of the user interface
+Skin: the CSS and image files, which define the appearance of an application
+Locale: the files containing user-visible strings for easy software localization
+XUL defines a wide range of elements, which roughly belong to the following types:
+
+Top-level elements: window, page, dialog, wizard, etc.
+Widgets: label, button, text box, list box, combo box, radio button, check box, tree, menu, toolbar, group box, tab box, color-picker, spacer, splitter, etc.
+Box model: box, grid, stack, deck, etc.
+Events and scripts: script, command, key, broadcaster, observer, etc.
+Data source: template, rule, etc.
+Others: overlay, iframe, browser, editor, etc.
+The default behavior of XUL widgets can be altered with XBL bindings.
+
+
+=== XBL ===
+XML Binding Language (XBL) is an XML-based markup language for altering the behavior of XUL widgets. It was devised at Netscape in the late 1990s as an extension of XUL.
+The primary use of XBL was in the Firefox web browser, but Mozilla deprecated it in 2017 and completely removed it from Firefox in 2019. However, the UXP fork of Firefox intends to continue supporting XBL indefinitely.
+Mozilla attempted to standardize XBL 2.0 via W3C in 2007, but due to lack of interest from other web browser vendors, abandoned it in 2012.
+The Shadow DOM specification acknowledges XBL as a strong influence.
+
+
+==== Overview ====
+XUL defines the user interface layout of an application. CSS rules can be used to change the appearance of various XUL elements. But XBL is needed to alter the behavior of a XUL widget, such as a scroll bar.
+An XBL file contains bindings, each of which describes the behavior of a XUL widget. The root element of an XBL file is the <bindings> element, which contains one or more <binding> elements. Each <binding> element declares one binding, which can be attached to any XUL element. It may also possess an id attribute. A binding is assigned to an element by setting the CSS property -moz-binding to the URL of the binding's file. For example:
+
+
+=== Example ===
+This example shows three buttons stacked on top of each other in a vertical box container:
+
+
+== Ghostbusters reference ==
+XUL contains a reference to the 1984 film Ghostbusters. The film's antagonist is the fictional deity Zuul, the Gatekeeper. Zuul possesses the character Dana Barrett and declares: "There is no Dana. There is only Zuul." The creators of XUL, pronounced the same as Zuul, made the slogan, "There is no data. There is only XUL!". The slogan and Zuul as a gatekeeper are referenced in XUL's XML namespace URI and were previously present in all Firefox add-ons:
+
+http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul

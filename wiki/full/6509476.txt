@@ -1,0 +1,78 @@
+Lean is a proof assistant and a functional programming language. It is based on the calculus of constructions with inductive types, the foundational type theory developed with the Rocq theorem prover. It is a free and open-source software project hosted on GitHub. Development is currently supported by the nonprofit Lean Focused Research Organization (FRO).
+
+
+== History ==
+Lean was developed starting in 2013 primarily by Brazilian computer scientist Leonardo de Moura while employed by Microsoft Research (and now Amazon Web Services), and has had significant contributions from other coauthors and collaborators.
+Launched in 2013, initial versions of the language, later known as Lean 1 and 2, were experimental and contained features such as support for homotopy type theory-based foundations that were later dropped.
+Lean 3, released in January 2017, was the first moderately stable version of Lean. It was implemented primarily in C++ with some features written in Lean itself. After version 3.4.2, Lean 3 was officially end-of-lifed while development of Lean 4 began. In this interim period members of the Lean community developed and released unofficial versions up to 3.51.1.
+In 2021, Lean 4 was released, which was a reimplementation of the Lean theorem prover capable of producing C code which is then compiled, enabling the development of efficient domain-specific automation. Lean 4 also contains a hygienic macro system and improved type class synthesis and memory management procedures over the previous version. Another benefit compared to Lean 3 is the ability to avoid touching C++ code in order to modify the frontend and other key parts of the core system, as they are now all implemented in Lean and available to the end user to be overridden as needed.
+Lean 4 is not backwards-compatible with Lean 3. It uses the C++17 version of C++.
+In 2023, the Lean FRO (Focused Research Organization) was formed, with the goals of improving the language's scalability and usability, and implementing proof automation.
+In 2025, ACM SIGPLAN Programming Languages Software Award was awarded to Gabriel Ebner, Soonho Kong, Leo de Moura and Sebastian Ullrich for Lean, cited for its "significant impact on mathematics, hardware and software verification, and AI".
+In 2026, the mathlib library was awarded the Demailly Prize for open science.
+
+
+== Overview ==
+Lean includes many features useful for functional programming and theorem proving, such as dependent types, type classes, multi-threading, an expressive tactic language, and a module system.
+
+
+=== Libraries ===
+The official Lean standard library is called Std and contains common data structures and functions useful for programming, such as tree maps, hash maps, datetime functions, and concurrency primitives. The standard library is complemented by the community-maintained batteries, which implements additional data structures that may be used for both mathematical research and more conventional software development.
+In 2017, a community-maintained project to develop a Lean library mathlib began, with the goal to digitize as much of pure mathematics as possible in one large cohesive library, up to research level mathematics. As of May 2025, mathlib had formalized over 210,000 theorems and 100,000 definitions in Lean. In October 2025, the Mathlib Initiative was launched as professional infrastructure to support the library.
+Other libraries include CSLib which is a theoretical computer science library, SciLean which is a library for scientific computing in Lean, and PhysLib, whose goal is to digitize physics using Lean.
+
+
+=== Editor integration ===
+Lean integrates with
+Visual Studio Code, Neovim and Emacs.
+Interfacing is done via a client-extension and Language Server Protocol server. In these editors, Unicode symbols can be typed using LaTeX-like sequences, such as \times for "×".
+
+
+== Examples (Lean 4) ==
+The natural numbers can be defined as an inductive type. This definition is based on the Peano axioms and states that every natural number is either zero or the successor of some other natural number.
+
+Addition of natural numbers can be defined recursively, using pattern matching. 
+
+Here is a simple proof of (P∧Q)⟹(Q∧P) for two propositions P and Q (where ∧ is the conjunction and ⟹ the implication) in Lean using tactic mode:
+
+This same proof in term mode:
+
+The theorem can also be proved using the grind tactic, which uses techniques from satisfiability modulo theories (SMT) solvers to automatically construct proofs:
+
+
+== Usage ==
+
+
+=== Mathematics ===
+Lean has received attention from mathematicians such as Thomas Hales, Kevin Buzzard, Terence Tao, and Heather Macbeth. Hales is using it for his project, Formal Abstracts. Buzzard uses it for the Xena project. One of the Xena Project's goals is to rewrite every theorem and proof in the undergraduate maths curriculum of Imperial College London in Lean. Tao released a Lean companion to his real analysis textbook Analysis I, consisting of a formalization of selected sections of the mathematical text. Macbeth is using Lean to teach students the fundamentals of mathematical proof with instant feedback.
+
+
+==== Noteworthy formalizations ====
+
+In 2021, a team of researchers used Lean to verify the correctness of a proof by Peter Scholze in the area of condensed mathematics. The project garnered attention for formalizing a result at the cutting edge of mathematical research. In 2023, Terence Tao used Lean to formalize a proof of the polynomial Freiman-Ruzsa (PFR) conjecture, a result published by Tao and collaborators in the same year. In 2026, Erdős problems 728, 347, and 369 were solved using AI assistance and formally verified with Lean.
+On November 20, 2026, the day after the initial public offering of the AI company Anthropic, Levent Alpöge, a mathematician at Anthropic, who had used the large language model Claude to attempt proving the generalized Riemann hypothesis, posted a proof of the hypothesis. He released a formalization in Lean and joked that an attempt to render the argument in prose had produced more than 250,000 pages. Development of the Lean proof spanned from October 6 to November 16.
+This proof has been Lean-verified by Andrew Sutherland, among others, and Sutherland concluded that "the chance that anything is fishy here is approximately zero." A day after its release, the developers of Lean's mathlib4 put out a statement that the proof is correct.
+James Maynard described the proof, if correct, as "a historic milestone". Brian Conrey said of the development, "It's a monumental moment in human history. It's really the biggest thing I think that's ever happened in mathematics." Andrew Granville criticized the clarity and timing of a 4-page document released by Alpöge that includes a sketch of the proof, and Maksym Radziwill noted the lack of human understanding in the proof.
+
+
+=== Physics ===
+Physlib aspires to be the definitive library for physics in Lean, akin to Mathlib for mathematics. It aims to be a comprehensive repository containing fundamental definitions, theorems, and calculations from physics.
+Kevin Buzzard at Imperial College London says that formalization is having a big impact on mathematics, and that there is no reason that theoretical physics can not be treated in the same way. 
+
+“Ideally, we need a million lines of physics, and that might be hard work to get. If the machines aren’t pretty good at doing physics initially, then there’ll be manual work at the beginning, and then eventually the machines will hopefully take over”
+
+
+==== Noteworthy formalizations ====
+In 2025, Joseph Tooby-Smith used Lean to discover an error 
+in a paper published in 2006 on the stability of the Two-Higgs-doublet model (2HDM) potential.
+
+
+=== Artificial intelligence ===
+
+In 2022, OpenAI and Meta AI independently created AI models to generate proofs of various high-school-level olympiad problems in Lean. Meta AI's model is available for public use with the Lean environment.
+In 2023, Vlad Tenev and Tudor Achim co-founded startup Harmonic, which aims to reduce AI hallucinations by generating and checking Lean code.
+In 2024, Google DeepMind created AlphaProof which proves mathematical statements in Lean at the level of a silver medalist at the International Mathematical Olympiad. This was the first AI system that achieved a medal-worthy performance on a math olympiad's problems.
+In April 2025, DeepSeek introduced DeepSeek-Prover-V2, an AI model designed for theorem proving in Lean 4, built on top of DeepSeek-V3.
+In 2026, AIs designed to spot bugs in software were directed at Lean, and found several loopholes which were then fixed. Perhaps related to this effort, a purported disproof of the Collatz conjecture was announced as verified in Lean. However, this proof was soon determined to rely on a bug in Lean, and once the bug was fixed the proof was found invalid.
+In September 2026, Anthropic reported that agents running an internal research model comparable to Claude Fable 5.1 had produced a complete, machine-checked formalization of Fermat's Last Theorem in Lean 4 in eleven days. The proof followed the 1995 exposition by Darmon, Diamond and Taylor of Wiles's proof, comprised about 13 million lines of Lean code and roughly 30,000 intermediate theorems, and relied only on Lean's three standard axioms; the agents coordinated through Prove2Me, a platform for collaborative formalization developed by Anthropic researcher Tianyi Peng and collaborators at Columbia University. Kevin Buzzard, who leads a separate Imperial College London project to formalize the theorem in Lean, compiled and checked the code and confirmed the result, while noting that it "adds nothing" mathematically to Wiles's proof and that the code could not be merged into Mathlib. Buzzard said the Imperial project would continue.
+In November 2026, a mathematician at the company Anthropic, Levent Alpöge, said that he had completed a proof of the generalized Riemann hypothesis in Lean by working with Claude, Anthropic's A.I. system.

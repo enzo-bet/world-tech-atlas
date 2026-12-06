@@ -1,0 +1,38 @@
+GhostBSD is a Unix-like operating system based on FreeBSD for x86-64, with MATE (previously GNOME) as its default desktop environment and an Xfce-desktop community based edition. It aims to be easy to install, ready-to-use and easy to use. The project goal is to combine security, privacy, stability, usability, openness, freedom and to be free of charge.
+
+
+== History ==
+Prior to GhostBSD 18.10, the project was based on FreeBSD. In May 2018 it was announced that future versions of the operating system would be based on TrueOS. In 2020, with the discontinuation of TrueOS, GhostBSD switched back to FreeBSD.
+
+
+== Version history ==
+
+
+=== FreeBSD based releases (1.0–11.1) ===
+
+
+=== TrueOS-based releases (18.10–21.01.20) ===
+From GhostBSD 18.10 to 21.01.20, the project moved its base from FreeBSD to TrueOS. Following are TrueOS-based GhostBSD releases:
+
+
+=== FreeBSD based releases (21.04.27–present) ===
+Beginning from GhostBSD 21.04.27, the project has moved its base back to FreeBSD.
+
+
+== License ==
+GhostBSD was originally licensed under the 3-clause BSD license ("Revised BSD License", "New BSD License", or "Modified BSD License")
+In 2014 Eric Turgeon re-licensed GhostBSD under 2-clause license ("Simplified BSD License" or "FreeBSD License"). GhostBSD contains some GPL-licensed software.
+
+
+== Recommended system requirements ==
+The following are the recommended requirements:
+
+2 GHz dual core Intel/AMD 64-bit processor
+8 GB RAM (system memory for physical and virtualized installs)
+VGA capable of 1024 × 768 screen resolution
+15 GB of free hard drive space
+Network access
+
+
+== Reception ==
+Jim Salter of Ars Technica concluded that GhostBSD was "... perfectly reasonable choice for a desktop distribution." However, Google Chrome support was unlikely to come anytime soon. Without a specific desire for running BSD he wouldn't recommend the operating system instead of a more mainstream Linux distribution.

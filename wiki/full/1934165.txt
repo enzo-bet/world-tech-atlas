@@ -1,0 +1,140 @@
+In mathematics, a change of variables is a basic technique used to simplify problems in which the original variables are replaced with functions of other variables. The intent is that when expressed in new variables, the problem may become simpler, or equivalent to a better understood problem.
+Change of variables is an operation that is related to substitution. However these are different operations, as can be seen when considering differentiation (chain rule) or integration (integration by substitution).
+A very simple example of a useful variable change can be seen in the problem of finding the roots of the sixth-degree polynomial:
+
+x6−9x3+8=0.
+Sixth-degree polynomial equations are generally impossible to solve in terms of radicals (see Abel–Ruffini theorem). This particular equation, however, may be written
+
+(x3)2−9(x3)+8=0
+(this is a simple case of a polynomial decomposition). Thus the equation may be simplified by defining a new variable u=x3. Substituting x by u3 into the polynomial gives
+
+u2−9u+8=0,
+which is just a quadratic equation with the two solutions:
+
+u=1andu=8.
+The solutions in terms of the original variable are obtained by substituting x3 back in for u, which gives
+
+x3=1andx3=8.
+Then, assuming that one is interested only in real solutions, the solutions of the original equation are
+
+x=(1)1/3=1andx=(8)1/3=2.
+
+
+== Simple example ==
+Consider the system of equations
+
+xy+x+y=71
+x2y+xy2=880
+where x and y are positive integers with x>y. (Source: 1991 AIME)
+Solving this normally is not very difficult, but it may get a little tedious. However, we can rewrite the second equation as xy(x+y)=880. Making the substitutions s=x+y and t=xy reduces the system to s+t=71,st=880. Solving this gives (s,t)=(16,55) and (s,t)=(55,16). Back-substituting the first ordered pair gives us x+y=16,xy=55,x>y, which gives the solution (x,y)=(11,5). Back-substituting the second ordered pair gives us x+y=55,xy=16,x>y, which gives no solutions. Hence the solution that solves the system is (x,y)=(11,5).
+
+
+== Formal introduction ==
+Let A, B be smooth manifolds and let Φ:A→B be a Cr-diffeomorphism between them, that is: Φ is a r times continuously differentiable, bijective map from A to B with r times continuously differentiable inverse from B to A. Here r may be any natural number (or zero), ∞ (smooth) or ω (analytic).
+The map Φ is called a regular coordinate transformation or regular variable substitution, where regular refers to the Cr-ness of Φ. Usually one will write x=Φ(y) to indicate the replacement of the variable x by the variable y by substituting the value of Φ in y for every occurrence of x.
+
+
+== Other examples ==
+
+
+=== Coordinate transformation ===
+Some systems can be more easily solved when switching to polar coordinates. Consider for example the equation
+
+U(x,y):=(x2+y2)1−x2x2+y2=0.
+This may be a potential energy function for some physical problem. If one does not immediately see a solution, one might try the substitution
+
+(x,y)=Φ(r,θ) given by Φ(r,θ)=(rcos⁡(θ),rsin⁡(θ)).
+Note that if θ runs outside a 2π-length interval, for example, [0,2π], the map Φ is no longer bijective. Therefore, Φ should be limited to, for example (0,∞]×[0,2π). Notice how r=0 is excluded, for Φ is not bijective in the origin (θ can take any value, the point will be mapped to (0, 0)). Then, replacing all occurrences of the original variables by the new expressions prescribed by Φ and using the identity sin2x+cos2x=1, we get
+
+V(r,θ)=r21−r2cos2θr2=r21−cos2θ=r2|sin⁡θ|.
+Now the solutions can be readily found: sin⁡(θ)=0, so θ=0 or θ=π. Applying the inverse of Φ shows that this is equivalent to y=0 while x≠0. Indeed, we see that for y=0 the function vanishes, except for the origin.
+Note that, had we allowed r=0, the origin would also have been a solution, though it is not a solution to the original problem. Here the bijectivity of Φ is crucial. The function is always positive (for x,y∈ℝ), hence the absolute values.
+
+
+=== Differentiation ===
+
+The chain rule is used to simplify complicated differentiation. For example, consider the problem of calculating the derivative
+
+ddxsin⁡(x2).
+Let y=sin⁡u with u=x2. Then:
+
+ddxsin⁡(x2)=dydx=dydududxThis part is the chain rule.=(ddusin⁡u)(ddxx2)=(cos⁡u)(2x)=(cos⁡(x2))(2x)=2xcos⁡(x2)
+
+
+=== Integration ===
+
+Difficult integrals may often be evaluated by changing variables; this is enabled by the substitution rule and is analogous to the use of the chain rule above. Difficult integrals may also be solved by simplifying the integral using a change of variables given by the corresponding Jacobian matrix and determinant. Using the Jacobian determinant and the corresponding change of variable that it gives is the basis of coordinate systems such as polar, cylindrical, and spherical coordinate systems.
+
+
+==== Change of variables formula in terms of Lebesgue measure ====
+The following theorem allows us to relate integrals with respect to Lebesgue measure to an equivalent integral with respect to the pullback measure under a parameterization G. The proof is due to approximations of the Jordan content. Suppose that Ω is an open subset of ℝn and G:Ω→ℝn is a C1 diffeomorphism.
+If f is a Lebesgue measurable function on G(Ω), then f∘G is Lebesgue measurable on Ω. If f≥0 or f∈L1(G(Ω),m), then ∫G(Ω)f(x)dx=∫Ωf∘G(x)|detDxG|dx.
+If E⊂Ω and E is Lebesgue measurable, then G(E) is Lebesgue measurable, then m(G(E))=∫E|detDxG|dx.
+As a corollary of this theorem, we may compute the Radon–Nikodym derivatives of both the pullback and pushforward measures of m under T.
+
+
+===== Pullback measure and transformation formula =====
+The pullback measure in terms of a transformation T is defined as T∗μ:=μ(T(A)). The change of variables formula for pullback measures is
+∫T(Ω)gdμ=∫Ωg∘TdT∗μ.
+Pushforward measure and transformation formula
+The pushforward measure in terms of a transformation T, is defined as T∗μ:=μ(T−1(A)). The change of variables formula for pushforward measures is
+∫Ωg∘Tdμ=∫T(Ω)gdT∗μ.
+As a corollary of the change of variables formula for Lebesgue measure, we have that
+
+Radon-Nikodym derivative of the pullback with respect to Lebesgue measure: dT∗mdm(x)=|detDxT|
+Radon-Nikodym derivative of the pushforward with respect to Lebesgue measure: dT∗mdm(x)=|detDxT−1|
+From which we may obtain
+
+The change of variables formula for pullback measure: ∫T(Ω)gdm=∫Ωg∘TdT∗m=∫Ωg∘T|detDxT|dm(x)
+The change of variables formula for pushforward measure:∫Ωgdm=∫T(Ω)g∘T−1dT∗m=∫T(Ω)g∘T−1|detDxT−1|dm(x)
+
+
+=== Differential equations ===
+Variable changes for differentiation and integration are taught in elementary calculus and the steps are rarely carried out in full.
+The very broad use of variable changes is apparent when considering differential equations, where the independent variables may be changed using the chain rule or the dependent variables are changed resulting in some differentiation to be carried out. Exotic changes, such as the mingling of dependent and independent variables in point and contact transformations, can be very complicated but allow much freedom.
+Very often, a general form for a change is substituted into a problem and parameters picked along the way to best simplify the problem.
+
+
+=== Scaling and shifting ===
+Probably the simplest change is the scaling and shifting of variables, that is replacing them with new variables that are "stretched" and "moved" by constant amounts. This is very common in practical applications to get physical parameters out of problems. For an nth order derivative, the change simply results in
+
+dnydxn=yscalexscalendnŷdx̂n
+where
+
+x=x̂xscale+xshift
+y=ŷyscale+yshift.
+This may be shown readily through the chain rule and linearity of differentiation. This change is very common in practical applications to get physical parameters out of problems, for example, the boundary value problem
+
+μd2udy2=dpdx;u(0)=u(L)=0
+describes parallel fluid flow between flat solid walls separated by a distance δ; μ is the viscosity and dp/dx the pressure gradient, both constants. By scaling the variables the problem becomes
+
+d2ûdŷ2=1;û(0)=û(1)=0
+where
+
+y=ŷLandu=ûL2μdpdx.
+Scaling is useful for many reasons. It simplifies analysis both by reducing the number of parameters and by simply making the problem neater. Proper scaling may normalize variables, that is make them have a sensible unitless range such as 0 to 1. Finally, if a problem mandates numeric solution, the fewer the parameters the smaller the number of computations.
+
+
+=== Momentum vs. velocity ===
+Consider a system of equations
+
+mv˙=−∂H∂xmx˙=∂H∂v
+for a given function H(x,v).
+The mass can be eliminated by the (trivial) substitution Φ(p)=1/m⋅p.
+Clearly this is a bijective map from ℝ to ℝ. Under the substitution v=Φ(p) the system becomes
+
+p˙=−∂H∂xx˙=∂H∂p
+
+
+=== Lagrangian mechanics ===
+
+Given a force field φ(t,x,v), Newton's equations of motion are
+
+mx¨=φ(t,x,v).
+Lagrange examined how these equations of motion change under an arbitrary substitution of variables x=Ψ(t,y), v=∂Ψ(t,y)∂t+∂Ψ(t,y)∂y⋅w.
+He found that the equations
+
+∂L∂y=ddt∂L∂w
+are equivalent to Newton's equations for the function L=T−V,
+where T is the kinetic, and V the potential energy.
+In fact, when the substitution is chosen well (exploiting for example symmetries and constraints of the system) these equations are much easier to solve than Newton's equations in Cartesian coordinates.

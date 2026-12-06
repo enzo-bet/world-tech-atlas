@@ -1,0 +1,95 @@
+Zig is a general-purpose system programming language that emphasizes performance, simplicity and metaprogramming. The compiler is free and open-source software, released under the MIT License on Codeberg.
+Zig was designed to replace the C programming language while maintaining C ABI compatibility. Unlike C, which supports metaprogramming through preprocessor macros, Zig supports metaprogramming through compile-time code execution. At compile time types are first class and can be passed to functions, this system is used for generics. A core goal of the language is to have no hidden memory allocations or control flow. Low-level programming features include packed structs, arbitrary-width integers and multiple pointer types.
+Zig was designed by Andrew Kelley and first announced in 2016. Development is funded by the Zig Software Foundation (ZSF), which is a non-profit.
+
+
+== History ==
+Andrew Kelley began making a digital audio workstation but was unsatisfied with Go, Rust and C++. He decided to make a new language with the advantages of C while improving on its weaknesses. The name Zig was chosen using a script that generated random combinations of letters starting with the letter z. Zig was first announced in 2016.
+The previous bootstrapping compiler was written in Zig and C++ and it used LLVM as a back-end. It was replaced with a fully Zig version in the 0.11.0 release. Zig now uses a prebuilt WebAssembly binary to bootstrap itself.
+On 26 November 2025, Zig development migrated from GitHub to Codeberg, citing GitHub's declining reliability under Microsoft ownership, particularly due to poor use of Generative AI on the platform, as a primary reason for this change. One cited example of the platform's declining reliability was the apparent unreliability and delays towards the fixing of bugs in GitHub's CI platform, GitHub Actions. In addition, the Zig development team had concerns with the Generative AI direction of GitHub, which was in contrast to the Zig project's policy against Generative AI. In 2026, Codeberg would introduce a policy against Generative AI, similar to the policy of the Zig project.
+
+
+== Syntax and features ==
+
+
+=== Hello World program ===
+Below is a "Hello, World!" program in Zig.
+
+
+=== Slices ===
+Zig supports array slicing, where a slice is a pair of a pointer and a length.
+
+
+=== Control flow ===
+
+Unlike C, Zig uses labeled break and continue instead of goto statements.
+
+
+=== Type system and metaprogramming ===
+
+At compile time types are first class and can be passed to functions, this system is used for generics and metaprogramming.
+
+
+=== Memory handling ===
+Memory allocation in the Zig standard library follows the convention that allocation is handled through structs describing the action, as opposed to calling the memory management functions in libc. For instance, in C if one wants to write a function that makes a string containing multiple copies of another string, the function might look like this:
+
+In the code, the function would examine the size of original and then malloc times that length to set aside memory for the string it will build. That malloc is invisible to the functions calling it; if they fail to later release the memory, a leak will occur. In Zig, this might be handled using a function like:
+
+In this code, the allocator variable is passed a struct that describes what code should perform the allocation, and the repeat function returns either the resulting string or, using the error union type as indicated by the !, an Allocator.Error. By directly expressing the allocator as an input, memory allocation is never "hidden" within another function, it is always exposed to the API by the function that is ultimately calling for the memory to be allocated. No allocations are performed inside Zig’s standard library. Further, as the struct can point to anything, one can use alternative allocators, even ones written in the program. This can allow, for instance, small-object allocators that do not use the operating system functions that normally allocate an entire memory page.
+The optional type is also an example of a language feature that offers general functionality while still being simple and generic. They do not have to be used to solve null pointer problems; they are also useful for any type of value where "no value" is an appropriate answer. Consider a function countTheNumberOfUsers that returns an integer, and an integer variable, theCountedUsers that holds the result. In many languages, a magic number would be placed in theCountedUsers to indicate that countTheNumberOfUsers has not yet been called, while many implementations would just set it to zero. In Zig, this could be implemented as an var theCountedUsers: ?i32 = null which sets the variable to a clear "not been called" value.
+Another more general feature of Zig that also helps manage memory problems is the concept of defer, which marks some code to be performed at the end of a scope no matter what happens, including possible runtime errors. If a particular function allocates some memory and then disposes of it when the operation is complete, one can add a line to defer a free to ensure it is released no matter what happens.
+The Zig standard library avoids hidden allocations. Allocation is not managed in the language directly. Instead, heap access is done via the standard library, explicitly.
+
+
+=== Error handling ===
+
+Error handling is done through error types and can be handled with catch or try.
+
+
+=== Direct interaction with C ===
+Zig is designed to be able to call C functions and use the C ABI.
+Zig supports direct interoperability with C, allowing code from one language to call code from the other. Since 0.16.0, this is implemented through Zig's build system, by enabling C libraries to be defined within the build.zig file of the Zig project, to enable for the Zig code to import the C libraries through the use of the @import keyword.
+For inclusion of C code in a primarily Zig project, this is typically implemented in the build.zig file, in a similar fashion to the following example (note that this example is only of the relevant code):
+
+The C headers can then be called in Zig code with the following code:
+
+This is in line with how Zig imports its own libraries, similarly with the @import directive, typically in this fashion:
+
+For the alternate method of utilizing and calling Zig code inside a primarily C program, this is more difficult than the aforementioned, as the Zig build system focusses on a Zig-based environment. However, it is a similar setup, as the Zig build system is still utilized for such a purpose in most scenarios. As C code naturally uses C header files (.h) and macros, all Zig declarations, such as functions, would need to be expressed either within header files or extern declarations, as would be done for C interoperability with programming languages other than Zig. The following code is an example for a C project which uses Zig code, where the shared declarations between C and Zig code are contained within an extern.h file:
+
+Zig 0.16.0 deprecated @cImport, going forward C Translation will be handled via the Build System instead of using the @cImport language builtin, which has been 'deleted' from the language. Additionally the release deprecated std.Build.Step.TranslateC  in favor using an explicit package dependency of the official translate-c package, which is the same implementation as the previous build step version with additional configuration options.
+Prior to 0.16.0, the system used for C interoperability did not use the Zig build system, and instead used a @cImport directive only used for calling C code. This directive would often wrap an additional @cInclude directive, which mirrored the #include macro that would be seen within C code. In these prior versions of Zig, C libraries are imported in the following manner:
+
+This Zig code would be functionally equivalent to the following C code with the main difference being that the library is accessed through calls to the constant identifier c, as seen in the current 0.16.0 example.
+
+The Zig code would then be able to call functions from soundio library in the same manner as calling functions from other Zig code, As Zig uses new data types that are explicitly defined, unlike C’s more generic int and float, a small number of directives are used to move data between the C and Zig types, including @intCast and @ptrCast. This is notably different from the current implementations, as Zig code would directly be able to import code from system header files, whereas the current implementation only allows for Zig code to import C code from local libraries defined within the users code.
+
+
+=== Compile time evaluation ===
+Zig can evaluate sections of code at compile time instead of runtime using the comptime keyword. Running code at compile time provides functionality similar to macros and conditional compilation, without the use of a separate preprocessor language.
+Types become first-class citizens at compile time, allowing compile-time duck typing, which Zig uses to implement generic types. The example below declares a generic linked list:
+
+The function takes the type T and produces a concrete linked-list type based on T.
+
+
+=== Input/output as an interface ===
+Starting with version 0.16.0, all standard library input/output functionality in Zig requires passing an explicit Io instance, rather than relying on globally available I/O functions. The change addresses the function coloring problem common to async programming, in which functions written to support asynchronous execution are typically incompatible with synchronous callers and vice versa. Zig's approach makes an Io implementation an explicit parameter rather than an implicit property of a function, allowing the same code to run under different execution strategies—including a thread-based implementation (Io.Threaded) and an experimental, work-in-progress stackful coroutine implementation (Io.Evented)—without requiring separate sets of functions for synchronous and asynchronous use.
+The Io interface also provides task-level concurrency primitives, including Future (for launching and awaiting individual asynchronous tasks) and Group (for managing many tasks that share a lifetime), along with a unified cancellation mechanism that allows in-flight operations, such as networking or file system calls, to be interrupted.
+
+
+== Compiler ==
+Zig also includes a C and C++ compiler, and can be used with either or both languages The compiler provides many headers including the C standard library (libc) and C++ Standard Library (libcxx) for many different platforms. This allows Zig’s cc and c++ sub-commands to act as cross compilers similarly to Clang.
+Cross-compilation is available for a variety of the operating systems including MacOS, Linux and Windows.
+The LLVM backend is the default for most targets, except for SPIR-V, and debug-mode x86-64. Zig also supports a self-hosted backend which can be enabled by using -fno-llvm.
+
+
+== Packages ==
+Version 0.11.0 bundles an experimental package manager, but no official package repository is available. Instead a package is simply a URL that points to a compressed file, or a Git repository. Each package ideally includes a standard build.zig file (that the Zig compiler uses by convention to compile the source code) and a build.zig.zon file containing metadata with name and version of the package.
+
+
+== Notable projects ==
+Projects that use (or have previously used) Zig include:
+
+Bun, a JavaScript and TypeScript runtime originally written in Zig (until v1.3.14) and rewritten in Rust (starting with v1.4.0) in 2026, using Safari's JavaScriptCore virtual machine.
+TigerBeetle, a financial transaction database.
+Ghostty, a GPU accelerated terminal emulator.

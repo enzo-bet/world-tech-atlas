@@ -1,0 +1,119 @@
+One UI is a user interface developed by Samsung Electronics for its mobile, computing devices and TVs, including Android-based devices running Android 9 "Pie" and later. It is the successor to Samsung Experience.
+Samsung designed One UI to make using larger smartphones easier and be more visually appealing. It was announced and unveiled at Samsung Developer Conference on 7 November 2018, and was updated in the Galaxy Unpacked event on 20 February 2019 alongside the Galaxy S10 series, the Galaxy Fold, the Galaxy Watch Active, the Galaxy Fit and the Galaxy Buds, since then receiving yearly upgrades.
+
+
+== Overview ==
+
+
+=== History ===
+
+
+==== Development ====
+Prior to the release of One UI, early builds of the then new software interface made its way to the public in September 2018, which was internally named as Samsung Experience 10. The said software reported to include several refinements from its predecessor, Samsung Experience, which included improvements to the user interface, such as placing common features and user interface elements along the middle of the screen rather than near the top. The software skin was also the first in Android to implement a system-wide Dark mode (then called as "Night mode") interface (which gives UI elements and supported applications a darkened color scheme).
+
+
+==== Release ====
+The first version of One UI (known as One UI 1.0) was announced and released on 7 November 2018 at the Samsung Developer Conference, which now features refined icons and improvements to one-hand usage, making a "natural experience" on larger screen sizes and makes them easier to reach with a user's thumb when using the device one-handed.
+For similar reasons, apps use large headers to push their main content towards the vertical center of the screen. The navigation bar supports the use of gestures and the usual 3-button system. As with Android Pie upstream, the Overview screen of recent apps uses a horizontal layout, as opposed to the vertical layout of previous versions. Dark mode was later implemented to other manufacturers from Android 10 and on IOS 13.
+Upon the release of the first version, reviews for the software were mixed, praising for the design and organization improvements, but with criticism on the new gesture-based navigation being "half-baked" by some, with users having to swipe up from the bottom of the device in the three locations of the "buttons" to navigate.
+When One UI launched in late 2018, the default system font continued to be the Google-developed Roboto. As before, Samsung have pre-installed their own Samsung Sans typeface and the "fun" typefaces Choco Cooky, Cool Jazz and Rosemary as options. One UI also introduced an additional pre-installed font, Samsung One, a lighter typeface that was originally released in 2016 as an option from the Galaxy Store.
+Although Samsung Experience was rebranded to One UI in late 2018, some apps like Settings or the Calendar still identify One UI 1.0–1.5 as Samsung Experience. This would be corrected with One UI 2 as the Samsung Experience name would later fade away with the release of Android 10 for those supported devices. Additionally, app versions were 10.x and with each generation of One UI, the version of apps was incremented by 1 for every One UI version.
+
+
+==== Succeeding developments ====
+Since then, numerous One UI versions were released, alongside several major changes. With the release of One UI 3.1 in 2021, Google Messages has been pre-installed for most devices globally, until it became the default messaging app on Galaxy devices sold only in the U.S. since July 2026. Also in 2021, Samsung and Google announced the wearable version of Tizen and Wear OS were being merged.
+With the release of One UI 6.0 in 2023, Roboto was replaced as the default system font by a new typeface, One UI Sans. Roboto continues to be pre-installed as an option, now under its own name. 
+One UI 7.0 became the shortest-lived among all released versions and the only version to not have an incremental version (e.g. x.1), due to its delayed roll out. Alongside the release of One UI 7.0 in 2024, One UI became the default interface on its Tizen-based smart TVs, monitors, projectors, and home appliances. 
+
+
+=== One UI Core ===
+One UI Core was a slimmed down version of the original One UI feature set aimed towards the lower-end/budget models of the A Series, M Series, the F Series, and some budget A Series Tablets that all came with the core version of One UI. Devices running One UI Core lacked features that the full version of One UI gets such as Screen recording, Knox Security, Samsung DeX, Link to Windows, Good Lock modules, and sometimes AR Emoji depending if the OS uses 32-bit or 64-bit. Since the release of One UI 6, the One UI Core name had been abandoned, and devices previously running One UI Core were instead given full One UI software with limited features with the update to One UI 6.0 based on Android 14.
+
+
+== Default apps and components ==
+
+The following is a list of Samsung's first-party apps and components included with One UI. Availability may vary by device and region, and not all apps and components are preinstalled or supported on every device. One UI devices (like other Android devices from different manufacturers) also come with numerous Google Mobile Services components preinstalled as part of the Android software experience, except for devices sold in Mainland China.
+
+
+== Version history ==
+
+
+== Software support ==
+Prior to the release of One UI, Samsung provided 2 years of OS upgrades and 3 or 4 years of security updates for most of its devices. Since then, software support has been extended multiple times:
+
+On 5 August 2020 (during the Galaxy Unpacked event unveiling the Galaxy Note20 series), Samsung announced that it would offer up to 3 years of OS (and One UI) upgrades and 4 years of security updates for select devices released between 2019 and 2023
+On 9 February 2022 (also during the Galaxy Unpacked event unveiling the Galaxy S22 series), Samsung announced that it would offer up to 4 years of OS (and One UI) upgrades and 5 years of security updates for select phones and most tablets released between 2021 and 2024, rugged tablets released since 2024, and smartwatches released between 2021 and 2025
+On 17 January 2024 (during the Galaxy Unpacked Event unveiling the Galaxy S24 series), Samsung announced that it would offer up to 7 years of both OS upgrades and security updates for select devices released since 2024, becoming the second manufacturer to offer 7 years of support (the first brand to do so was Google with the release of the Pixel 8 lineup).
+Enterprise edition devices have a slightly longer software support. An example would be the Enterprise edition of the Galaxy S25 series, which, for the first time on any Android device, have support for 8 OS upgrades and 8 years of security updates.
+The extended software support was followed by Samsung's low-end and mid-range phones released since 2025 and smartwatches sold since 2026:
+
+It expanded with 6 years of OS and security updates with the release of Galaxy A16, Galaxy A26, A36, A56, and the Galaxy A07 (including their respective Galaxy M and F series counterparts).
+Additionally, they provided 4 years of OS and security updates only for the following devices: the Galaxy A06 5G, and its rebranded versions, Galaxy F06 5G (sold in India), Galaxy M06 5G (sold online in select countries), and the Galaxy A25 (Japan variant).
+It currently provides 5 years of OS and security updates for the Galaxy Watch 9 series and later smartwatches as well.
+Galaxy Book devices are subject to the Windows support life cycle. Samsung has no control on restricting Windows feature updates and Microsoft does not restrict feature updates on computers.
+
+
+== Devices running One UI ==
+
+
+=== Smartphones ===
+
+
+==== Current series ====
+
+
+===== Galaxy S series (2017−) =====
+
+
+===== Galaxy Z series (2019−) & Samsung W series (2017−) =====
+
+
+===== Galaxy A series (2017−) =====
+
+
+===== Galaxy Xcover series (2017−) =====
+
+
+===== Galaxy M series (2019−) =====
+
+
+===== Galaxy F series (2020−) =====
+
+
+==== Former series ====
+
+
+===== Galaxy Note series (2017−2020) =====
+
+
+===== Galaxy J series (2017−2018) =====
+
+
+=== Tablets ===
+
+
+==== Galaxy Tab S series (2017−) ====
+
+
+==== Galaxy Tab A series (2017−) ====
+
+
+==== Galaxy Tab Active series (2017−) ====
+
+
+=== Computers ===
+
+
+==== Galaxy Book series (2017−) ====
+
+
+=== Watches ===
+
+
+==== Gear series (2016–2018) ====
+
+
+==== Galaxy Watch series (2018−) ====
+
+
+=== Headsets ===

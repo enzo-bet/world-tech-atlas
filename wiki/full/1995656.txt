@@ -1,0 +1,65 @@
+Nokia Series 40 Platform, often shortened as S40, is a software platform and application user interface (UI) software that was previously used on Nokia's broad range of mid-tier feature phones from 2002 to 2014, as well as on some of the Vertu line of luxury phones. It was at one point the world's most widely used mobile phone platform and found in hundreds of millions of mobile phones. 
+Series 40 was more advanced than Nokia's Series 30. It was not however used for smartphones (where Nokia used Symbian at the time, and later Windows Phone) and differentiates from them by not supporting true multi-tasking and do not have a native code API for third parties and thus do not support installable applications other than (with few exceptions) MIDlets that are written in Java. However, the simplicity of the system made it more responsive compared to Nokia's Series 60 smartphones.
+The final Series 40 phone was released in 2013, after which Nokia feature phones switched to a different platform, Series 30+.
+
+
+== History ==
+The first Series 40 handset was 2002's Nokia 7210 with a 128x128 pixel, colour display. However in a retrospective press release from 2012, Nokia, possibly as a typo error, cited the first Series 40 phone to be the Nokia 7110 released in 1999, which had a 96 × 65 pixel monochrome display and was the first phone to come with a WAP browser. 
+
+Nokia announced on 25 January 2012 that the company had sold over 1.5 billion Series 40 devices. 
+In 2012 and 2013, several Series 40 phones from the Asha line, such as the 308, 309 and 311, were advertised as "smartphones" although they do not actually support smartphone features like multitasking or a fully fledged HTML browser.
+The final mobile phone running Series 40 was the Nokia 515 from 2013, running the 6th Edition. In 2014, Microsoft acquired Nokia's mobile phones business. As part of a licensing agreement with the company, Microsoft Mobile was allowed to use the Nokia brand on feature phones, such as the Series 40 range. However, a July 2014 company memo revealed that Microsoft would end future production of Series 40 devices. It was replaced by Series 30+.
+
+
+== Versions ==
+The original version of Series 40 was classified by Nokia as: "a UI category for Nokia 128x128 pixel screen resolution. It comprises a passive matrix colour screen with two soft keys." The earliest products running these were Nokia 7210 and Nokia 3510i. An improved resolution of 128x160 and a three soft keys interface was first seen on the Nokia 6650 (globally released in second quarter 2003). This also appeared on Nokia 7600.
+
+The second generation of the Series 40 platform, often called the 2nd Edition, first shipped with the Nokia 6230. This new version updates Java support to MIDP 2.0. In 2005, the Nokia 6230i was introduced with a higher 208x208 resolution display and this also appeared on Nokia 8800 and 8801.Series 40 3rd Edition was launched in 2005, the first handsets shipping with it being the Nokia 6111, 6270 and 6280. This new version is more closely aligned to the Series 60 user interface and introduces Active Standby, a more detailed idle screen with quicker access to apps and displaying of calendar and notes. This version also supports improved higher resolution QVGA (240x320 pixels) displays, although some handsets continued to use lower 128x160 resolution such as Nokia 5200 and 6111. The updated Feature Pack 1 of S40v3 adds support for Adobe Flash Lite mobile 3D graphics. Nokia 6233 and 6125 were some of the earliest to run this version. Feature Pack 2 added further additional features, including a new music player, playing in background, A2DP profile for Bluetooth, and the possibility of using Flash Lite SWF format animations as live wallpapers. Nokia 5300, 7373 and 7390 were the first to run S40v3 FP2.
+Series 40 5th Edition (skipping the number 4 as was Nokia's habit) was released in 2007 with the earliest shipping devices being Nokia 6500 classic, Nokia 6500 slide and Nokia 7500 Prism. This version of Series 40 also upgrades to version 2.1 of Flash Lite.
+Series 40 6th Edition first shipped with Nokia 7510 Supernova in late 2008. This version has updated Flash Lite 3, has support for WMA 10 and WMV 9, an improved web browser, and UI animations. The updated Feature Pack 1 of the 6th Edition adds touch support for the Touch and Type phones such as Nokia X3-02 and Nokia Asha 300. Subsequent versions were named Series 40 Developer Platform.
+
+
+== Technical information ==
+
+
+=== Applications ===
+Series 40 provides communication applications such as telephone, Internet telephony (VoIP), messaging, email client with POP3 and IMAP4 capabilities and web browser; media applications such as camera, video recorder, music/video player and FM radio; and phonebook and other personal information management (PIM) applications such as calendar and tasks. Basic file management, like in Series 60, is provided in the Applications and Gallery folders and subfolders. Gallery is also the default location for files transferred over Bluetooth to be placed. User-installed applications on Series 40 are generally mobile Java applications. Flash Lite applications are also supported, but mostly used for screensavers. BREW applications are also supported too, but for some Qualcomm based Nokia CDMA phones only.
+It is possible to customize the look and feel of the UI via comprehensive themes. 
+
+
+=== Web browser ===
+The integrated web browser can access most web content through the service provider's XHTML/HTML gateway. The latest version of Series 40, called Series 40 6th Edition, introduced a new browser based on the WebKit open source components WebCore and JavaScriptCore. The new browser delivers support for HTML 4.01, CSS2, JavaScript 1.5, and Ajax. Also, like the higher-end Series 60, Series 40 can run the UC Browser web browser to enhance the user's web browsing experience. The latest feature phones from the Asha lineup come with the Nokia Xpress Browser which uses proxy servers to compress and optimize web pages in a similar fashion as Opera Mini.
+
+
+=== Synchronization ===
+Support for SyncML synchronization of the address book, calendar and notes with external services is present. However, with many S40 phones, these synchronization settings must be sent via an OTA text message.
+
+
+=== Software platform ===
+Series 40 is an embedded software platform that is open for software development via standard or de facto content and application development technologies. It supports Java MIDlets, i.e. Java MIDP and CLDC technology, which provide location, communication, messaging, media, and graphics capabilities. S40 also supports Flash Lite applications. 
+A small number of CDMA network Nokia phones were released based on Qualcomm processors which run Series 40 on top of REX OS, such as the Nokia 3806. These Series 40 devices support BREW platform applications.
+In addition to REX OS and other proprietary operating systems, a Series 40-like implementation called Cover UI was used by Nokia for the cover screen interface on later Communicator smartphones such as the Nokia 9300 which ran as a system application on top of Symbian. Nokia also used a stripped-down version of Series 40 on their HS-13W Wireless Image Headset, a Bluetooth-connected headset with a built-in colour display.
+
+
+== List of devices ==
+The following is a list of Series 40 devices released by Nokia:
+Nokia 1xxx series
+
+Nokia 1680 classic
+Nokia 2xxx series
+
+Nokia 3xxx series
+
+Nokia 5xxx series
+
+Nokia 6xxx series
+
+Nokia 7xxx series:
+
+Nokia 8xxx series
+
+Nokia Cseries:
+
+Nokia Xseries (Not to be confused with Nokia X Family):
+
+Nokia Asha series

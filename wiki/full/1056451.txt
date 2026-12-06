@@ -1,0 +1,126 @@
+In computer science, reflective programming or reflection is the ability of a process to examine, introspect, and modify its own structure and behavior.
+
+
+== Historical background ==
+The earliest computers were programmed in their native assembly languages, which were inherently reflective, as these original architectures could be programmed by defining instructions as data and using self-modifying code. As the bulk of programming moved to higher-level compiled languages such as ALGOL, COBOL, Fortran, Pascal, and C, this reflective ability largely disappeared until new programming languages with reflection built into their type systems appeared.
+Brian Cantwell Smith's 1982 doctoral dissertation introduced the notion of computational reflection in procedural programming languages and the notion of the meta-circular interpreter as a component of 3-Lisp.
+
+
+== Uses ==
+Reflection helps programmers make generic software libraries to display data, process different formats of data, perform serialization and deserialization of data for communication, or do bundling and unbundling of data for containers or bursts of communication. Reflective systems may provide a mirror type, used as a decoupled reflection of an object or identifier.
+Effective use of reflection almost always requires a plan: A design framework, encoding description, object library, a map of a database or entity relations.
+Reflection makes a language more suited to network-oriented code. For example, it assists languages such as Java to operate well in networks by enabling libraries for serialization, bundling and varying data formats. Languages without reflection such as C are required to use auxiliary compilers for tasks like Abstract Syntax Notation (ASN.1) to produce code for serialization and bundling.
+Reflection can be used for observing and modifying program execution at runtime. A reflection-oriented program component can monitor the execution of an enclosure of code and can modify itself according to a desired goal of that enclosure. This is typically accomplished by dynamically assigning program code at runtime.
+In object-oriented programming languages such as Java, reflection allows inspection of classes, interfaces, fields, and methods at runtime without knowing the names of the interfaces, fields, methods at compile time. It also allows instantiation of new objects and invocation of methods.
+Reflection is often used as part of software testing, such as for the runtime creation/instantiation of mock objects.
+Reflection is also a key strategy for metaprogramming.
+In some object-oriented programming languages such as C# and Java, reflection can be used to bypass member accessibility rules. For C#-properties this can be achieved by writing directly onto the (usually invisible) backing field of a non-public property. It is also possible to find non-public methods of classes and types and manually invoke them. This works for project-internal files as well as external libraries such as .NET's assemblies and Java's archives.
+
+
+== Implementation ==
+
+A language that supports reflection provides a number of features available at runtime that would otherwise be difficult to accomplish in a lower-level language. Some of these features are the abilities to:
+
+Discover and modify source code constructions (such as code blocks, classes, methods, protocols, etc.) as first-class objects at runtime. Readable object metadata is provided as a mirror.
+Convert a string matching the symbolic name of a class or function into a reference to or invocation of that class or function.
+Evaluate a string as if it were a source-code statement at runtime.
+Create a new interpreter for the language's bytecode to give a new meaning or purpose for a programming construct.
+These features can be implemented in different ways. In MOO, reflection forms a natural part of everyday programming idiom. When verbs (methods) are called, various variables such as verb (the name of the verb being called) and this (the object on which the verb is called) are populated to give the context of the call. Security is typically managed by accessing the caller stack programmatically: Since callers() is a list of the methods by which the current verb was eventually called, performing tests on callers()[0] (the command invoked by the original user) allows the verb to protect itself against unauthorised use.
+Compiled languages rely on their runtime system to provide information about the source code. A compiled Objective-C executable, for example, records the names of all methods in a block of the executable, providing a table to correspond these with the underlying methods (or selectors for these methods) compiled into the program. In a compiled language that supports runtime creation of functions, such as Common Lisp, the runtime environment must include a compiler or an interpreter.
+Reflection can be implemented for languages without built-in reflection by using a program transformation system to define automated source-code changes.
+
+
+== Security considerations ==
+Reflection may allow a user to create unexpected control flow paths through an application, potentially bypassing security measures. This may be exploited by attackers. Historical vulnerabilities in Java caused by unsafe reflection allowed code retrieved from potentially untrusted remote machines to break out of the Java sandbox security mechanism. A large scale study of 120 Java vulnerabilities in 2013 concluded that unsafe reflection is the most common vulnerability in Java, though not the most exploited.
+
+
+== Runtime performance ==
+Runtime reflection systems introduce a non-negligible runtime performance overhead. For instance, in Java, because reflective operations are resolved dynamically at execution time, many compiler and JVM optimizations—such as method inlining, static binding, and aggressive just-in-time specialization—cannot be fully applied. As a consequence, reflective calls are typically slower than their statically resolved counterparts. Microbenchmark and application-level studies on Java have shown that reflective operations can incur substantial runtime overhead, especially for method invocation and dynamic object creation, with slowdowns ranging from around 20–40% in moderate cases to more than 300× in heavily reflective dispatch scenarios. In sequential applications, reflection can significantly increase execution time and memory consumption when used in performance-critical code paths. In multithreaded applications, reflective implementations generally preserve scalability, but still exhibit noticeably higher absolute execution times—commonly between 1.5x and 10× slower—than equivalent non-reflective code.
+In languages like C++ and Rust, reflection is performed at compile time. Compile-time reflection systems are weaker than runtime reflection systems like those of Java and C#, but incur no runtime overhead due to being performed during compilation.
+
+
+== Examples ==
+The following code snippets create an instance foo of class Foo and invoke its method PrintHello. For each programming language, normal and reflection-based call sequences are shown.
+
+
+=== Common Lisp ===
+The example below is in Common Lisp using the Common Lisp Object System:
+
+
+=== C ===
+Reflection is not possible in C, though parts of reflection can be emulated.
+
+
+=== C++ ===
+The example below is in C++ (using reflection added in C++26).
+
+
+=== C# ===
+The example below is in C#:
+
+
+=== Delphi, Object Pascal ===
+This Delphi and Object Pascal example assumes that a TFoo class has been declared in a unit called Unit1:
+
+
+=== eC ===
+The example below is in eC:
+
+
+=== Go ===
+The example below is in Go:
+
+
+=== Java ===
+The example below is in Java:
+
+Java also provides an internal class (not officially in the Java Class Library) in module jdk.unsupported, sun.reflect.Reflection which is used by sun.misc.Unsafe. It contains one method, static Class<?> getCallerClass(int depth); for obtaining the class making a call at a specified depth. This is now superseded by using the class java.lang.StackWalker.StackFrame and its method Class<?> getDeclaringClass();.
+
+
+=== Julia ===
+The example below is in Julia:
+
+
+=== Kotlin ===
+Using Java reflection:
+
+Using pure Kotlin:
+
+
+=== Objective-C ===
+The example below is in Objective-C, implying either the OpenStep or Foundation Kit framework is used:
+
+
+=== Perl ===
+The example below is in Perl:
+
+
+=== PHP ===
+The example below is in PHP:
+
+
+=== Python ===
+The example below is in Python:
+
+
+=== R ===
+The example below is in R:
+
+
+=== Ruby ===
+The example below is in Ruby:
+
+
+=== Rust ===
+Rust has some compile-time reflection in the standard library, with the modules std::any providing type reflection and the experimental module std::field providing field reflection. Rust additionally offers procedural macros which manipulate Rust syntax itself. Rust procedural macros provide support for custom attributes (which are reflection-like annotations), with the #[attr] syntax for attribute macros and #[derive(Derive)] for derive macros.
+Additional reflection capability is possible using some third-party libraries such as "bevy_reflect".
+
+
+=== Swift ===
+Swift reflection is read-only, and thus dynamic invocation is only possible through Objective-C.
+
+Swift's reflection system, with Swift.Mirror, is much more limited in scope:
+
+
+=== Xojo ===
+The following is an example using Xojo:

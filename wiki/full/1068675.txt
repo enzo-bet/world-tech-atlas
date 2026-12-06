@@ -1,0 +1,106 @@
+In algebra, polynomial long division is an algorithm for dividing a univariate polynomial by another of the same or lower degree, a generalized version of the familiar arithmetic technique called long division. It can be done easily by hand, because it separates an otherwise complex division problem into smaller ones.  Polynomial long division is an algorithm that implements the Euclidean division of polynomials: starting from two polynomials A (the dividend) and B (the divisor) produces, if B is not zero, a quotient Q and a remainder R such that
+
+A = BQ + R,
+and either R = 0 or the degree of R is lower than the degree of B. These conditions uniquely define  Q and R; the result R = 0 occurs if and only if the polynomial A has B as a factor. Thus long division is a means for testing whether one polynomial has another as a factor, and, if it does, for factoring it out. 
+Sometimes using a shorthand version called synthetic division is faster, with less writing and fewer calculations, especially when the divisor is a linear polynomial. 
+Polynomial long division is possible provided that the coefficients of the polynomials belong to the same field, meaning that division by nonzero elements is always possible; examples of fields include the rational numbers, real numbers, and complex numbers.
+
+
+== Example ==
+Find the quotient and the remainder of the division of  (x3−2x2−4), the dividend, by (x−3), the divisor.
+The dividend is first rewritten like this:
+x3−2x2+0x−4.
+The quotient and remainder can then be determined as follows:
+
+Divide the first term of the dividend by the highest term of the divisor (meaning the one with the highest power of x, which in this case is x). Place the result above the bar: x3÷x=x2.
+x−3 ) x3−2x2x−3 ) x3−2x2+0x−4‾
+
+Multiply the divisor by the result just obtained (the first term of the eventual quotient). Write the result under the first two terms of the dividend: x2⋅(x−3)=x3−3x2.
+x−3 ) x3−2x2x−3 ) x3−2x2+0x−4‾x−3 ) x3−3x2
+
+Subtract the product just obtained from the appropriate terms of the original dividend (being careful that subtracting something having a minus sign is equivalent to adding something having a plus sign), and write the result underneath (x3−2x2)−(x3−3x2)=−2x2+3x2=x2. Then, bring down the next term from the dividend.
+
+x−3 ) x3−2x2x−3 ) x3−2x2+0x−4‾x−3 ) x3−3x2_x−3 ) 0x3+x2+0x
+
+Repeat the previous three steps, except this time use the two terms that have just been written as the dividend.
+x2+1x+3x−3 ) x3−2x2+0x−4‾x3−3x2+0x−4_+x2+0x−4+x2−3x−4_+3x−4
+
+Repeat step 4. This time, there is nothing to bring down.
+x2+1x+3x−3 ) x3−2x2+0x−4‾x3−3x2+0x−4_+x2+0x−4+x2−3x−4_+3x−4+3x−9_+5
+
+The polynomial above the bar is the quotient q(x), and the number left over, 5, is the remainder r(x).
+x3−2x2−4=(x−3)(x2+x+3)⏟q(x)+5⏟r(x)
+or alternatively
+x3−2x2−4x−3=x2+x+3⏟q(x)+5⏞r(x)x−3
+The long division algorithm for arithmetic is very similar to the above algorithm, in which the variable x is replaced (in base 10) by the specific number 10, and with the additional restriction that all coefficients must be non-negative.
+
+
+== Pseudocode ==
+
+The algorithm can be represented in pseudocode as follows, where +, −, and × represent polynomial arithmetic, lead is a function returning the leading term (the term of the highest degree) of a given polynomial as a function input argument, and lead(remainder) / lead(denominator) gives the polynomial obtained by dividing the two leading terms:
+
+function numerator / denominator is
+    require denominator ≠ 0
+    quotient ← 0
+    remainder ← numerator  // At each step numerator = denominator × quotient + remainder
+
+    while remainder ≠ 0 and degree(remainder) ≥ degree(denominator) do
+        tmp ← lead(remainder) / lead(denominator)       // Divide the leading terms
+        quotient ← quotient + tmp
+        remainder ← remainder − tmp × denominator
+
+    return (quotient, remainder)
+
+This works equally well when degree(numerator) < degree(denominator); in that case the result is just the trivial (0, numerator), the while loop is never entered.
+This algorithm describes exactly the above paper and pencil method: denominator is written on the left of the ")"; quotient is written, term after term, above the horizontal line, tmp stores the last term of the quotient in each loop repetition; the region under the horizontal line is used to compute and write down the successive values of remainder.
+
+
+== Euclidean division ==
+
+For every pair of polynomials (A, B) such that B ≠ 0, polynomial division provides a quotient Q and a remainder R such that 
+A=BQ+R,
+and either R = 0 or degree(R) < degree(B). Moreover (Q, R) is the unique pair of polynomials having this property.
+The process of getting the uniquely defined polynomials Q and R from A and B is called Euclidean division (sometimes division transformation). Polynomial long division is thus an algorithm for Euclidean division.
+
+
+== Applications ==
+
+
+=== Factoring polynomials ===
+Sometimes one or more roots of a polynomial are known, perhaps having been found using the rational root theorem. If one root r of a polynomial P(x) of degree n is known then polynomial long division can be used to factor P(x) into the form (x − r)Q(x) where Q(x) is a polynomial of degree n − 1.  Q(x) is simply the quotient obtained from the division process; since r is known to be a root of P(x), it is known that the remainder must be zero.
+Likewise, if several roots r, s, ...  of P(x) are known, a linear factor (x − r) can be divided out to obtain Q(x), and then (x − s) can be divided out of Q(x), etc. Alternatively, the quadratic factor (x−r)(x−s)=x2−(r+s)x+rs can be divided out of P(x) to obtain a quotient of degree n − 2.
+This method is especially useful for cubic polynomials, and sometimes all the roots of a higher-degree polynomial can be obtained. For example, if the rational root theorem produces a single (rational) root of a quintic polynomial (degree five), it can be factored out to obtain a quartic (fourth degree) quotient; the explicit formula for the roots of a quartic polynomial can then be used to find the other four roots of the quintic. There is, however, no general way to solve a quintic by purely algebraic methods, see Abel–Ruffini theorem.
+
+
+=== Finding tangents to polynomial functions ===
+Polynomial long division can be used to find the equation of the line that is tangent to the graph of the function defined by the polynomial P(x) at a particular point x = r. If R(x) is the remainder of the division of P(x) by (x − r)2, then the equation of the tangent line at x = r to the graph of the function y = P(x) is y = R(x), regardless of whether or not r is a root of the polynomial.
+More generally, dividing P(x) by (x − r)n+1 gives the remainder R(x) that is the unique polynomial of degree n (or less) that is tangent to P(x) at the point x = r and matches the first n derivatives there.
+
+
+==== Example ====
+Find the equation of the line that is tangent to the following curve
+y=(x3−12x2−42)
+
+at: x=1
+Begin by dividing the polynomial by:
+(x−1)2=(x2−2x+1)
+x−10x2−2x+1 ) x3−12x2+0x−42‾x3−02x2+1x_−42−10x2−01x−42−10x2+20x−10_−21x−32
+The tangent line is 
+y=(−21x−32)
+
+
+=== Cyclic redundancy check ===
+A cyclic redundancy check uses the remainder of polynomial division to detect errors in transmitted messages.
+
+
+== Synthetic division ==
+
+When the divisor is a monic polynomial of degree 1, the method of synthetic division is an alternative to long division that requires less writing and fewer calculations.  To divide a polynomial f(x)=anxn+an−1xn−1+…+a1x+a0 by the monic linear polynomial x−c using synthetic division, one writes a three-row array with the coefficients of f(x) in the top row.  The leading coefficient an drops to the bottom row, and its product with c is written in the second row below the second coefficient an−1.  These two are added, their sum placed in the third row, and its product with c written in the second row below an−2; and so on.  For example, the table generated for the division of x3−12x2+24 by x−3 is generated in the following steps: from the initial arrangement
+3 1−12024
+the first step produces
+31−1202431
+The subsequent addition and multiplication steps result in
+31−120243−271−9
+Repeating the process results in the final table
+31−120243−27−811−9−27−57
+which records the division x3−12x2+24=(x−3)(x2−9x−27)−57.

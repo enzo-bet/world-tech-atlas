@@ -1,0 +1,52 @@
+PureBasic is a commercially distributed procedural computer programming language and integrated development environment based on BASIC and developed by Fantaisie Software for Windows, Linux, macOS and Raspberry Pi. An Amiga version is available, although it has been discontinued and some parts of it are released as open-source. The first public release of PureBasic for Windows was on 17 December 2000. It has been continually updated ever since.
+PureBasic has a "lifetime license model". As cited on the website, the first PureBasic user (who registered in 1998) still has free access to new updates and this is not going to change.
+PureBasic compiles directly to IA-32, x86-64, arm32 and arm64, PowerPC or 680x0  instruction sets, generating small standalone executables and DLLs which need no runtime libraries beyond the standard system libraries. Programs developed without using the platform-specific application programming interfaces (APIs) can be built easily from the same source file with little or no modification.
+PureBasic supports inline assembly, allowing the developer to include Flat Assembler commands within PureBasic source code, while using the variables declared in PureBasic source code, enabling experienced programmers to improve the speed of speed-critical sections of code. PureBasic supports and has integrated the OGRE 3D Environment. Other 3D environments such as the Irrlicht Engine are unofficially supported.
+Since version 6.00 (June 2022), in addition to compilation using ASM, PureBasic offers compilation with a C backend. This enables access to new platforms (e.g. Raspberry) and should make it easier to add new libraries in the future.
+
+
+== Programming language ==
+
+
+=== Characteristics ===
+PureBasic is a native cross platform 32 bit and 64 bit BASIC compiler. Currently supported systems are Windows, Linux, macOS. The AmigaOS version is legacy and open-source. The compiler produces native executables and the syntax of PureBasic is simple and straightforward, comparable to plain C without the brackets and with native unicode string handling and a large library of built-in support functions. It can compile console applications, GUI applications, and DLL files.
+
+
+=== Hello World example ===
+The following single line of PureBasic code will create a standalone x86 executable (4.5 KiB (4,608 bytes) on Windows version) that displays a message box with the text "Hello World".
+
+And the following variant of the same code, which instead uses an inline Windows API call with no need for declarations or other external references, will create an even smaller 2.0 KiB (2,048 bytes) standalone x86 executable for Windows.
+
+The following is a console version of the Hello World example.
+
+
+=== Procedural programming ===
+PureBasic is a "Second generation BASIC" language, with structured conditionals and loops, and procedure-oriented programming supported. The user is not required to use procedures, so a programmer may opt for a coding style which includes Goto, Gosub Label, and Return.
+Below is a sample procedure for sorting an array, although SortArray is now a built-in function of PureBasic.
+
+Below is a sample program that displays a sizeable text editor with two menu items.
+
+In this example program the string "OK clicked or with '&' mnemonic" quotes & with single-quotes. To use double-quotes instead the message string  could be coded "OK clicked or with " + #DQuote$ + "&" #DQuote$ + " mnemonic". The double-quote character could also be represented as Chr(34).
+PureBasic does not support string interpolation like some other programming languages.
+
+
+=== Object-oriented programming ===
+Fred, the developer of PureBasic, has stated that PureBasic will never be object oriented. However, numerous users have created object oriented support systems.
+
+
+=== Data types ===
+Variable data type specified when you first use it (and optionally - in the future), and is separated from the name of the point. There is a set of basic types - .f, .d (float and double numbers), .b, .c, .w, .l, .q (integers - from single-byte and 8-byte), .s - strings.
+
+Len(String) used to count the length of a string will not exceed the first null character (Chr(0)).
+In addition to basic types, the user can define the type of construction via
+
+Variables can be single (actually, standard variables), dynamic array (declared using the Dim var_name.type_name (size1, size2, ... ), a linked list (List() var_name.type_name), an associative array (in new versions of language) (Map var_name.type_name())
+
+
+== Form Designer RAD ==
+PureBasic has its own form designer to aid in the creation of forms for applications, but other third-party solutions are also available. The original non-integrated Visual Designer was replaced with a new integrated Form Designer on 14 Feb 2013.
+
+
+== User community ==
+PureBasic provides an online forum for users to ask questions and share knowledge. On 17 february 2025 the English language forum had 6,484 members and contained 70,174 threads comprising 578,646 posts since 17 May 2002.
+Numerous code sharing sites show PureBasic is used to create tools and games in a fast and easy way, and share large amounts of open-source code.

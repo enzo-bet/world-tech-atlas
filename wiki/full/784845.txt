@@ -1,0 +1,49 @@
+AutoIt  is a freeware programming language for Microsoft Windows. In its earliest release, it was primarily intended to create automation scripts (sometimes called macros) for Microsoft Windows programs but has since grown to include enhancements in both programming language design and overall functionality.
+The scripting language in AutoIt 1 and 2 was statement-driven and designed primarily for simulating user interaction. From version 3 onward, the AutoIt syntax is similar to that found in the BASIC family of languages. In this form, AutoIt is a general-purpose, third-generation programming language with a classical data model and a variant data type that can store several types of data, including arrays.
+An AutoIt automation script can be converted into a compressed, stand-alone executable which can be run on computers even if they do not have the AutoIt interpreter installed. A wide range of function libraries (known as UDFs, or "User Defined Functions") are also included as standard or are available from the website to add specialized functionality. AutoIt is also distributed with an IDE based on the free SciTE editor. The compiler and help text are fully integrated and provide a de facto standard environment for developers using AutoIt.
+
+
+== History ==
+
+
+=== License ===
+AutoIt1 and AutoIt2 were closed-source projects, and had a very different syntax than AutoIt3, whose syntax is more like VBScript and BASIC.
+AutoIt3 was initially free and open-source, licensed under the terms of the GNU General Public License, with its initial public release 3.0.100 in February 2004, and had open-source releases in March 2004 and August 2004. Version 3.0.102, released in August 2004, was initially open-source, but by January 2005 was distributed as closed-source.  Subsequent releases, starting from the February 2005 release of version 3.1.0, were all closed-source.
+
+
+=== Related projects ===
+The free and open-source AutoHotkey project derived 29 of its functions from the AutoIt 3.1 source code.  The AutoHotkey syntax is quite different from AutoIt3 syntax, and rather resembles AutoIt2 syntax.
+
+
+== Features ==
+
+AutoIt is typically used to produce utility software for Microsoft Windows and to automate routine tasks, such as systems management, monitoring, maintenance, or software installation. It is also used to simulate user interaction, whereby an application is "driven" (via automated form entry, keypresses, mouse clicks, and so on) to do things by an AutoIt script.
+AutoIt can also be used in low-cost laboratory automation.  Applications include instrument synchronization, alarm monitoring and results gathering.  Devices such as CNC routers and 3D-printers can also be controlled.
+
+64-bit code support from version 3.2.10.0
+Add-on libraries and modules for specific apps
+Automate sending user input and keystrokes to apps, as well as to individual controls within an app
+Call functions in DLL files
+Compatible with User Account Control
+Compiling into standalone executables
+Create graphical user interfaces, including message and input boxes
+Include data files in the compiled file to be extracted when running
+Manipulate windows and processes
+Object-oriented design through a library
+Play sounds, pause, resume, stop, seek, get the current position of the sound and get the length of the sound
+Run console apps and access the standard streams
+Scripting language with BASIC-like structure for Windows
+Simulate mouse movements
+Supports the component object model (COM)
+Supports regular expressions
+Supports TCP and UDP protocols
+Unicode support from version 3.2.4.0
+
+
+== Examples ==
+
+
+=== Automating the Windows Calculator ===
+
+
+=== Find average ===
