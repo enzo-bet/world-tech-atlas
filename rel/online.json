@@ -67,7 +67,7 @@
 "476786":[["media","website",476786,"Google Buzz",0],["media","website",103204,"Flickr",1],["media","website",371060,"Google Reader",1],["media","website",866,"YouTube",1],["media","website",2341037,"FriendFeed",1],["media","website",355,"Facebook",1],["know","inventor",92764,"Sergey Brin",1],["brands","founder",92764,"Sergey Brin",1]],
 "55637991":[["media","website",55637991,"RedNote",0],["media","press",1198574,"South China Morning Post",1],["media","website",209330,"Instagram",1],["politics","party",17427,"Chinese Communist Party",1],["politics","politician",15031,"Xi Jinping",1],["know","country",148,"China",1]],
 "62024514":[["media","website",62024514,"Foursquare City Guide",0],["know","sport",473719,"Dodgeball",1],["sports","sport",473719,"Dodgeball",1],["know","university",49210,"New York University",1],["media","website",17630870,"Swarm",2]],
-"64852796":[["media","website",64852796,"Parler",0],["media","website",355,"Facebook",1],["brands","brand",79576,"Google Play",1],["media","website",109001687,"Truth Social",2],["arch","architect",61332,"Peter Parler",2]],
+"64852796":[["media","website",64852796,"Parler",0],["media","website",355,"Facebook",1],["brands","brand",79576,"Google Play",1],["media","website",109001687,"Truth Social",2],["trades","maker",77707,"Johann Parler",2],["arch","architect",61332,"Peter Parler",2]],
 "18709181":[["media","website",18709181,"Letterboxd",0],["know","city",37100,"Auckland",1],["know","country",664,"New Zealand",1]],
 "99438379":[["media","website",99438379,"YouTube Shorts",0],["media","website",866,"YouTube",1],["know","tool",223269,"Shorts",1],["fashion","clothes",223269,"Shorts",1],["media","youtuber",124257772,"Lynja",2]],
 "16186120":[["media","website",16186120,"Medium",0]],
@@ -104,4 +104,4 @@
 "75094168":[["media","website",75094168,"Trust Café",0],["media","youtuber",181,"Jimmy Wales",1],["brands","founder",181,"Jimmy Wales",1],["media","website",355,"Facebook",1]],
 "2609162":[["music","label",1061903,"Live Nation Entertainment",1],["music","tour",114977368,"The Eras Tour",2],["music","festival",889872,"Coachella",2],["media","band",142701,"Pearl Jam",2],["music","band",142701,"Pearl Jam",2],["media","album",659941,"No Code",2]],
 "18609226":[["know","resource",18609226,"Trove",0],["media","website",18609226,"Trove",0],["know","library",623578,"National Library of Australia",1]],
-"4880667":[["media","website",4880667,"Behance",0],["arch","material",183496,"Adobe",1]]}
+"4880667":[["media","website",4880667,"Behance",0],["arch","material",183496,"Adobe",1],["trades","material",183496,"Adobe",1]]}
