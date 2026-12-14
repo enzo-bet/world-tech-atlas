@@ -1,0 +1,19 @@
+{
+  "name": "World Tech Atlas",
+  "short_name": "Tech Atlas",
+  "description": "A free guide to technology: programming languages, operating systems, software and apps, online services, phones, computers and consoles, chips, inventions, standards, algorithms and AI, robots, computer viruses, tech companies, inventors and programmers.",
+  "id": "/",
+  "start_url": "/?source=app",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#0e0d16",
+  "theme_color": "#0e0d16",
+  "categories": ["education", "books", "reference"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
